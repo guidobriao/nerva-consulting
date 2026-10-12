@@ -1,69 +1,53 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { FaqSection, CTA, ImageSlot } from '@/components/sections';
+import { ArrowRight } from 'lucide-react';
+import Link from 'next/link';
 
-export default function Home() {
-  return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.js</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+export default function Home(){
+  const features=[['Invoicing','fatturazione.png'],['Treasury','tesoreria.png'],['Payments','pagamenti.png'],['Reconciliation','riconciliazione.png'],['Categories','categorie.png'],['API integrations','api.png'],['Cards','carte.png'],['Business account','conto.png']];
+  return <>
+    <Header/>
+    <main>
+      <section className="hero section-shell">
+        <div className="hero-copy">
+          <div className="eyebrow">Business financial management</div>
+          <h1>More control over your business numbers with AI</h1>
+          <p>Invoices, deadlines, payments, accounts, and business cards. Do it all from one place with Nerva SH.P.K..</p>
+          <div className="hero-buttons">
+            <Link className="button primary" href="/demo/">Try now <ArrowRight size={18}/></Link>
+            <Link className="button ghost" href="/demo/">How it works</Link>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="hero-visual"><ImageSlot src="hero-platform.png"/><div className="floating-card fc-two">+ €12.480</div></div>
+      </section>
+      <section className="statement section-shell">
+        <h2>We help small and mid-sized businesses simplify financial operations with technology</h2>
+        <ImageSlot src="pmi-team.jpg" className="statement-image"/>
+      </section>
+      <section className="features section-shell">
+        <div className="section-heading"><div><div className="eyebrow">The platform</div><h2>What you can do</h2></div><p>Discover the features that help your team save time.</p></div>
+        <div className="feature-grid">
+          {features.map(([t,img],i)=>
+            <Link href={i===0?'/invoicing/':i===1?'/treasury/':i===2?'/payments/':'#'} className={`feature-card ${i<2?'wide':''}`} key={t}>
+              <div className="feature-copy"><h3>{t}</h3><p>Automate repetitive work and stay in control of business numbers.</p><span>Learn more <ArrowRight size={16}/></span></div>
+              <ImageSlot src={img}/>
+            </Link>
+          )}
         </div>
-      </main>
-    </div>
-  );
+      </section>
+      <section className="integration section-shell">
+        <div>
+          <div className="eyebrow light">Connect everything</div>
+          <h2>Bank accounts and invoices, finally in one place</h2>
+          <p>Bring all your financial data together in a few steps.</p>
+          <Link className="button white" href="/treasury/">See how it works</Link>
+        </div>
+        <ImageSlot src="bank-integration.png"/>
+      </section>
+      <FaqSection/>
+      <CTA/>
+    </main>
+    <Footer/>
+  </>
 }
