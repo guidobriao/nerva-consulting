@@ -13,7 +13,7 @@ export default function Home(){
         <div className="hero-copy">
           <div className="eyebrow">Business financial management</div>
           <h1>More control over your business numbers with AI</h1>
-          <p>Invoices, deadlines, payments, accounts, and business cards. Do it all from one place with Nerva SH.P.K..</p>
+          <p>Invoices, deadlines, payments, accounts, and business cards. Do it all from one place with Nerva.</p>
           <div className="hero-buttons">
             <Link className="button primary" href="/demo/">Try now <ArrowRight size={18}/></Link>
             <Link className="button ghost" href="/demo/">How it works</Link>
