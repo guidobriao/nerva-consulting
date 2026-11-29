@@ -110,12 +110,12 @@ export default function Footer() {
       <div className="section-shell footer-v2-legal-row">
         <div className="footer-v2-addresses">
           <p className="footer-v2-company">GABRIELE GUIDOTTI</p>
-          <p><strong>Domicilio fiscale:</strong> Via Trento 8, 56126 Pisa (PI)</p>
+          <p><strong>{lang === "en" ? "Tax domicile:" : lang === "pt" ? "Domicílio fiscal:" : "Domicilio fiscale:"}</strong> Via Trento 8, 56126 Pisa (PI)</p>
         </div>
       </div>
 
       <div className="section-shell footer-v2-bottom">
-        <span>© 2026 GABRIELE GUIDOTTI — P.IVA: 02587380508 — C.F.: GDTGRL01L02G702S</span>
+        <span>© 2026 GABRIELE GUIDOTTI — {lang === "en" ? "VAT ID:" : lang === "pt" ? "NIF:" : "P.IVA:"} 02587380508 — {lang === "en" ? "Tax code:" : lang === "pt" ? "Código fiscal:" : "C.F.:"} GDTGRL01L02G702S</span>
       </div>
     </footer>
   );

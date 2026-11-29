@@ -2346,3 +2346,80 @@ main[class*="-page"] .button.primary:hover {
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+/* ===== HOME: STILE "PERCHÉ NERVA" SU EYEBROW E TITOLI DI AUDIENCE2 E WHAT ===== */
+.audience2 .eyebrow,
+.what-group-band .what .h2big {
+  display: inline-block !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(0, 71, 171, 0.14) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06) !important;
+  padding: 7px 16px !important;
+  border-radius: 999px !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 16px !important;
+}
+
+.audience2 .h2big,
+.what-group-band .what .sub {
+  color: #0b1f4b !important;
+  font-size: 2.2rem !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.025em !important;
+  margin: 0 0 32px !important;
+  max-width: none !important;
+}
+
+.what-group-band .what .sub .txt-cobalt {
+  color: #0047ab !important;
+}
+
+/* ===== CENTRATURA ORIZZONTALE: HOME ("A CHI SI RIVOLGE NERVA", "COSA FA NERVA") + TESORERIA ("LA PIATTAFORMA") ===== */
+.audience2 {
+  text-align: center !important;
+}
+
+.audience2 .eyebrow,
+.audience2 .h2big {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.what-group-band .what {
+  text-align: center !important;
+}
+
+.what-group-band .what .h2big,
+.what-group-band .what .sub {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.t-platform-head {
+  text-align: center !important;
+}
+
+.t-platform-head .t-why-pill,
+.t-platform-head h2 {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+/* ===== HOVER CARD "BUSINESSES" & "ACCOUNTANTS" IN HOME ===== */
+.audience2 .duo article {
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.audience2 .duo article:hover {
+  transform: translateY(-6px) scale(1.015) !important;
+  box-shadow: 0 18px 38px rgba(11, 31, 75, 0.14) !important;
+}
