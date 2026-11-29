@@ -19,7 +19,7 @@ const plans = [
     price: '€69',
     unit: '/mese',
     cta: 'Prova ora',
-    href: '/demo/'
+    href: 'https://app.avren.it/login'
   },
   {
     title: 'PMI sotto 1M€ di fatturato',
@@ -28,7 +28,7 @@ const plans = [
     price: '€129',
     unit: '/mese',
     cta: 'Prova ora',
-    href: '/demo/'
+    href: 'https://app.avren.it/login'
   },
   {
     title: 'PMI sopra 1M€ di fatturato',
@@ -37,7 +37,7 @@ const plans = [
     price: 'Su misura',
     unit: null,
     cta: 'Parla con noi',
-    href: '/demo/'
+    href: 'https://app.avren.it/login'
   }
 ];
 
@@ -152,7 +152,7 @@ export default function PricingPage() {
         </div>
 
         <div className="prc-center-cta">
-          <Link className="button dark" href="/demo/">Prova ora</Link>
+          <Link className="button dark" href="https://app.avren.it/login">Prova ora</Link>
         </div>
       </section>
 
@@ -235,7 +235,7 @@ export default function PricingPage() {
           <span>+5000 aziende clienti</span>
           <span>🇮🇹 100% Italiana</span>
         </div>
-        <Link className="button dark" href="/demo/">Prova ora</Link>
+        <Link className="button dark" href="https://app.avren.it/login">Prova ora</Link>
       </section>
     </main>
   );

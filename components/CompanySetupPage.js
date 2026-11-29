@@ -18,7 +18,7 @@ function Cta() {
         <span>+5000 aziende clienti</span>
         <span>100% Italiana</span>
       </div>
-      <Link className="button primary" href="/demo/">Prova ora</Link>
+      <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
     </section>
   );
 }
@@ -99,7 +99,7 @@ export default function CompanySetupPage() {
           ))}
         </div>
         <div className="ap-center-cta">
-          <Link className="button dark" href="/demo/">Prenota una consulenza gratuita</Link>
+          <Link className="button dark" href="https://app.avren.it/login">Prenota una consulenza gratuita</Link>
         </div>
       </section>
 
@@ -150,7 +150,7 @@ export default function CompanySetupPage() {
           <p className="ap-eyebrow">UN MOMENTO IMPORTANTE</p>
           <h2>È normale prendersi del tempo prima di decidere</h2>
           <p>Aprire un&apos;azienda è una scelta importante, che tocca la vita e non solo i conti. Se hai dei dubbi, va bene così: siamo qui anche per quelli. Prenota una chiamata, senza impegno e raccontaci il tuo progetto imprenditoriale.</p>
-          <Link className="button dark" href="/demo/">Prenota una consulenza gratuita</Link>
+          <Link className="button dark" href="https://app.avren.it/login">Prenota una consulenza gratuita</Link>
         </div>
         <Slot file="apertura-02-decisione.png" />
       </section>
@@ -168,7 +168,7 @@ export default function CompanySetupPage() {
         <div className="ap-quote-box">
           <h3>Richiedi il tuo preventivo</h3>
           <p>Rispondi a poche domande sul tuo progetto: ti ricontattiamo nei prossimi giorni per capire insieme come supportarti.</p>
-          <Link className="button dark" href="/demo/">Richiedi un preventivo gratuito</Link>
+          <Link className="button dark" href="https://app.avren.it/login">Richiedi un preventivo gratuito</Link>
         </div>
       </section>
 

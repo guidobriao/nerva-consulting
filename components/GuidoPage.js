@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { useSite } from './SiteProvider';
 
 function Slot({ file }) {
   return (
@@ -20,7 +21,7 @@ const topics = [
       'Quanto ho incassato questo trimestre?',
       'Quali mesi hanno avuto più uscite?'
     ],
-    file: 'perla-demo-cashflow.png'
+    file: 'guido-demo-cashflow.png'
   },
   {
     id: 'fornitori',
@@ -30,7 +31,7 @@ const topics = [
       'Quali fornitori pesano di più sulle uscite?',
       'Dove posso risparmiare?'
     ],
-    file: 'perla-demo-fornitori.png'
+    file: 'guido-demo-fornitori.png'
   },
   {
     id: 'clienti',
@@ -40,7 +41,7 @@ const topics = [
       'Quante fatture devo sollecitare?',
       'Chi sono i miei 5 clienti principali?'
     ],
-    file: 'perla-demo-clienti.png'
+    file: 'guido-demo-clienti.png'
   },
   {
     id: 'spese',
@@ -50,7 +51,7 @@ const topics = [
       'Ci sono spese anomale questo mese?',
       'Preparami il report di fine mese'
     ],
-    file: 'perla-demo-spese.png'
+    file: 'guido-demo-spese.png'
   },
   {
     id: 'dashboard',
@@ -60,7 +61,7 @@ const topics = [
       'Salva questa analisi nelle mie dashboard',
       'Mostrami gli acquisti per centro di costo'
     ],
-    file: 'perla-demo-dashboard.png'
+    file: 'guido-demo-dashboard.png'
   }
 ];
 
@@ -72,7 +73,7 @@ const processSteps = [
   },
   {
     n: '02',
-    title: 'Perla ragiona',
+    title: 'Guido Assistant ragiona',
     desc: 'Capisce cosa ti serve e quali dati guardare.'
   },
   {
@@ -90,27 +91,28 @@ const processSteps = [
 const comparisonRows = [
   {
     criterion: 'I TUOI DATI',
-    perla: 'Già disponibili: fatture, movimenti, scadenze e categorie',
+    guido: 'Già disponibili: fatture, movimenti, scadenze e categorie',
     generic: 'Devi esportarli e caricarli ogni volta'
   },
   {
     criterion: 'COMPETENZA',
-    perla: 'Specializzata in tesoreria e gestione finanziaria italiana',
+    guido: 'Specializzata in tesoreria e gestione finanziaria italiana',
     generic: 'Generica: i concetti li spieghi tu'
   },
   {
     criterion: 'DOVE LAVORI',
-    perla: 'Dentro Nerva, senza cambiare strumento',
+    guido: 'Dentro Nerva, senza cambiare strumento',
     generic: 'Su un servizio esterno, tra copia e incolla'
   },
   {
     criterion: 'SICUREZZA',
-    perla: 'Dati trattati in UE/SEE, secondo il GDPR, non usati per addestrare i modelli',
+    guido: 'Dati trattati in UE/SEE, secondo il GDPR, non usati per addestrare i modelli',
     generic: 'Carichi tu i dati su un servizio esterno'
   }
 ];
 
-export default function PerlaPage() {
+export default function GuidoPage() {
+  const { lang } = useSite();
   const [activeTopic, setActiveTopic] = useState(topics[0].id);
   const current = topics.find((t) => t.id === activeTopic) || topics[0];
 
@@ -118,29 +120,29 @@ export default function PerlaPage() {
     <main className="prl-page">
       <section className="prl-hero">
         <div className="prl-hero-copy">
-          <span className="prl-pill">Perla</span>
-          <h1>Perla: agente AI per analisi dati e decisioni in tempo reale</h1>
-          <p>Nerva presenta il suo agente AI Perla: ricevi risposte sui dati della tua azienda e crei grafici in pochi clic. Trasforma i tuoi dati in decisioni.</p>
+          <span className="prl-pill">Guido Assistant</span>
+          <h1>Guido Assistant: agente AI per analisi dati e decisioni in tempo reale</h1>
+          <p>{lang === 'en' ? 'Nerva introduces its AI Assistant: get answers on your company data and build charts in a few clicks. Turn your data into decisions.' : 'Nerva presenta il suo AI Assistant: ricevi risposte sui dati della tua azienda e crei grafici in pochi clic. Trasforma i tuoi dati in decisioni.'}</p>
           <div className="prl-hero-actions">
-            <Link className="button primary" href="/demo/">Prova ora</Link>
+            <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
             <a className="button prl-btn-outline" href="#come-funziona">Guarda come funziona</a>
           </div>
-          <p className="prl-note">Perla è disponibile solo con un abbonamento attivo.</p>
+          <p className="prl-note">Guido Assistant è disponibile solo con un abbonamento attivo.</p>
         </div>
-        <Slot file="perla-01-hero.png" />
+        <Slot file="guido-01-hero.png" />
       </section>
 
       <section className="prl-features">
         <p className="prl-eyebrow">TUTTE LE FUNZIONALITÀ</p>
-        <h2>Cosa puoi fare con Perla</h2>
-        <p className="prl-sub">È arrivata Perla, l&apos;agente AI di Nerva — Tutti i tuoi dati già integrati.</p>
-        <Slot file="perla-02-funzionalita.png" />
+        <h2>Cosa puoi fare con Guido Assistant</h2>
+        <p className="prl-sub">È arrivata Guido Assistant, l&apos;agente AI di Nerva — Tutti i tuoi dati già integrati.</p>
+        <Slot file="guido-02-funzionalita.png" />
       </section>
 
       <section className="prl-interactive" id="come-funziona">
         <p className="prl-eyebrow">COME FUNZIONA</p>
         <h2>Niente filtri e formule complicate. <span>Solo domande e risposte</span></h2>
-        <p className="prl-sub">Non sai da dove partire? Scegli un argomento: Perla ti suggerisce le domande giuste.</p>
+        <p className="prl-sub">Non sai da dove partire? Scegli un argomento: Guido Assistant ti suggerisce le domande giuste.</p>
 
         <div className="prl-tabs" role="tablist">
           {topics.map((t) => (
@@ -182,14 +184,14 @@ export default function PerlaPage() {
       </section>
 
       <section className="prl-vs">
-        <p className="prl-eyebrow">PERLA VS AI GENERICA</p>
-        <h2>Basta export di dati. Perla conosce già la tua azienda</h2>
-        <p className="prl-sub">La differenza è il contesto: Perla è dentro Nerva, ha i tuoi dati e sa come funziona la piattaforma. Risposte più pertinenti, in meno tempo.</p>
+        <p className="prl-eyebrow">GUIDO ASSISTANT VS AI GENERICA</p>
+        <h2>Basta export di dati. Guido Assistant conosce già la tua azienda</h2>
+        <p className="prl-sub">La differenza è il contesto: Guido Assistant è dentro Nerva, ha i tuoi dati e sa come funziona la piattaforma. Risposte più pertinenti, in meno tempo.</p>
 
         <div className="prl-table">
           <div className="prl-table-head">
             <span />
-            <h3>Perla</h3>
+            <h3>Guido Assistant</h3>
             <h3>Agente AI generico</h3>
           </div>
           {comparisonRows.map((row) => (
@@ -206,16 +208,16 @@ export default function PerlaPage() {
         <p className="p-eyebrow">DOMANDE FREQUENTI</p>
         <h2>Hai delle domande?</h2>
         <details open>
-          <summary>Cos&apos;è Perla?</summary>
-          <p>Perla è l&apos;agente AI di Nerva, disponibile come add-on della piattaforma: interroga i dati della tua azienda e ti restituisce risposte e analisi a partire da semplici domande in linguaggio naturale. Per provarla e acquistarla serve un abbonamento a Nerva attivo.</p>
+          <summary>Cos&apos;è Guido Assistant?</summary>
+          <p>Guido Assistant è l&apos;agente AI di Nerva, disponibile come add-on della piattaforma: interroga i dati della tua azienda e ti restituisce risposte e analisi a partire da semplici domande in linguaggio naturale. Per provarla e acquistarla serve un abbonamento a Nerva attivo.</p>
         </details>
         <details>
-          <summary>Quanto costa Perla?</summary>
-          <p>Perla è un modulo da 39 €/mese che include anche le dashboard di Analisi Dati. Puoi provarla gratis per 7 giorni, senza inserire un metodo di pagamento e senza addebito automatico alla scadenza.</p>
+          <summary>Quanto costa Guido Assistant?</summary>
+          <p>Guido Assistant è un modulo da 39 €/mese che include anche le dashboard di Analisi Dati. Puoi provarla gratis per 7 giorni, senza inserire un metodo di pagamento e senza addebito automatico alla scadenza.</p>
         </details>
         <details>
-          <summary>A quali dati accede Perla?</summary>
-          <p>Perla accede ai dati aziendali presenti sul tuo account Nerva, tra cui dati generali dell&apos;azienda, conti, movimenti, fatture e altre informazioni relative alla gestione finanziaria e operativa.</p>
+          <summary>A quali dati accede Guido Assistant?</summary>
+          <p>Guido Assistant accede ai dati aziendali presenti sul tuo account Nerva, tra cui dati generali dell&apos;azienda, conti, movimenti, fatture e altre informazioni relative alla gestione finanziaria e operativa.</p>
         </details>
         <details>
           <summary>I miei dati sono al sicuro?</summary>
@@ -223,11 +225,11 @@ export default function PerlaPage() {
         </details>
         <details>
           <summary>Le risposte sono sempre corrette?</summary>
-          <p>Le risposte sono generate automaticamente e possono contenere errori: verificale prima di prendere decisioni. Perla ti dà il dato, le decisioni restano tue.</p>
+          <p>Le risposte sono generate automaticamente e possono contenere errori: verificale prima di prendere decisioni. Guido Assistant ti dà il dato, le decisioni restano tue.</p>
         </details>
         <details>
-          <summary>Perla sostituisce il commercialista o il consulente?</summary>
-          <p>No. Le risposte di Perla hanno finalità di supporto operativo e non sono consulenza contabile, fiscale, legale o finanziaria.</p>
+          <summary>Guido Assistant sostituisce il commercialista o il consulente?</summary>
+          <p>No. Le risposte di Guido Assistant hanno finalità di supporto operativo e non sono consulenza contabile, fiscale, legale o finanziaria.</p>
         </details>
       </section>
     </main>

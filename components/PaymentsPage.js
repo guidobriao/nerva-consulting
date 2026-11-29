@@ -20,7 +20,7 @@ function Cta() {
         <span>+5000 aziende clienti</span>
         <span>100% Italiana</span>
       </div>
-      <Link className="button primary" href="/demo/">Prova ora</Link>
+      <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
     </section>
   );
 }
@@ -34,7 +34,7 @@ export default function PaymentsPage() {
           <h1>Fai tutti i pagamenti aziendali in un unico posto</h1>
           <p>Paga fornitori, F24 e bonifici massivi direttamente da Nerva, senza cambiare conto e senza costi aggiuntivi.</p>
           <div className="p-hero-actions">
-            <Link className="button primary" href="/demo/">Prova ora</Link>
+            <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
             <a className="button p-btn-ghost" href="#come-funziona">Come funziona</a>
           </div>
         </div>

@@ -4,37 +4,7 @@ import { FaqSection, CTA, Audience, ImageSlot } from '@/components/sections';
 import { ArrowRight, Link2, Users, Clock3, BarChart3, Sparkles } from 'lucide-react';
 import Link from 'next/link';
 
-export function ProductPage({data,path,slug}){
-  const icons=[Link2,Users,Clock3,BarChart3];
-  return <>
-    
-    <main>
-      <section className="sub-hero section-shell">
-        <div><div className="eyebrow">{data.eyebrow}</div><h1>{data.title}</h1><p>{data.intro}</p><Link className="button primary" href="/demo/">Try now <ArrowRight size={18}/></Link></div>
-        <ImageSlot src={data.image} alt={data.title}/>
-      </section>
-      <section className="why section-shell">
-        <div className="section-heading"><h2>Why choose Nerva</h2><p>A solution built to simplify everyday financial operations.</p></div>
-        <div className="why-grid">{data.why.map((x,i)=>{const I=icons[i];return <article key={x}><I/><h3>{x}</h3><p>{['Manage everything without switching tools.','Talk to a real support team when needed.','Start quickly without complex setup.','Work with reliable, current information.'][i]}</p></article>})}</div>
-      </section>
-      {data.sections.map(([title,cards],si)=>
-        <section className={`product-block section-shell ${si%2?'soft':''}`} key={title}>
-          <div className="block-heading"><span>0{si+1}</span><h2>{title}</h2></div>
-          <div className="product-cards">{cards.map(([t,d],i)=>
-            <article key={t}>
-              <ImageSlot src={`${slug}-${si+1}-${i+1}.png`} alt={t}/>
-              <h3>{t}</h3><p>{d}</p>
-            </article>
-          )}</div>
-        </section>
-      )}
-      <Audience/>
-      <FaqSection/>
-      <CTA account={path==='/accounts/'||path==='/cards/'}/>
-    </main>
-    
-  </>
-}
+
 
 export function EditorialPage({data,career=false}){
   return <>
@@ -42,7 +12,7 @@ export function EditorialPage({data,career=false}){
     <main>
       <section className="editorial-hero section-shell">
         <div><div className="eyebrow">{data.eyebrow}</div><h1>{data.title}</h1><p>{data.intro}</p>
-        <Link className="button primary" href={career?'#open-roles':'/demo/'}>{career?'View open roles':'Talk to us'} <ArrowRight size={18}/></Link></div>
+        <Link className="button primary" href={career?'#open-roles':'https://app.avren.it/login'}>{career?'View open roles':'Talk to us'} <ArrowRight size={18}/></Link></div>
         <ImageSlot src={data.image}/>
       </section>
       <section className="editorial-split section-shell">{data.sections.map(([t,d])=><article key={t}><h2>{t}</h2><p>{d}</p></article>)}</section>
@@ -67,7 +37,7 @@ export function Pricing(){
         {[['Treasury','Cash control, deadlines, and reconciliation.'],['Invoicing','Invoices, quotes, delivery notes, and reminders.'],['Accounts and cards','Operating account, payments, and business cards.']].map(([t,d],i)=>
           <article key={t} className={i===1?'featured':''}><span>{i===1?'Most selected':'Module'}</span><h2>{t}</h2><p>{d}</p>
             <ul><li>Dedicated onboarding</li><li>Reliable support</li><li>Team access</li><li>Included integrations</li></ul>
-            <Link className="button primary" href="/demo/">Request a proposal</Link>
+            <Link className="button primary" href="https://app.avren.it/login">Request a proposal</Link>
           </article>
         )}
       </section>
@@ -92,20 +62,3 @@ export function ResourceHub(){
   </>
 }
 
-export function Demo(){
-  return <>
-    
-    <main>
-      <section className="demo-page section-shell">
-        <div><div className="eyebrow">Interactive tour</div><h1>Access the tour and discover the platform</h1><p>Leave your details and start exploring Nerva.</p></div>
-        <form>
-          <input placeholder="Full name"/><input placeholder="Company"/><input type="email" placeholder="Work email"/><input placeholder="Phone number"/>
-          <select><option>What are you interested in?</option><option>Treasury</option><option>Invoicing</option><option>Accounts and cards</option></select>
-          <label><input type="checkbox"/> I confirm that I have read the privacy notice.</label>
-          <button className="button primary">Start the tour</button>
-        </form>
-      </section>
-    </main>
-    
-  </>
-}

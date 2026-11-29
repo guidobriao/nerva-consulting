@@ -22,7 +22,7 @@ function Cta() {
         <span>+5000 aziende clienti</span>
         <span>100% Italiana</span>
       </div>
-      <Link className="button primary" href="/demo/">Prova ora</Link>
+      <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
     </section>
   );
 }
@@ -82,7 +82,7 @@ export default function InvoicingPage() {
           <h1>Tieni le fatture aziendali in ordine in un unico posto</h1>
           <p>Hai tutto quello che ti serve per la fatturazione direttamente su Nerva.</p>
           <div className="f-hero-actions">
-            <Link className="button primary" href="/demo/">Prova ora</Link>
+            <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
             <a className="button f-btn-ghost" href="#come-funziona">Come funziona</a>
           </div>
         </div>

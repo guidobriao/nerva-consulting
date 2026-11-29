@@ -288,7 +288,7 @@ export default function BlogPage() {
             <span>+5000 aziende clienti</span>
             <span>🇮🇹 100% Italiana</span>
           </div>
-          <Link href="/demo/" className="button dark">
+          <Link href="https://app.avren.it/login" className="button dark">
             Prova ora
           </Link>
         </div>

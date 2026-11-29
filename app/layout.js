@@ -1,5 +1,6 @@
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import './globals.css';
+import { SiteProvider } from '@/components/SiteProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
@@ -16,17 +17,19 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: 'Nerva — Gestione finanziaria, tesoreria e contabilità AI',
-  description: 'Piattaforma AI per aziende e commercialisti: tesoreria, pagamenti, conti, fatturazione, carte e contabilità.'
+  title: 'Nerva: Business Financial Management',
+  description: 'Turn cash into decisions.'
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="it" className={`${plusJakarta.variable} ${inter.variable}`}>
+    <html lang="en" className={`${plusJakarta.variable} ${inter.variable}`}>
       <body>
-        <Header />
-        {children}
-        <Footer />
+        <SiteProvider>
+          <Header />
+          {children}
+          <Footer />
+        </SiteProvider>
       </body>
     </html>
   );

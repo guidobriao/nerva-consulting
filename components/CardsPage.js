@@ -22,7 +22,7 @@ function Cta() {
         <span>+5000 aziende clienti</span>
         <span>100% Italiana</span>
       </div>
-      <Link className="button primary" href="/demo/">Prova ora</Link>
+      <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
     </section>
   );
 }
@@ -66,7 +66,7 @@ export default function CardsPage() {
           <h1>Carte aziendali fisiche e virtuali</h1>
           <p>Carte fisiche e virtuali per te e per il tuo team, con limiti di spesa, controllo in tempo reale e riconciliazione automatica. Tutto dalla piattaforma Nerva.</p>
           <div className="c-hero-actions">
-            <Link className="button primary" href="/demo/">Prova ora</Link>
+            <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
             <a className="button c-btn-ghost" href="#come-funziona">Come funziona</a>
           </div>
           <div className="c-hero-trust">
@@ -87,7 +87,7 @@ export default function CardsPage() {
             <span>✓ Nessun costo di attivazione</span>
             <span>✓ Accredito automatico</span>
           </div>
-          <Link className="button c-btn-white" href="/demo/">Apri conto</Link>
+          <Link className="button c-btn-white" href="https://app.avren.it/login">Apri conto</Link>
         </div>
         <Slot file="carte-02-cashback.png" />
       </section>

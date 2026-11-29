@@ -21,7 +21,7 @@ function Cta() {
         <span>+5000 aziende clienti</span>
         <span>100% Italiana</span>
       </div>
-      <Link className="button primary" href="/demo/">Prova ora</Link>
+      <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
     </section>
   );
 }
@@ -59,7 +59,7 @@ export default function AccountsPage() {
           <h1>Apri il conto online per la tua azienda</h1>
           <p>Gestisci fatture, scadenze, pagamenti di fornitori, dipendenti, tasse e F24 da un unico posto con il conto Nerva.</p>
           <div className="a-hero-actions">
-            <Link className="button primary" href="/demo/">Prova ora</Link>
+            <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
             <a className="button a-btn-ghost" href="#cosa-puoi-fare">Cosa puoi fare</a>
           </div>
         </div>
