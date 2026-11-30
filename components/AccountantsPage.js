@@ -246,7 +246,7 @@ export default function AccountantsPage() {
                 <input
                   type="email"
                   required
-                  placeholder="nome@azienda.it"
+                  placeholder="nome@impresa.it"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 />

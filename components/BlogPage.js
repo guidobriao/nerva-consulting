@@ -15,9 +15,9 @@ const blogPagesData = {
   1: [
     {
       date: '13 Ottobre',
-      title: 'Come aprire un’azienda in Italia da zero: la guida completa',
+      title: 'Come aprire un’impresa in Italia da zero: la guida completa',
       href: '/company-setup/',
-      file: 'blog-01-aprire-azienda.png'
+      file: 'blog-01-aprire-impresa.png'
     },
     {
       date: '08 Ottobre',
@@ -183,7 +183,7 @@ export default function BlogPage() {
             Finanza d&apos;impresa <span>nella tua inbox</span>
           </h2>
           <p>
-            Ogni mese ricevi tante notizie utili alla tua azienda a tema amministrazione, finanza e tesoreria.
+            Ogni mese ricevi tante notizie utili alla tua impresa a tema amministrazione, finanza e tesoreria.
           </p>
 
           {subscribed ? (
@@ -285,7 +285,7 @@ export default function BlogPage() {
           <p>Richiedi una prova gratuita senza impegno.</p>
           <div className="blg-trust-row">
             <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-            <span>+5000 aziende clienti</span>
+            <span>+5000 imprese clienti</span>
             <span>🇮🇹 100% Italiana</span>
           </div>
           <Link href="https://app.avren.it/login" className="button dark">

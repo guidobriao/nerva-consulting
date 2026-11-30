@@ -24,7 +24,7 @@ const COPY = {
     heroLead: "Gestisci entrate e uscite ",
     heroHighlight: "in un unico posto",
     heroDesc:
-      "Saldi, movimenti e previsioni di cassa sempre aggiornati grazie all'AI. Collega i tuoi conti bancari e controlla la cassa della tua azienda da un'unica vista.",
+      "Saldi, movimenti e previsioni di cassa sempre aggiornati grazie all'AI. Collega i tuoi conti bancari e controlla la cassa della tua impresa da un'unica vista.",
     ctaPrimary: "Prova ora",
     howItWorks: "Come funziona",
     whyPill: "Perché Nerva",
@@ -480,6 +480,10 @@ export default function TreasuryPage() {
     <main className="t-page" data-treasury-lang={lang}>
       <section className="t-hero">
         <div className="t-hero-copy">
+          <div className="t-why-pill t-pill-with-icon">
+            <span className="pill-icon-slot">public/assets/icons/hero-treasury.svg</span>
+            <span>Software tesoreria aziendale</span>
+          </div>
           <h1>
             {d.heroLead}
             <span className="txt-cobalt">{d.heroHighlight}</span>

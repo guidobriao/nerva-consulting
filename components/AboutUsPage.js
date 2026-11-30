@@ -34,10 +34,10 @@ export default function AboutUsPage() {
         <div className="abt-hero-inner">
           <span className="abt-pill">Chi siamo</span>
           <h1>
-            Vogliamo rendere semplice la gestione amministrativa, finanziaria e contabile di aziende e commercialisti grazie <span>all&apos;AI</span>
+            Vogliamo rendere semplice la gestione amministrativa, finanziaria e contabile di imprese e commercialisti grazie <span>all&apos;AI</span>
           </h1>
           <p>
-            Lo facciamo misurando quello che aziende e commercialisti non devono più fare, o fanno meglio, grazie a Nerva.
+            Lo facciamo misurando quello che imprese e commercialisti non devono più fare, o fanno meglio, grazie a Nerva.
           </p>
           <div className="abt-hero-actions">
             <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
@@ -83,7 +83,7 @@ export default function AboutUsPage() {
           <div className="abt-quote-copy">
             <span className="abt-quote-marks" aria-hidden="true">“</span>
             <blockquote>
-              Vogliamo che Nerva sia il posto dove prendersi cura e far crescere la propria azienda o studio, grazie alla semplicità e all&apos;automazione che offre oggi la tecnologia.
+              Vogliamo che Nerva sia il posto dove prendersi cura e far crescere la propria impresa o studio, grazie alla semplicità e all&apos;automazione che offre oggi la tecnologia.
             </blockquote>
             <p className="abt-author">
               <strong>Mattia Montepara</strong>

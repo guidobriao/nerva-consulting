@@ -80,7 +80,7 @@ const HOME_COPY = {
     agentTitleLead: 'Tu hai il controllo, ',
     agentTitleHighlight: 'Nerva fa il lavoro per te',
     agentLead:
-      "Nerva utilizza l'AI per riconciliare, categorizzare, sincronizzare movimenti e fatture. Così puoi dedicare più tempo a far crescere la tua azienda o il tuo studio, e restare in controllo delle decisioni finali.",
+      "Nerva utilizza l'AI per riconciliare, categorizzare, sincronizzare movimenti e fatture. Così puoi dedicare più tempo a far crescere la tua impresa o il tuo studio, e restare in controllo delle decisioni finali.",
     audienceEyebrow: 'A chi si rivolge Nerva',
     audienceTitle: 'La piattaforma per imprese e commercialisti',
     bizTag: 'Imprese',
@@ -91,7 +91,7 @@ const HOME_COPY = {
       'Scadenzario chiaro sempre aggiornato',
       'App mobile per pagamenti e scadenze',
     ],
-    bizCta: 'Per aziende',
+    bizCta: 'Per imprese',
     accTag: 'Commercialisti',
     accTitle: 'Meno operatività, più consulenza',
     accBullets: [
@@ -192,7 +192,7 @@ export default function Home() {
   return (
     <main>
       <section className="hero-center section-shell">
-        <div className="eyebrow">{c.eyebrow}</div>
+        <div className="eyebrow"><span className="pill-icon-slot">public/assets/icons/hero-home.svg</span><span>{c.eyebrow}</span></div>
         <h1>
           {c.heroTitleLead}
           <span className="txt-cobalt">{c.heroTitleHighlight}</span>

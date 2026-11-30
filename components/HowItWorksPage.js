@@ -10,7 +10,7 @@ export default function HowItWorksPage() {
           <form className="hiw-form" action="https://app.avren.it/login">
             <label>
               Email di lavoro
-              <input type="email" placeholder="nome@azienda.it" required />
+              <input type="email" placeholder="nome@impresa.it" required />
             </label>
             <label>
               Cellulare aziendale
@@ -38,7 +38,7 @@ export default function HowItWorksPage() {
         </div>
 
         <div className="hiw-side">
-          <h2>Libera tempo e risorse per la tua azienda con l&apos;AI</h2>
+          <h2>Libera tempo e risorse per la tua impresa con l&apos;AI</h2>
           <div className="hiw-cards">
             <div className="hiw-card">
               <h3>Tutto in un unico posto</h3>

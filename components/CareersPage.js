@@ -22,7 +22,7 @@ const fourReasons = [
   },
   {
     title: 'Flessibilità',
-    desc: 'Crediamo e adottiamo un modello ibrido del lavoro, declinato in modo diverso in base alle esigenze dei vari team e dell’azienda.'
+    desc: 'Crediamo e adottiamo un modello ibrido del lavoro, declinato in modo diverso in base alle esigenze dei vari team e dell’impresa.'
   },
   {
     title: 'Cultura',
@@ -151,7 +151,7 @@ export default function CareersPage() {
             Un team di talenti dove crescere e <span>fare la differenza</span>
           </h1>
           <p>
-            Unisciti a Nerva per contribuire alla digitalizzazione di migliaia di aziende e commercialisti, grazie alla tecnologia.
+            Unisciti a Nerva per contribuire alla digitalizzazione di migliaia di imprese e commercialisti, grazie alla tecnologia.
           </p>
           <div className="car-hero-actions">
             <a className="button dark" href="/open-positions/">Scopri le posizioni aperte</a>
@@ -298,7 +298,7 @@ export default function CareersPage() {
           Oltre il <span>lavoro</span>
         </h2>
         <p className="car-benefits-sub">
-          Come azienda offriamo una serie di benefit che permettano a tutti i dipendenti di conciliare lavoro e vita personale.
+          Come impresa offriamo una serie di benefit che permettano a tutti i dipendenti di conciliare lavoro e vita personale.
         </p>
 
         <div className="car-benefits-grid">
@@ -379,7 +379,7 @@ export default function CareersPage() {
         </div>
         <div className="car-cta-trust">
           <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-          <span>+5000 aziende clienti</span>
+          <span>+5000 imprese clienti</span>
           <span>🇮🇹 100% Italiana</span>
         </div>
         <p className="car-privacy-note">

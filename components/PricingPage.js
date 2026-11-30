@@ -13,7 +13,7 @@ function Slot({ file }) {
 
 const plans = [
   {
-    title: 'Aziende neo costituite',
+    title: 'Imprese neo costituite',
     desc: 'Per chi vuole gestire i flussi di cassa in modo semplice ed efficiente.',
     prefix: 'A partire da',
     price: '€69',
@@ -103,11 +103,11 @@ export default function PricingPage() {
           <span className="prc-pill">Piattaforma AI per imprese e commercialisti</span>
           <h1>Prezzi software <span>gestionale per PMI</span></h1>
           <p className="prc-sub">
-            Soluzioni per aziende e studi di tutte le taglie e settori. Paghi in base alla dimensione aziendale. Nessun costo nascosto.
+            Soluzioni per imprese e studi di tutte le taglie e settori. Paghi in base alla dimensione aziendale. Nessun costo nascosto.
           </p>
           <div className="prc-trust">
             <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-            <span>+5000 aziende clienti</span>
+            <span>+5000 imprese clienti</span>
             <span>🇮🇹 100% Italiana</span>
           </div>
 
@@ -204,7 +204,7 @@ export default function PricingPage() {
         <details open>
           <summary>Come sono divisi i piani?</summary>
           <p>
-            I piani sono in base alla dimensione della tua azienda (fatturato): Micro, PMI e grande impresa. Le funzionalità sono le stesse in tutti; cambiano la capacità (utenti, movimenti, sedi) e il livello di assistenza.
+            I piani sono in base alla dimensione della tua impresa (fatturato): Micro, PMI e grande impresa. Le funzionalità sono le stesse in tutti; cambiano la capacità (utenti, movimenti, sedi) e il livello di assistenza.
           </p>
         </details>
         <details>
@@ -220,7 +220,7 @@ export default function PricingPage() {
           </p>
         </details>
         <details>
-          <summary>Posso cambiare piano se l&apos;azienda cresce?</summary>
+          <summary>Posso cambiare piano se l&apos;impresa cresce?</summary>
           <p>
             Sì. Quando superi la soglia di fatturato o ti servono più utenti/sedi passi al piano superiore quando vuoi; la differenza viene riproporzionata sul ciclo di fatturazione successivo.
           </p>
@@ -232,7 +232,7 @@ export default function PricingPage() {
         <p>Richiedi una prova gratuita senza impegno.</p>
         <div className="prc-trust">
           <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-          <span>+5000 aziende clienti</span>
+          <span>+5000 imprese clienti</span>
           <span>🇮🇹 100% Italiana</span>
         </div>
         <Link className="button dark" href="https://app.avren.it/login">Prova ora</Link>

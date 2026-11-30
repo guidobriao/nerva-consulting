@@ -15,7 +15,7 @@ function Cta() {
       <p>Richiedi una prova gratuita senza impegno.</p>
       <div className="p-cta-trust">
         <span>★ Eccellente <strong>Trustpilot</strong></span>
-        <span>+5000 aziende clienti</span>
+        <span>+5000 imprese clienti</span>
         <span>100% Italiana</span>
       </div>
       <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
@@ -42,7 +42,7 @@ const steps = [
   {
     n: '04',
     title: 'Avvio attività',
-    desc: 'La tua azienda è operativa: conto e fatturazione pronti per la prima fattura.'
+    desc: 'La tua impresa è operativa: conto e fatturazione pronti per la prima fattura.'
   }
 ];
 
@@ -51,15 +51,15 @@ export default function CompanySetupPage() {
     <main className="ap-page">
       <section className="ap-hero">
         <div className="ap-hero-copy">
-          <span className="ap-hero-pill">Apertura nuove aziende in Italia</span>
-          <h1>Apri la tua azienda <span>senza pensieri</span></h1>
+          <span className="ap-hero-pill">Apertura nuove imprese in Italia</span>
+          <h1>Apri la tua impresa <span>senza pensieri</span></h1>
           <p>Hai un commercialista dedicato, l&apos;assistenza di un notaio e il software Nerva per fatturare e incassare da subito. 100% supporto dedicato e zero burocrazia.</p>
           <div className="ap-hero-actions">
             <a className="button primary" href="#preventivo">Richiedi un preventivo gratuito</a>
           </div>
           <div className="ap-hero-trust">
             <span>★ Eccellente <strong>Trustpilot</strong></span>
-            <span>+5000 aziende clienti</span>
+            <span>+5000 imprese clienti</span>
             <span>100% Italiana</span>
           </div>
         </div>
@@ -149,7 +149,7 @@ export default function CompanySetupPage() {
         <div className="ap-moment-copy">
           <p className="ap-eyebrow">UN MOMENTO IMPORTANTE</p>
           <h2>È normale prendersi del tempo prima di decidere</h2>
-          <p>Aprire un&apos;azienda è una scelta importante, che tocca la vita e non solo i conti. Se hai dei dubbi, va bene così: siamo qui anche per quelli. Prenota una chiamata, senza impegno e raccontaci il tuo progetto imprenditoriale.</p>
+          <p>Aprire un&apos;impresa è una scelta importante, che tocca la vita e non solo i conti. Se hai dei dubbi, va bene così: siamo qui anche per quelli. Prenota una chiamata, senza impegno e raccontaci il tuo progetto imprenditoriale.</p>
           <Link className="button dark" href="https://app.avren.it/login">Prenota una consulenza gratuita</Link>
         </div>
         <Slot file="apertura-02-decisione.png" />
@@ -161,7 +161,7 @@ export default function CompanySetupPage() {
           <p>Raccontaci il tuo progetto imprenditoriale: ti ricontattiamo nei prossimi giorni per capire insieme come possiamo supportarti.</p>
           <div className="ap-quote-trust">
             <span>★ Eccellente <strong>Trustpilot</strong></span>
-            <span>+5000 aziende clienti</span>
+            <span>+5000 imprese clienti</span>
             <span>100% Italiana</span>
           </div>
         </div>
@@ -176,7 +176,7 @@ export default function CompanySetupPage() {
         <p className="p-eyebrow">DOMANDE FREQUENTI</p>
         <h2>Hai delle domande?</h2>
         <details open>
-          <summary>Quanto costa aprire un&apos;azienda con Nerva?</summary>
+          <summary>Quanto costa aprire un&apos;impresa con Nerva?</summary>
           <p>Il costo dipende dalla forma giuridica che scegli e dai passaggi notarili necessari. Durante la consulenza gratuita ti diamo un preventivo chiaro, senza costi nascosti.</p>
         </details>
         <details>

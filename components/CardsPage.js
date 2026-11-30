@@ -19,7 +19,7 @@ function Cta() {
       <p>Richiedi una prova gratuita senza impegno.</p>
       <div className="p-cta-trust">
         <span>★ Eccellente <strong>Trustpilot</strong></span>
-        <span>+5000 aziende clienti</span>
+        <span>+5000 imprese clienti</span>
         <span>100% Italiana</span>
       </div>
       <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
@@ -61,7 +61,7 @@ export default function CardsPage() {
     <main className="c-page">
       <section className="c-hero">
         <div className="c-hero-copy">
-          <p className="c-eyebrow c-eyebrow-light">AZIENDA / CARTE</p>
+          <p className="c-eyebrow c-eyebrow-light">IMPRESA / CARTE</p>
           <span className="c-hero-pill">Carte aziendali per PMI</span>
           <h1>Carte aziendali fisiche e virtuali</h1>
           <p>Carte fisiche e virtuali per te e per il tuo team, con limiti di spesa, controllo in tempo reale e riconciliazione automatica. Tutto dalla piattaforma Nerva.</p>
@@ -71,7 +71,7 @@ export default function CardsPage() {
           </div>
           <div className="c-hero-trust">
             <span>★ Eccellente <strong>Trustpilot</strong></span>
-            <span>+5000 aziende clienti</span>
+            <span>+5000 imprese clienti</span>
             <span>100% Italiana</span>
           </div>
         </div>

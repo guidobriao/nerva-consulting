@@ -2423,3 +2423,775 @@ main[class*="-page"] .button.primary:hover {
   transform: translateY(-6px) scale(1.015) !important;
   box-shadow: 0 18px 38px rgba(11, 31, 75, 0.14) !important;
 }
+
+/* ===== PAGAMENTI (/payments/) — BENTO PERCHÉ NERVA & HOVER CARD ===== */
+.p-page .p-why-bento {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.p-page .p-why-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px;
+}
+
+.p-page .p-why-side {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+}
+
+.p-page .p-why-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.p-page .p-card {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease !important;
+  will-change: transform;
+}
+
+.p-page .p-card:hover {
+  transform: translateY(-7px) scale(1.02) !important;
+  box-shadow: 0 22px 46px rgba(0, 51, 128, 0.14) !important;
+  border-color: rgba(0, 71, 171, 0.34) !important;
+}
+
+.p-page .p-card-feature {
+  background: linear-gradient(155deg, #ffffff 0%, #eef4fc 100%) !important;
+}
+
+.p-page .p-card-tint {
+  background: linear-gradient(145deg, #f5f8fe 0%, #eaf1fc 100%) !important;
+}
+
+@media (max-width: 900px) {
+  .p-page .p-why-bento,
+  .p-page .p-why-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== PAGAMENTI (/payments/) — ALLINEAMENTO TESORERIA & CTA ===== */
+.p-page .p-hero {
+  background: linear-gradient(125deg, #0b1f4b 0%, #153b8a 60%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: 28px;
+  padding: 56px 24px;
+  margin: 24px auto 56px;
+  max-width: 1200px;
+}
+
+.p-page .p-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.p-page .p-platform {
+  padding: 56px 0 32px;
+}
+
+.p-page .p-platform-head {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 24px;
+}
+
+.p-page .p-platform-head h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  margin: 8px 0 0;
+}
+
+.p-page .p-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 64px 0;
+  border-top: 1px solid #e5eaf2;
+}
+
+.p-page .p-section.p-flip > .p-copy {
+  order: 2;
+}
+
+.p-page .p-audience-band {
+  background: linear-gradient(135deg, #0b1f4b 0%, #122d6b 100%);
+  color: #ffffff;
+  border-radius: 28px;
+  padding: 68px 24px;
+  margin: 48px auto;
+  max-width: 1200px;
+}
+
+.p-page .p-audience-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 36px;
+}
+
+.p-page .p-audience-head h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.1;
+  margin: 8px 0 0;
+  color: #ffffff;
+}
+
+.p-page .p-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.p-page .p-audience-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 20px;
+  padding: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.p-page .p-audience-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 18px 38px rgba(4, 15, 38, 0.28);
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.p-page .p-audience-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  color: #ffffff;
+}
+
+.p-page .p-audience-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.p-page .p-cta-band {
+  background: #f4f7fc;
+  border-top: 1px solid #e5eaf2;
+  padding: 72px 24px;
+  margin-top: 48px;
+}
+
+.p-page .p-cta-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.p-page .p-cta-inner h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin: 0 0 14px;
+}
+
+.p-page .p-cta-inner h2 span {
+  color: #1d4ed8;
+}
+
+.p-page .p-cta-inner p {
+  font-size: 1.05rem;
+  color: #475569;
+  margin: 0 auto 22px;
+}
+
+.p-page .p-cta-trust {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 26px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+@media (max-width: 900px) {
+  .p-page .p-hero-grid,
+  .p-page .p-section {
+    grid-template-columns: 1fr;
+  }
+
+  .p-page .p-section.p-flip > .p-copy {
+    order: 0;
+  }
+
+  .p-page .p-audience-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .p-page .p-audience-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== PAGAMENTI — SEZIONE "PERCHÉ NERVA" STILE SCREENSHOT + HOVER ===== */
+.p-why-shot {
+  padding: 72px 24px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.p-why-shot-head {
+  margin-bottom: 32px;
+}
+
+.p-why-shot-head h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #0b1f4b;
+  margin: 0;
+}
+
+.p-why-shot-head h2 .txt-cobalt {
+  color: #0047ab !important;
+}
+
+.p-shot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.p-shot-right {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+}
+
+.p-shot-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.p-shot-card {
+  border-radius: 22px;
+  padding: 28px;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform;
+}
+
+.p-shot-card:hover {
+  transform: translateY(-7px) scale(1.02) !important;
+  box-shadow: 0 22px 46px rgba(11, 31, 75, 0.16) !important;
+}
+
+.p-shot-left {
+  background: linear-gradient(160deg, #4f26c8 0%, #37189b 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.p-shot-left h3 {
+  font-size: 1.75rem;
+  line-height: 1.15;
+  margin: 0;
+  color: #ffffff;
+}
+
+.p-shot-left p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.58;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.p-shot-pill {
+  margin-top: auto;
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.p-shot-top {
+  background: #e9e0ff;
+  color: #0b1f4b;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.p-shot-top h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  color: #0b1f4b;
+}
+
+.p-shot-top p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #3f4b69;
+}
+
+.p-shot-white {
+  background: #ffffff;
+  border: 1px solid rgba(11, 31, 75, 0.12);
+  box-shadow: 0 10px 28px rgba(11, 31, 75, 0.05);
+  color: #0b1f4b;
+}
+
+.p-shot-white h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #0b1f4b;
+}
+
+.p-shot-white p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #4a5b7c;
+}
+
+.p-shot-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex: none;
+}
+
+.p-shot-icon-light {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.p-shot-icon-purple {
+  background: #6a35e8;
+  color: #ffffff;
+}
+
+.p-shot-icon-soft {
+  background: #f0ebff;
+  color: #5a28d6;
+  margin-bottom: 14px;
+}
+
+.p-cta-custom .p-cta-trust {
+  margin: 0 0 24px;
+}
+
+@media (max-width: 900px) {
+  .p-shot-grid,
+  .p-shot-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== PAGAMENTI — SFONDO BIANCO PIATTAFORMA + COLORI PERCHÉ NERVA ===== */
+.p-page .t-platform-band.p-platform-white {
+  background: #ffffff !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.12) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.12) !important;
+}
+
+.p-page .p-shot-left {
+  background: linear-gradient(155deg, #0b1f4b 0%, #102b66 100%) !important;
+  color: #ffffff !important;
+}
+
+.p-page .p-shot-left .p-shot-pill {
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.p-page .p-shot-top {
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(0, 71, 171, 0.06) 100%) !important;
+  border: 1px solid rgba(0, 71, 171, 0.16) !important;
+  color: #0b1f4b !important;
+}
+
+.p-page .p-shot-card .t-card-icon-slot {
+  max-width: 240px;
+  min-height: 36px;
+  margin-bottom: 12px;
+}
+
+.p-page .p-shot-left .t-card-icon-slot {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  color: #ffffff !important;
+}
+
+/* ===== PAGAMENTI: RIMUOVI RIGA SOPRA "LA PIATTAFORMA" E CONTIENI RIGA SOTTO "04 SCADENZARIO" ===== */
+.p-page .t-platform-band.p-platform-white {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  position: relative;
+}
+
+.p-page .t-platform-band.p-platform-white::after {
+  content: '';
+  display: block;
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+/* ===== CONTI AZIENDALI (/accounts/) — ALLINEAMENTO TESORERIA & PAGAMENTI ===== */
+.a-page .a-why {
+  padding: 72px 24px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.a-page .a-why h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #0b1f4b;
+  margin: 0 0 32px;
+}
+
+.a-page .a-why h2 .txt-cobalt {
+  color: #0047ab !important;
+}
+
+.a-page .a-card {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform;
+}
+
+.a-page .a-card:hover {
+  transform: translateY(-7px) scale(1.02) !important;
+  box-shadow: 0 22px 46px rgba(11, 31, 75, 0.14) !important;
+}
+
+.a-page .t-platform-band.a-platform-white {
+  background: #ffffff !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  position: relative;
+}
+
+.a-page .t-platform-band.a-platform-white::after {
+  content: '';
+  display: block;
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+/* ===== HERO KICKER ICON + CONTI AZIENDALI (WHY STATICO, CONTO COBALTO, SICUREZZA NAVY) ===== */
+.hero-kicker-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.hero-kicker-row .t-why-pill {
+  margin-bottom: 0 !important;
+}
+
+.hero-kicker-icon.t-card-icon-slot {
+  width: auto !important;
+  min-width: 148px;
+  min-height: 32px;
+  margin-bottom: 0 !important;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.a-page .a-why-static .a-card,
+.a-page .a-page .a-card-nohover,
+.a-page .a-card-nohover {
+  transition: none !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+
+.a-page .a-why-static .a-card:hover,
+.a-page .a-card-nohover:hover {
+  transform: none !important;
+  box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05) !important;
+}
+
+.a-page .t-platform-band.a-platform-cobalt {
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(0, 71, 171, 0.06) 100%) !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.14) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14) !important;
+  position: relative;
+}
+
+.a-page .t-platform-band.a-platform-cobalt::after {
+  content: '';
+  display: block;
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+.a-page .a-security-navy {
+  width: 100%;
+  max-width: none;
+  margin: 48px 0;
+  padding: 84px max(24px, calc((100vw - 1160px) / 2));
+  background: linear-gradient(145deg, #0b1f4b 0%, #003580 100%);
+  color: #ffffff;
+}
+
+.a-page .a-security-navy-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.a-page .a-security-navy-left h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin: 8px 0 14px;
+}
+
+.a-page .a-security-navy-left p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.a-page .a-security-navy-panel {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 24px;
+  padding: 28px 32px;
+  display: grid;
+  gap: 24px;
+}
+
+.a-page .a-security-navy-item {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 20px;
+  align-items: start;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.a-page .a-security-navy-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.a-page .a-security-navy-item .t-card-icon-slot {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  color: #ffffff !important;
+  margin-bottom: 0;
+}
+
+.a-page .a-security-navy-item h3 {
+  margin: 0 0 6px;
+  color: #ffffff;
+  font-size: 1.15rem;
+}
+
+.a-page .a-security-navy-item p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  line-height: 1.58;
+}
+
+@media (max-width: 900px) {
+  .a-page .a-security-navy-inner,
+  .a-page .a-security-navy-item {
+    grid-template-columns: 1fr;
+  }
+
+  .a-page .a-security-navy {
+    padding: 56px 24px;
+  }
+}
+
+/* ===== ICONA DENTRO LA PILLOLA DELLA HERO (HOME, TESORERIA, PAGAMENTI, CONTI) ===== */
+.t-why-pill.t-pill-with-icon,
+.hero-center .eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  vertical-align: middle !important;
+}
+
+.pill-icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px dashed rgba(0, 71, 171, 0.35);
+  background: rgba(0, 71, 171, 0.06);
+  color: #0047ab;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* ===== CONTI AZIENDALI: NESSUNA RIGA SOTTO 05 BUDGET E CONTATTO DIRETTO TRA COBALTO E NAVY ===== */
+.a-page .t-platform-band.a-platform-cobalt {
+  margin-bottom: 0 !important;
+  padding-bottom: 64px !important;
+}
+
+.a-page .t-platform-band.a-platform-cobalt::after {
+  display: none !important;
+  content: none !important;
+}
+
+.a-page .a-security-navy {
+  margin-top: 0 !important;
+}
+
+/* ===== CONTI AZIENDALI — SICUREZZA: PSD2 E GDPR AFFIANCATI CON LINEA VERTICALE ===== */
+.a-page .a-security-navy-panel {
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 0 !important;
+  padding: 28px 0 !important;
+  align-items: stretch !important;
+}
+
+.a-page .a-security-navy-item {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 14px !important;
+  padding: 0 28px !important;
+  border-bottom: 0 !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.a-page .a-security-navy-item:last-child {
+  padding-bottom: 0 !important;
+  border-right: 0 !important;
+}
+
+.a-page .a-security-navy-item .t-card-icon-slot {
+  width: auto !important;
+  min-width: 140px;
+}
+
+@media (max-width: 900px) {
+  .a-page .a-security-navy-panel {
+    grid-template-columns: 1fr !important;
+    padding: 24px 0 !important;
+  }
+
+  .a-page .a-security-navy-item {
+    padding: 20px 24px !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18) !important;
+  }
+
+  .a-page .a-security-navy-item:last-child {
+    border-bottom: 0 !important;
+  }
+}
+
+/* ===== CONTI AZIENDALI — IN 3 PASSAGGI: CARD COBALTO SFOCATA/TRASPARENTE ===== */
+.a-page .a-step-panel {
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(15, 98, 254, 0.08) 100%) !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+  border: 1px solid rgba(0, 71, 171, 0.24) !important;
+  border-radius: 24px !important;
+  padding: 40px 44px !important;
+  box-shadow: 0 18px 42px rgba(0, 71, 171, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.65) !important;
+}
+
+.a-page .a-step-panel .img-slot {
+  background: rgba(255, 255, 255, 0.68) !important;
+  border-color: rgba(0, 71, 171, 0.24) !important;
+}
+
+@media (max-width: 768px) {
+  .a-page .a-step-panel {
+    padding: 28px 22px !important;
+  }
+}
+
+/* ===== CONTI AZIENDALI — ICONE STEP & PALLINI AVANZAMENTO ===== */
+.a-page .a-step-icon-slot.t-card-icon-slot {
+  width: auto !important;
+  min-width: 152px;
+  min-height: 44px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+}
+
+.a-page .a-step-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.a-page .a-step-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 71, 171, 0.22);
+  cursor: pointer;
+  transition: width 0.22s ease, background-color 0.22s ease;
+}
+
+.a-page .a-step-dot.is-active {
+  width: 24px;
+  background: #4f26c8;
+}
+
+/* ===== CONTI AZIENDALI — PALLINI AVANZAMENTO NAVY ===== */
+.a-page .a-step-dot {
+  background: rgba(11, 31, 75, 0.22) !important;
+}
+
+.a-page .a-step-dot.is-active {
+  background: #0b1f4b !important;
+}

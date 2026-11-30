@@ -19,7 +19,7 @@ function Cta() {
       <p>Richiedi una prova gratuita senza impegno.</p>
       <div className="p-cta-trust">
         <span>★ Eccellente <strong>Trustpilot</strong></span>
-        <span>+5000 aziende clienti</span>
+        <span>+5000 imprese clienti</span>
         <span>100% Italiana</span>
       </div>
       <Link className="button primary" href="https://app.avren.it/login">Prova ora</Link>
@@ -52,7 +52,7 @@ const aiSlides = [
     {
       tag: 'COMMERCIALISTA',
       title: 'Condividi con il tuo commercialista',
-      desc: 'Condividi le informazioni chiave con il tuo commercialista e tienilo sempre aggiornato sulla situazione della tua azienda.',
+      desc: 'Condividi le informazioni chiave con il tuo commercialista e tienilo sempre aggiornato sulla situazione della tua impresa.',
       file: 'fatturazione-ai-commercialista.png'
     },
     {
@@ -77,7 +77,7 @@ export default function InvoicingPage() {
     <main className="f-page">
       <section className="f-hero">
         <div className="f-hero-copy">
-          <p className="f-eyebrow f-eyebrow-light">AZIENDA / FATTURAZIONE</p>
+          <p className="f-eyebrow f-eyebrow-light">IMPRESA / FATTURAZIONE</p>
           <span className="f-hero-pill">Software di fatturazione elettronica</span>
           <h1>Tieni le fatture aziendali in ordine in un unico posto</h1>
           <p>Hai tutto quello che ti serve per la fatturazione direttamente su Nerva.</p>
@@ -139,7 +139,7 @@ export default function InvoicingPage() {
         <div className="f-copy">
           <p className="f-eyebrow">03 — IMPORT</p>
           <h2>Importa fatture in formato XML</h2>
-          <p>Importa lo storico dal tuo gestionale attuale su Nerva senza perdere nessun dato importante per la tua azienda.</p>
+          <p>Importa lo storico dal tuo gestionale attuale su Nerva senza perdere nessun dato importante per la tua impresa.</p>
         </div>
         <Slot file="fatturazione-04-xml.png" />
       </section>
@@ -192,7 +192,7 @@ export default function InvoicingPage() {
           </div>
           <div className="f-card f-card-glass">
             <h3>PMI</h3>
-            <p>Tieni sotto controllo i numeri chiave e pianifica la crescita della tua azienda.</p>
+            <p>Tieni sotto controllo i numeri chiave e pianifica la crescita della tua impresa.</p>
           </div>
           <div className="f-card f-card-glass">
             <h3>Commercialisti</h3>
