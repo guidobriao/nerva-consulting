@@ -61,7 +61,7 @@ const COPY = {
         num: "01",
         eyebrow: "Connessioni",
         title: "Collega conti e cassetto fiscale",
-        desc: "Collega in pochi clic i tuoi conti bancari e il cassetto fiscale dell'Agenzia delle Entrate per vedere movimenti e fatture in tempo reale in piattaforma. Connessione PSD2 sicura, nessun CSV.",
+        desc: "Collega in pochi click i tuoi conti bancari e il cassetto fiscale dell'Agenzia delle Entrate per vedere movimenti e fatture in tempo reale in piattaforma. Connessione PSD2 sicura, nessun CSV.",
         file: "tesoreria-02-conti.png",
         flip: false,
       },
@@ -132,13 +132,13 @@ const COPY = {
         href: "/accountants/",
       },
     ],
-    faqEyebrow: "DOMANDE FREQUENTI",
+    faqEyebrow: "Domande frequenti",
     faqTitle: "Hai delle domande?",
     faqs: [
       {
         open: true,
         q: "Come collego i miei conti bancari alla tesoreria?",
-        a: "Colleghi i tuoi conti in pochi clic tramite connessione PSD2, la direttiva europea che regola l'accesso sicuro ai dati bancari. Nerva si integra con tutte le banche italiane e importa in automatico saldi e movimenti: niente CSV, nessuna configurazione manuale. Puoi collegare più conti e vederli aggregati in un'unica vista.",
+        a: "Colleghi i tuoi conti in pochi click tramite connessione PSD2, la direttiva europea che regola l'accesso sicuro ai dati bancari. Nerva si integra con tutte le banche italiane e importa in automatico saldi e movimenti: niente CSV, nessuna configurazione manuale. Puoi collegare più conti e vederli aggregati in un'unica vista.",
       },
       {
         open: false,
@@ -472,6 +472,8 @@ function Cta({ d }) {
   );
 }
 
+
+
 export default function TreasuryPage() {
   const { lang } = useSite();
   const d = COPY[lang] || COPY.it;
@@ -531,8 +533,10 @@ export default function TreasuryPage() {
             key={step.num}
           >
             <div className="t-copy">
-              <div className="t-step-num">{step.num}</div>
-              <p className="t-eyebrow">{step.eyebrow}</p>
+              <div className="t-step-kicker-row">
+            <span className="t-step-num">{step.num}</span>
+            <span className="t-eyebrow">{step.eyebrow}</span>
+          </div>
               <h3>{step.title}</h3>
               <p>{step.desc}</p>
             </div>

@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { usePathname } from 'next/navigation';
 import { ALL_PAGES, LANGUAGES, useSite } from './SiteProvider';
 
@@ -34,24 +35,46 @@ export function Logo({ light = false }) {
   );
 }
 
-export default function Header() {
+function HeaderInner() {
   const pathname = usePathname() || '';
   const { lang, changeLang, currentFlag, t } = useSite();
   const [langOpen, setLangOpen] = useState(false);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
   const lastY = useRef(0);
+  const dropdownRef = useRef(null);
+
+  useEffect(() => {
+    setDropdownOpen(false);
+    setLangOpen(false);
+    setMobileOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     lastY.current = window.scrollY;
     const onScroll = () => {
       const y = window.scrollY;
       setHidden(y > lastY.current && y > 120);
+      if (y > lastY.current && y > 40) {
+        setDropdownOpen(false);
+      }
       lastY.current = y;
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  const closeDropdown = () => {
+    setDropdownOpen(false);
+    if (
+      dropdownRef.current &&
+      document.activeElement &&
+      dropdownRef.current.contains(document.activeElement)
+    ) {
+      document.activeElement.blur();
+    }
+  };
 
   const labelFor = (p) => p.labels[lang] || p.labels.en;
   const visibleFeatures = ALL_PAGES.filter((p) => p.group === 'features' && p.visible);
@@ -68,13 +91,31 @@ export default function Header() {
         {visibleFeatures.length === 1 ? (
           <Link href={visibleFeatures[0].path}>{labelFor(visibleFeatures[0])}</Link>
         ) : visibleFeatures.length > 1 ? (
-          <div className="nav-dropdown">
-            <button type="button">
+          <div
+            ref={dropdownRef}
+            className={`nav-dropdown${dropdownOpen ? ' is-open' : ''}`}
+            onMouseEnter={() => setDropdownOpen(true)}
+            onMouseLeave={closeDropdown}
+          >
+            <button
+              type="button"
+              aria-expanded={dropdownOpen}
+              onClick={() => setDropdownOpen((o) => !o)}
+            >
               {t.features} <ChevronDown size={15} />
             </button>
             <div className="dropdown-panel">
               {visibleFeatures.map((item) => (
-                <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""}>
+                <Link
+                  key={item.key}
+                  href={item.path}
+                  className={
+                    pathname.replace(/\/+$/, '') === item.path.replace(/\/+$/, '')
+                      ? 'is-active-route'
+                      : ''
+                  }
+                  onClick={closeDropdown}
+                >
                   {labelFor(item)}
                 </Link>
               ))}
@@ -83,7 +124,15 @@ export default function Header() {
         ) : null}
 
         {topAfterFeatures.map((item) => (
-          <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""}>
+          <Link
+            key={item.key}
+            href={item.path}
+            className={
+              pathname.replace(/\/+$/, '') === item.path.replace(/\/+$/, '')
+                ? 'is-active-route'
+                : ''
+            }
+          >
             {labelFor(item)}
           </Link>
         ))}
@@ -169,7 +218,16 @@ export default function Header() {
             <div>
               <strong>{t.features}</strong>
               {visibleFeatures.map((item) => (
-                <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""} onClick={() => setMobileOpen(false)}>
+                <Link
+                  key={item.key}
+                  href={item.path}
+                  className={
+                    pathname.replace(/\/+$/, '') === item.path.replace(/\/+$/, '')
+                      ? 'is-active-route'
+                      : ''
+                  }
+                  onClick={() => setMobileOpen(false)}
+                >
                   {labelFor(item)}
                 </Link>
               ))}
@@ -177,7 +235,16 @@ export default function Header() {
           ) : null}
 
           {topAfterFeatures.map((item) => (
-            <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""} onClick={() => setMobileOpen(false)}>
+            <Link
+              key={item.key}
+              href={item.path}
+              className={
+                pathname.replace(/\/+$/, '') === item.path.replace(/\/+$/, '')
+                  ? 'is-active-route'
+                  : ''
+              }
+              onClick={() => setMobileOpen(false)}
+            >
               {labelFor(item)}
             </Link>
           ))}
@@ -190,5 +257,13 @@ export default function Header() {
         </div>
       )}
     </header>
+  );
+}
+
+export default function Header(props) {
+  return (
+    <Suspense fallback={null}>
+      <HeaderInner {...props} />
+    </Suspense>
   );
 }

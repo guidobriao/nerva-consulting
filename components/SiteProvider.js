@@ -16,9 +16,9 @@ function envVisible(envName) {
 const RAW_PAGES = [
   { key: 'treasury', path: '/treasury/', group: 'features', env: 'NEXT_PUBLIC_PAGE_TESORERIA', labels: { en: 'Cash Management', it: 'Tesoreria', pt: 'Tesouraria' } },
   { key: 'payments', path: '/payments/', group: 'features', env: 'NEXT_PUBLIC_PAGE_PAGAMENTI', labels: { en: 'Bill Pay', it: 'Pagamenti', pt: 'Pagamentos' } },
-  { key: 'accounts', path: '/accounts/', group: 'features', env: 'NEXT_PUBLIC_PAGE_CONTI', labels: { en: 'Business Accounts', it: 'Conti Aziendali', pt: 'Contas Empresariais' } },
+  { key: 'accounts', path: '/accounts/', group: 'features', env: 'NEXT_PUBLIC_PAGE_CONTI', labels: { en: 'Business Accounts', it: 'Conti aziendali', pt: 'Contas Empresariais' } },
   { key: 'invoicing', path: '/invoicing/', group: 'features', env: 'NEXT_PUBLIC_PAGE_FATTURAZIONE', labels: { en: 'Invoicing', it: 'Fatturazione', pt: 'Faturação' } },
-  { key: 'cards', path: '/cards/', group: 'features', env: 'NEXT_PUBLIC_PAGE_CARTE', labels: { en: 'Corporate Cards', it: 'Carte Aziendali', pt: 'Cartões Empresariais' } },
+  { key: 'cards', path: '/cards/', group: 'features', env: 'NEXT_PUBLIC_PAGE_CARTE', labels: { en: 'Corporate Cards', it: 'Carte aziendali', pt: 'Cartões Empresariais' } },
   { key: 'company-setup', path: '/company-setup/', group: 'features', env: 'NEXT_PUBLIC_PAGE_APERTURA_AZIENDA', labels: { en: 'Company Registration', it: 'Apertura nuova impresa', pt: 'Abertura de empresa' } },
   { key: 'guido', path: '/guido/', group: 'features', env: 'NEXT_PUBLIC_PAGE_AGENTE_AI', labels: { en: 'AI Assistant', it: 'Assistente AI', pt: 'Assistente de IA' } },
   { key: 'accountants', path: '/accountants/', group: 'features', env: 'NEXT_PUBLIC_PAGE_COMMERCIALISTI', labels: { en: 'Accountants', it: 'Commercialisti', pt: 'Contabilistas' } },

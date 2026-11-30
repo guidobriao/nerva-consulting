@@ -42,7 +42,7 @@ const COPY = {
       {
         icon: 'cards-why-2.svg',
         title: 'Limiti e regole su misura',
-        desc: 'Imposta limiti di spesa, prelievi, pagamenti online ed esteri per ogni carta e blocca o riattiva in un clic.',
+        desc: 'Imposta limiti di spesa, prelievi, pagamenti online ed esteri per ogni carta e blocca o riattiva in un click.',
       },
       {
         icon: 'cards-why-3.svg',
@@ -140,7 +140,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'DOMANDE FREQUENTI',
+    faqEyebrow: 'Domande frequenti',
     faqTitle: 'Hai delle domande?',
     faqs: [
       {
@@ -292,7 +292,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'DOMANDE FREQUENTI',
+    faqEyebrow: 'Domande frequenti',
     faqTitle: 'Hai delle domande?',
     faqs: [
       {
@@ -444,7 +444,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'DOMANDE FREQUENTI',
+    faqEyebrow: 'Domande frequenti',
     faqTitle: 'Hai delle domande?',
     faqs: [
       {
@@ -493,6 +493,8 @@ function Cta({ d }) {
     </section>
   );
 }
+
+
 
 export default function CardsPage() {
   const { lang } = useSite();

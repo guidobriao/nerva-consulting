@@ -115,7 +115,10 @@ button, input, select, textarea { font: inherit; }
   gap: 2px;
   z-index: 50;
 }
-.nav-dropdown:hover .dropdown-panel, .nav-dropdown:focus-within .dropdown-panel { display: flex; }
+.nav-dropdown:hover .dropdown-panel,
+.nav-dropdown.is-open .dropdown-panel {
+  display: flex;
+}
 .dropdown-panel a { padding: 9px 12px; border-radius: 0.75rem; font-size: 0.88rem; }
 .dropdown-panel a:hover { background: rgba(0, 71, 171, 0.06); }
 .header-actions { display: flex; align-items: center; gap: 12px; }
@@ -4536,4 +4539,734 @@ main[class*="-page"] .button.primary:hover {
 /* ===== APERTURA NUOVE AZIENDE: "GRAZIE ALL'AI" IN AZZURRO CHIARO SU CTA FINALE ===== */
 .ap-page .p-cta h2 .txt-cobalt {
   color: #60a5fa !important;
+}
+
+/* ===== AI ASSISTANT (/guido/): HERO BIANCA, GIGACARD TAB/PANNELLO, 4 BARRE STEP & VS FULL-BLEED ===== */
+.prl-page .prl-hero {
+  background: #ffffff !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.prl-page .prl-btn-secondary {
+  background: transparent !important;
+  color: var(--navy) !important;
+  border: 1.5px solid rgba(11, 31, 75, 0.28) !important;
+  box-shadow: none !important;
+}
+
+.prl-page .prl-btn-secondary:hover {
+  background: rgba(11, 31, 75, 0.05) !important;
+}
+
+.prl-page .prl-tabs-gigacard {
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.16);
+  border-radius: 24px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 30px rgba(11, 31, 75, 0.05);
+}
+
+.prl-page .prl-tabs-gigacard .prl-tabs {
+  margin-bottom: 0;
+}
+
+.prl-page .prl-panel-gigacard {
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(28, 98, 212, 0.08) 100%);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 16px 38px rgba(11, 31, 75, 0.07);
+}
+
+.prl-page .prl-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.prl-page .prl-step {
+  position: relative;
+}
+
+.prl-page .prl-step-bar {
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--cobalt);
+  margin-bottom: 16px;
+}
+
+
+@media (max-width: 900px) {
+  .prl-page .prl-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prl-page .prl-panel-gigacard {
+    padding: 22px 18px;
+  }
+}
+
+/* ===== AI ASSISTANT (/guido/) — ASSETTO DEFINITIVO ===== */
+.prl-page .prl-hero-actions .button.ghost {
+  background: #ffffff !important;
+  color: var(--navy) !important;
+  border: 1px solid rgba(11, 31, 75, 0.22) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06) !important;
+}
+
+.prl-page .prl-hero-actions .button.ghost:hover {
+  background: #f5f8ff !important;
+  border-color: rgba(11, 31, 75, 0.35) !important;
+  color: var(--navy) !important;
+}
+
+.prl-page .prl-tabs-gigacard {
+  display: inline-flex !important;
+  align-items: center !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-radius: 22px !important;
+  padding: 12px 16px !important;
+  margin-bottom: 24px !important;
+  box-shadow: 0 10px 26px rgba(11, 31, 75, 0.05) !important;
+}
+
+.prl-page .prl-tabs-gigacard .prl-tabs {
+  margin-bottom: 0 !important;
+}
+
+.prl-page .prl-panel-gigacard {
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(28, 98, 212, 0.08) 100%) !important;
+  backdrop-filter: blur(20px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(140%) !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  border-radius: 28px !important;
+  padding: 32px !important;
+  box-shadow: 0 16px 38px rgba(11, 31, 75, 0.07) !important;
+}
+
+.prl-page .prl-q-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-radius: 16px !important;
+  padding: 16px 18px !important;
+  margin-bottom: 12px !important;
+  font-weight: 500 !important;
+  color: var(--navy) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.04) !important;
+}
+
+.prl-page .prl-interactive,
+.prl-page .prl-interactive + .prl-steps,
+.prl-page .prl-steps {
+  border-top: 0 !important;
+}
+
+.prl-page .prl-steps-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+}
+
+.prl-page .prl-step-bar {
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--cobalt);
+  margin-bottom: 16px;
+}
+
+.prl-page .prl-vs {
+  width: auto !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 72px 24px !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.12) !important;
+  border-bottom: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.prl-page .prl-table {
+  display: block !important;
+  background: #fff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-radius: 22px !important;
+  overflow: hidden !important;
+  box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05) !important;
+}
+
+.prl-page .prl-table-head,
+.prl-page .prl-table-row {
+  display: grid !important;
+  grid-template-columns: 180px minmax(0, 1fr) minmax(0, 1fr) !important;
+  gap: 20px !important;
+  align-items: center !important;
+  padding: 18px 24px !important;
+}
+
+.prl-page .prl-table-head {
+  background: var(--snow-tint) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
+}
+
+.prl-page .prl-table-row {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.1) !important;
+}
+
+.prl-page .prl-table-row:last-child {
+  border-bottom: 0 !important;
+}
+
+@media (max-width: 900px) {
+  .prl-page .prl-steps-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .prl-page .prl-panel-gigacard {
+    padding: 22px 18px !important;
+  }
+
+  .prl-page .prl-table-head {
+    display: none !important;
+  }
+
+  .prl-page .prl-table-row {
+    grid-template-columns: 1fr !important;
+    gap: 8px !important;
+  }
+}
+
+/* ===== AI ASSISTANT: TABELLA A 3 COLONNE — COLORE UNIFORME, ICONA & CHECK ☑ ===== */
+main.prl-page .prl-vs .prl-table {
+  display: block !important;
+  width: 100% !important;
+}
+
+main.prl-page .prl-vs .prl-table .prl-table-head,
+main.prl-page .prl-vs .prl-table .prl-table-row {
+  display: grid !important;
+  grid-template-columns: 180px minmax(0, 1fr) minmax(0, 1fr) !important;
+  gap: 24px !important;
+  align-items: center !important;
+}
+
+main.prl-page .prl-vs .prl-col-title-guido {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin: 0 !important;
+}
+
+main.prl-page .prl-vs .prl-guido-icon {
+  width: 18px !important;
+  height: 18px !important;
+  object-fit: contain !important;
+  flex: none !important;
+}
+
+main.prl-page .prl-vs .prl-crit,
+main.prl-page .prl-vs .prl-cell,
+main.prl-page .prl-vs .prl-cell-perla,
+main.prl-page .prl-vs .prl-cell-generic {
+  color: var(--navy) !important;
+  font-weight: 500 !important;
+}
+
+main.prl-page .prl-vs .prl-cell-perla {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+}
+
+main.prl-page .prl-vs .prl-check {
+  color: var(--cobalt) !important;
+  font-size: 1rem !important;
+  line-height: 1.45 !important;
+  flex: none !important;
+}
+
+@media (max-width: 900px) {
+  main.prl-page .prl-vs .prl-table .prl-table-head {
+    display: none !important;
+  }
+  main.prl-page .prl-vs .prl-table .prl-table-row {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== CENTRATURA ORIZZONTALE INTESTAZIONI PAGAMENTI, CONTI, FATTURAZIONE, CARTE, APERTURA & GUIDO AI ===== */
+.p-page .p-why,
+.p-page .p-why-head {
+  text-align: center !important;
+}
+
+.p-page .p-why .p-eyebrow,
+.p-page .p-why h2 {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.a-page .a-why {
+  text-align: center !important;
+}
+
+.a-page .a-why .t-why-pill,
+.a-page .a-why .a-eyebrow,
+.a-page .a-why h2 {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.f-page [class*="ai"] .t-why-pill,
+.f-page [class*="ai"] .p-eyebrow,
+.f-page [class*="ai"] .t-eyebrow,
+.f-page [class*="ai"] h2,
+.f-page [class*="ai"] p {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.c-page [class*="beyond"] .t-why-pill,
+.c-page [class*="beyond"] .c-eyebrow,
+.c-page [class*="beyond"] h2,
+.c-page [class*="beyond"] p,
+.c-page .c-beyond,
+.c-page .c-beyond-head {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.ap-page .ap-include,
+.ap-page .ap-steps,
+.ap-page .ap-better .ap-better-inner {
+  text-align: center !important;
+}
+
+.ap-page .ap-include .t-why-pill,
+.ap-page .ap-include h2,
+.ap-page .ap-include p,
+.ap-page .ap-steps .t-why-pill,
+.ap-page .ap-steps h2,
+.ap-page .ap-steps .ap-sub,
+.ap-page .ap-better .t-why-pill,
+.ap-page .ap-better h2,
+.ap-page .ap-better .ap-better-sub {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.prl-page .prl-features,
+.prl-page .prl-interactive {
+  text-align: center !important;
+}
+
+.prl-page .prl-features .prl-eyebrow,
+.prl-page .prl-features h2,
+.prl-page .prl-interactive .prl-eyebrow,
+.prl-page .prl-interactive h2,
+.prl-page .prl-interactive .prl-sub,
+.prl-page .prl-vs .prl-eyebrow,
+.prl-page .prl-vs h2,
+.prl-page .prl-vs .prl-sub {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.prl-page .prl-interactive .prl-tabs {
+  justify-content: center !important;
+}
+
+.nerva-step-kicker {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 12px 0 !important;
+  vertical-align: middle;
+}
+
+.nerva-step-num-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-radius: 10px !important;
+  padding: 5px 10px !important;
+  font-size: 0.82rem !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.04em !important;
+  box-shadow: 0 4px 12px rgba(11, 31, 75, 0.06) !important;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+
+
+.nerva-step-kicker {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 12px 0 !important;
+  vertical-align: middle;
+}
+
+.nerva-step-num-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-radius: 10px !important;
+  padding: 5px 10px !important;
+  font-size: 0.82rem !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.04em !important;
+  box-shadow: 0 4px 12px rgba(11, 31, 75, 0.06) !important;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+
+
+
+/* ===== APERTURA NUOVA AZIENDA — NUMERO COBALTO IN CARD BIANCA + TITOLO COBALTO ACCANTO (NON CENTRATO) ===== */
+.ap-page .ap-step {
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+.ap-page .ap-step-meta-row {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 10px 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-align: left !important;
+  align-self: flex-start !important;
+}
+
+.ap-page .ap-step-num-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  border-radius: 10px !important;
+  padding: 5px 10px !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.04em !important;
+  box-shadow: 0 4px 12px rgba(11, 31, 75, 0.06) !important;
+  flex-shrink: 0;
+}
+
+.ap-page .ap-step-label-side {
+  color: #0047ab !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  text-transform: none !important;
+  text-align: left !important;
+}
+.ap-page .ap-step-meta-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ap-page .ap-step-num-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #0047ab;
+  border: 1px solid rgba(0, 71, 171, 0.2);
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 12px rgba(11, 31, 75, 0.06);
+  flex-shrink: 0;
+}
+
+.ap-page .ap-step-label-side {
+  color: #0047ab;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-transform: none;
+}
+
+/* ===== TITOLETTI IN CARD BIANCA CON TESTO NAVY E SENZA TUTTO MAIUSCOLO ===== */
+.eyebrow,
+.p-eyebrow,
+.a-eyebrow,
+.ap-eyebrow,
+.c-eyebrow,
+.car-eyebrow,
+.abt-eyebrow,
+.acc-eyebrow,
+.t-eyebrow,
+.f-eyebrow,
+.prl-eyebrow,
+.prc-eyebrow,
+.blg-eyebrow,
+.t-why-pill,
+.ap-hero-pill,
+.acc-hero-pill,
+.t-hero-pill,
+.prl-pill,
+.prc-pill,
+.c-beyond-title.t-why-pill,
+.audience2 .eyebrow,
+.what-group-band .what .h2big,
+.p-faq .p-eyebrow,
+.t-faq .t-eyebrow,
+.acc-intro-head .acc-eyebrow,
+.prc-features.prc-eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(11, 31, 75, 0.16) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06) !important;
+  border-radius: 12px !important;
+  padding: 6px 14px !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+}
+
+/* ===== STILE CARD BIANCA + TESTO NAVY SU "DOMANDE SUGGERITE · ..." IN ASSISTENTE AI ===== */
+.prl-page .prl-q-head,
+.prl-page [class*="suggested"],
+.prl-page [class*="domande-suggerite"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(11, 31, 75, 0.16) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06) !important;
+  border-radius: 12px !important;
+  padding: 6px 14px !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+}
+
+/* ===== OVERRIDE FINALE: TUTTI I TITOLETTI MODIFICATI IN BLU COBALTO (#0047ab) ===== */
+.eyebrow,
+.p-eyebrow,
+.a-eyebrow,
+.ap-eyebrow,
+.c-eyebrow,
+.car-eyebrow,
+.abt-eyebrow,
+.acc-eyebrow,
+.t-eyebrow,
+.f-eyebrow,
+.prl-eyebrow,
+.prc-eyebrow,
+.blg-eyebrow,
+.t-why-pill,
+.ap-hero-pill,
+.acc-hero-pill,
+.t-hero-pill,
+.prl-pill,
+.prc-pill,
+.c-beyond-title.t-why-pill,
+.audience2 .eyebrow,
+.what-group-band .what .h2big,
+.p-faq .p-eyebrow,
+.t-faq .t-eyebrow,
+.acc-intro-head .acc-eyebrow,
+.prc-features.prc-eyebrow,
+.prl-page .prl-q-head,
+.prl-page [class*="suggested"],
+.prl-page [class*="domande-suggerite"],
+.ap-page .ap-step-label-side {
+  color: #0047ab !important;
+  border-color: rgba(0, 71, 171, 0.22) !important;
+}
+
+/* ===== HOME: "BUSINESS FINANCIAL MANAGEMENT" IN COBALTO + ALLINEAMENTO 01/02/03 ===== */
+.hero-center .eyebrow {
+  color: #0047ab !important;
+}
+
+.num-block .nerva-step-kicker,
+.num-block .num-kicker-row {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 0 12px 0 !important;
+}
+
+.num-block .nerva-step-num-card,
+.num-block .num-label {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  height: auto !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  border-radius: 10px !important;
+  padding: 5px 10px !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.04em !important;
+  box-shadow: 0 4px 12px rgba(11, 31, 75, 0.06) !important;
+  text-transform: none !important;
+  margin: 0 !important;
+}
+
+.num-block .nerva-step-label-cobalt,
+.num-block .num-name {
+  display: inline !important;
+  color: #0047ab !important;
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+/* ===== HOME: "AI ASSISTANT DI NERVA", "IMPRESE" E "COMMERCIALISTI" IN COBALTO E NON TUTTO MAIUSCOLO ===== */
+.agentica .eyebrow,
+.audience2 .duo-tag,
+.duo-tag {
+  color: #0047ab !important;
+  text-transform: none !important;
+}
+
+/* ===== HOME: "IMPRESE" E "COMMERCIALISTI" IN COBALTO E CENTRATI ORIZZONTALMENTE NELLA CARD ===== */
+.audience2 .duo article .duo-tag,
+.audience2 .biz .duo-tag,
+.audience2 .acc .duo-tag,
+.duo-tag {
+  color: #0047ab !important;
+  text-transform: none !important;
+  align-self: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+/* ===== TESORERIA (E STEP CONDIVISI): MAGGIORE SPAZIO ORIZZONTALE TRA NUMERO E TITOLETTO ===== */
+.t-platform-band .nerva-step-kicker,
+.nerva-step-kicker {
+  gap: 16px !important;
+}
+
+/* ===== FIX SPAZIO ORIZZONTALE TRA NUMERO E TITOLETTO (01 CONNESSIONI..04 PREVISIONALE) ===== */
+.t-page .t-platform-band .nerva-step-kicker,
+.t-platform-band .nerva-step-kicker,
+.nerva-step-kicker {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 24px !important;
+  column-gap: 24px !important;
+}
+
+.t-page .t-platform-band .nerva-step-kicker > * + *,
+.nerva-step-kicker > * + * {
+  margin-left: 8px !important;
+}
+
+/* ===== TESORERIA: SPAZIO ORIZZONTALE REALE TRA NUMERO (01..04) E TITOLETTO ===== */
+.t-page .t-platform-band .t-step-kicker-row,
+.t-platform-band .t-step-kicker-row {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 18px !important;
+  column-gap: 18px !important;
+  margin: 0 0 12px 0 !important;
+}
+
+.t-page .t-platform-band .t-step-kicker-row .t-step-num,
+.t-platform-band .t-step-kicker-row .t-step-num {
+  margin: 0 6px 0 0 !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  border-radius: 10px !important;
+  padding: 5px 10px !important;
+}
+
+.t-page .t-platform-band .t-step-kicker-row .t-eyebrow,
+.t-platform-band .t-step-kicker-row .t-eyebrow {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #0047ab !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+}
+
+/* ===== HOME (01..03): RIAVVICINA TITOLETTO AL NUMERO ===== */
+.num-block .nerva-step-kicker,
+.num-block .num-kicker-row,
+.num-block .num-label-row {
+  gap: 6px !important;
+  column-gap: 6px !important;
+}
+
+.num-block .nerva-step-kicker > * + *,
+.num-block .num-kicker-row > * + *,
+.num-block .num-label-row > * + *,
+.num-block .num-label + .num-name,
+.num-block .nerva-step-num-card + .nerva-step-label-cobalt {
+  margin-left: 4px !important;
+}
+
+.num-block .num-label,
+.num-block .nerva-step-num-card {
+  margin-right: 0 !important;
 }

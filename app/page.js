@@ -98,7 +98,7 @@ const HOME_COPY = {
       'Registrazione veloce di fatture e movimenti',
       'Caricamento e invio di autofatture estere',
       'Importazione del registro cespiti e rilevazione in fattura',
-      'Generazione e pagamento F24 in pochi clic',
+      'Generazione e pagamento F24 in pochi click',
     ],
     accCta: 'Per commercialisti',
     whatTitle: 'Cosa fa Nerva',
@@ -184,6 +184,8 @@ const HOME_COPY = {
     ctaSub: 'Peça um teste gratuito sem compromisso.',
   },
 };
+
+
 
 export default function Home() {
   const { lang } = useSite();

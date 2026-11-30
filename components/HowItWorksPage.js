@@ -5,7 +5,7 @@ export default function HowItWorksPage() {
     <main className="hiw-page">
       <section className="hiw-shell section-shell">
         <div className="hiw-form-card">
-          <h1>Prova Nerva in pochi clic</h1>
+          <h1>Prova Nerva in pochi click</h1>
           <p className="hiw-sub">Prova gratuita, senza carta di credito.</p>
           <form className="hiw-form" action="https://app.avren.it/login">
             <label>

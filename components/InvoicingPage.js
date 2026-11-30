@@ -64,7 +64,7 @@ const COPY = {
         num: '01',
         eyebrow: 'Cassetto fiscale',
         title: 'Collega il tuo cassetto fiscale',
-        desc: 'Colleghi il cassetto fiscale in pochi clic tramite delega: da quel momento le fatture emesse e ricevute arrivano in automatico in Nerva, senza dover scaricare o caricare nulla manualmente.',
+        desc: 'Colleghi il cassetto fiscale in pochi click tramite delega: da quel momento le fatture emesse e ricevute arrivano in automatico in Nerva, senza dover scaricare o caricare nulla manualmente.',
         file: 'fatturazione-02-cassetto.png',
         flip: false,
       },
@@ -96,7 +96,7 @@ const COPY = {
           icon: 'invoicing-ai-1.svg',
           tag: 'DOCUMENTI',
           title: 'Crea preventivi e DDT',
-          desc: 'Crea preventivi e trasformali in fattura con un clic, ed emetti documenti di trasporto direttamente su Nerva.',
+          desc: 'Crea preventivi e trasformali in fattura con un click, ed emetti documenti di trasporto direttamente su Nerva.',
           file: 'fatturazione-ai-preventivi-ddt.png',
         },
         {
@@ -126,7 +126,7 @@ const COPY = {
           icon: 'invoicing-ai-5.svg',
           tag: 'CLIENTI',
           title: 'Invia la copia di cortesia in automatico',
-          desc: 'Con la fatturazione di Nerva puoi impostare l\x27invio di una copia di cortesia della fattura in un clic.',
+          desc: 'Con la fatturazione di Nerva puoi impostare l\x27invio di una copia di cortesia della fattura in un click.',
           file: 'fatturazione-ai-copia-cortesia.png',
         },
         {
@@ -160,13 +160,13 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'DOMANDE FREQUENTI',
+    faqEyebrow: 'Domande frequenti',
     faqTitle: 'Hai delle domande?',
     faqs: [
       {
         open: true,
         q: 'Come collego il cassetto fiscale a Nerva?',
-        a: 'Colleghi il cassetto fiscale in pochi clic tramite delega: da quel momento le fatture emesse e ricevute arrivano in automatico in Nerva, senza dover scaricare o caricare nulla manualmente.',
+        a: 'Colleghi il cassetto fiscale in pochi click tramite delega: da quel momento le fatture emesse e ricevute arrivano in automatico in Nerva, senza dover scaricare o caricare nulla manualmente.',
       },
       {
         open: false,
@@ -331,7 +331,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'DOMANDE FREQUENTI',
+    faqEyebrow: 'Domande frequenti',
     faqTitle: 'Hai delle domande?',
     faqs: [
       {
@@ -502,7 +502,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'DOMANDE FREQUENTI',
+    faqEyebrow: 'Domande frequenti',
     faqTitle: 'Hai delle domande?',
     faqs: [
       {
@@ -551,6 +551,8 @@ function Cta({ d }) {
     </section>
   );
 }
+
+
 
 export default function InvoicingPage() {
   const { lang } = useSite();

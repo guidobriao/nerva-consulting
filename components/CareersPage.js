@@ -379,7 +379,6 @@ export default function CareersPage() {
         </div>
         <div className="car-cta-trust">
           <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-          <span>+5000 imprese clienti</span>
           <span>🇮🇹 100% Italiana</span>
         </div>
         <p className="car-privacy-note">

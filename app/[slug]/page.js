@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import { isPageEnabled } from '@/config/pages';
 import TreasuryPage from '@/components/TreasuryPage';
@@ -34,7 +35,7 @@ const PATH_TO_KEY = {
   '/tools/': 'tools',
 };
 
-export default async function Page({ params, searchParams }) {
+async function SlugResolver({ params, searchParams }) {
   const { slug } = await params;
   const resolvedSearchParams = (await searchParams) || {};
   const path = `/${slug}/`;
@@ -67,4 +68,12 @@ export default async function Page({ params, searchParams }) {
   if (editorial[path]) return <EditorialPage data={editorial[path]} career={path === '/careers/'} />;
   if (path === '/tools/') return <ResourceHub />;
   notFound();
+}
+
+export default function Page(props) {
+  return (
+    <Suspense fallback={null}>
+      <SlugResolver {...props} />
+    </Suspense>
+  );
 }

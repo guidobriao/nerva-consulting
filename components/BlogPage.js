@@ -285,7 +285,6 @@ export default function BlogPage() {
           <p>Richiedi una prova gratuita senza impegno.</p>
           <div className="blg-trust-row">
             <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-            <span>+5000 imprese clienti</span>
             <span>🇮🇹 100% Italiana</span>
           </div>
           <Link href="https://app.avren.it/login" className="button dark">

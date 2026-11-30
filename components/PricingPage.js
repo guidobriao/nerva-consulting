@@ -107,7 +107,6 @@ export default function PricingPage() {
           </p>
           <div className="prc-trust">
             <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-            <span>+5000 imprese clienti</span>
             <span>🇮🇹 100% Italiana</span>
           </div>
 
@@ -232,7 +231,6 @@ export default function PricingPage() {
         <p>Richiedi una prova gratuita senza impegno.</p>
         <div className="prc-trust">
           <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-          <span>+5000 imprese clienti</span>
           <span>🇮🇹 100% Italiana</span>
         </div>
         <Link className="button dark" href="https://app.avren.it/login">Prova ora</Link>
