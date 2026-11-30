@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { isPageEnabled } from '@/config/pages';
 import TreasuryPage from '@/components/TreasuryPage';
 import PaymentsPage from '@/components/PaymentsPage';
 import AccountsPage from '@/components/AccountsPage';
@@ -15,21 +16,22 @@ import { OpenPositionsPage, SpontaneousApplicationPage } from '@/components/Jobs
 import { EditorialPage, ResourceHub } from './ui';
 import { editorial } from '@/lib/data';
 
-const ENV_FLAGS = {
-  '/treasury/': 'NEXT_PUBLIC_PAGE_TESORERIA',
-  '/payments/': 'NEXT_PUBLIC_PAGE_PAGAMENTI',
-  '/accounts/': 'NEXT_PUBLIC_PAGE_CONTI',
-  '/invoicing/': 'NEXT_PUBLIC_PAGE_FATTURAZIONE',
-  '/cards/': 'NEXT_PUBLIC_PAGE_CARTE',
-  '/company-setup/': 'NEXT_PUBLIC_PAGE_APERTURA_AZIENDA',
-  '/guido/': 'NEXT_PUBLIC_PAGE_AGENTE_AI',
-  '/accountants/': 'NEXT_PUBLIC_PAGE_COMMERCIALISTI',
-  '/consulting/': 'NEXT_PUBLIC_PAGE_CONSULTING',
-  '/pricing/': 'NEXT_PUBLIC_PAGE_PREZZI',
-  '/about-us/': 'NEXT_PUBLIC_PAGE_CHI_SIAMO',
-  '/careers/': 'NEXT_PUBLIC_PAGE_LAVORA_CON_NOI',
-  '/blog/': 'NEXT_PUBLIC_PAGE_BLOG',
-  '/tools/': 'NEXT_PUBLIC_PAGE_RISORSE',
+const PATH_TO_KEY = {
+  '/treasury/': 'treasury',
+  '/payments/': 'payments',
+  '/accounts/': 'accounts',
+  '/invoicing/': 'invoicing',
+  '/cards/': 'cards',
+  '/company-setup/': 'company-setup',
+  '/guido/': 'guido',
+  '/perla/': 'guido',
+  '/accountants/': 'accountants',
+  '/consulting/': 'consulting',
+  '/pricing/': 'pricing',
+  '/about-us/': 'about-us',
+  '/careers/': 'careers',
+  '/blog/': 'blog',
+  '/tools/': 'tools',
 };
 
 export default async function Page({ params, searchParams }) {
@@ -37,8 +39,8 @@ export default async function Page({ params, searchParams }) {
   const resolvedSearchParams = (await searchParams) || {};
   const path = `/${slug}/`;
 
-  const flag = ENV_FLAGS[path];
-  if (flag && process.env[flag] === 'FALSE') notFound();
+  const pageKey = PATH_TO_KEY[path];
+  if (pageKey && !isPageEnabled(pageKey)) notFound();
 
   if (path === '/treasury/') return <TreasuryPage />;
   if (path === '/payments/') return <PaymentsPage />;

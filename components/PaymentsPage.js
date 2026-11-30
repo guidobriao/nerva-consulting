@@ -58,9 +58,6 @@ export default function PaymentsPage() {
             <Link className="btn btn-primary" href="https://app.avren.it/login">
               Prova ora
             </Link>
-            <Link className="btn btn-ghost" href="/how-it-works/">
-              Come funziona
-            </Link>
           </div>
         </div>
         <Slot file="pagamenti-01-hero.png" />
@@ -179,16 +176,6 @@ export default function PaymentsPage() {
         <div className="t-why-pill">A CHI CI RIVOLGIAMO</div>
         <h2>Per chi è pensata Nerva</h2>
         <div className="t-cards t-cards-3">
-          <Link href="/how-it-works/" className="t-card t-audience-link">
-            <IconSlot file="payments-target-1.svg" />
-            <h3>Microimprese</h3>
-            <p>Fatture, pagamenti, scadenze: gestisci tutto in un&apos;unica piattaforma.</p>
-          </Link>
-          <Link href="/how-it-works/" className="t-card t-audience-link">
-            <IconSlot file="payments-target-2.svg" />
-            <h3>PMI</h3>
-            <p>Tieni sotto controllo i numeri chiave e pianifica la crescita della tua impresa.</p>
-          </Link>
           <Link href="/accountants/" className="t-card t-audience-link">
             <IconSlot file="payments-target-3.svg" />
             <h3>Commercialisti</h3>

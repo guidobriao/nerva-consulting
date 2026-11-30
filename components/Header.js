@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { ALL_PAGES, LANGUAGES, useSite } from './SiteProvider';
 
 export const routes = {
@@ -34,6 +35,7 @@ export function Logo({ light = false }) {
 }
 
 export default function Header() {
+  const pathname = usePathname() || '';
   const { lang, changeLang, currentFlag, t } = useSite();
   const [langOpen, setLangOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -72,7 +74,7 @@ export default function Header() {
             </button>
             <div className="dropdown-panel">
               {visibleFeatures.map((item) => (
-                <Link key={item.key} href={item.path}>
+                <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""}>
                   {labelFor(item)}
                 </Link>
               ))}
@@ -81,7 +83,7 @@ export default function Header() {
         ) : null}
 
         {topAfterFeatures.map((item) => (
-          <Link key={item.key} href={item.path}>
+          <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""}>
             {labelFor(item)}
           </Link>
         ))}
@@ -167,7 +169,7 @@ export default function Header() {
             <div>
               <strong>{t.features}</strong>
               {visibleFeatures.map((item) => (
-                <Link key={item.key} href={item.path} onClick={() => setMobileOpen(false)}>
+                <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""} onClick={() => setMobileOpen(false)}>
                   {labelFor(item)}
                 </Link>
               ))}
@@ -175,7 +177,7 @@ export default function Header() {
           ) : null}
 
           {topAfterFeatures.map((item) => (
-            <Link key={item.key} href={item.path} onClick={() => setMobileOpen(false)}>
+            <Link key={item.key} href={item.path} className={pathname.replace(/\/+$/, "") === item.path.replace(/\/+$/, "") ? "is-active-route" : ""} onClick={() => setMobileOpen(false)}>
               {labelFor(item)}
             </Link>
           ))}

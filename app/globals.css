@@ -3195,3 +3195,563 @@ main[class*="-page"] .button.primary:hover {
 .a-page .a-step-dot.is-active {
   background: #0b1f4b !important;
 }
+
+/* ===== FATTURAZIONE (/invoicing/) — ALLINEAMENTO CONTI AZIENDALI & TESORERIA ===== */
+.f-page {
+  color: #0b1f4b;
+}
+
+.f-page .txt-cobalt {
+  color: #0047ab !important;
+}
+
+.f-page .f-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  background: linear-gradient(135deg, #eef4ff 0%, #e1ecff 100%);
+  border: 1px solid rgba(0, 71, 171, 0.14);
+  border-radius: 24px;
+  padding: 56px;
+  margin: 24px auto 64px;
+  max-width: 1160px;
+}
+
+.f-page .f-hero h1 {
+  color: #0b1f4b;
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
+.f-page .f-hero p {
+  color: #4a5b7c;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.f-page .f-hero-pill {
+  display: inline-block;
+  background: #ffffff;
+  color: #0b1f4b;
+  border: 1px solid rgba(0, 71, 171, 0.14);
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06);
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.f-page .f-hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.f-page .f-btn-ghost {
+  background: #ffffff;
+  color: #0b1f4b;
+  border-color: rgba(0, 71, 171, 0.22);
+}
+
+.f-page .f-why,
+.f-page .f-intro-head,
+.f-page .f-section,
+.f-page .f-ai-block {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.f-page .f-intro-head {
+  padding-bottom: 8px;
+}
+
+.f-page .f-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  border-top: 1px solid rgba(0, 71, 171, 0.12);
+}
+
+.f-page .f-flip > .f-copy {
+  order: 2;
+}
+
+.f-page .f-eyebrow {
+  color: #0047ab;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.f-page .f-eyebrow-light {
+  color: #0047ab;
+}
+
+.f-page .f-cards {
+  display: grid;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.f-page .f-cards-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.f-page .f-cards-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.f-page .f-card,
+.f-page .f-ai-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.14);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.f-page .f-card:hover,
+.f-page .f-ai-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 20px 44px rgba(11, 31, 75, 0.13);
+}
+
+.f-page .f-ai-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.f-page .f-carousel-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.f-page .f-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  background: #ffffff;
+  color: #0b1f4b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.f-page .f-icon-btn:hover {
+  background: #eef4ff;
+}
+
+.f-page .f-audience {
+  width: 100%;
+  max-width: none;
+  margin: 48px 0;
+  padding: 84px max(24px, calc((100vw - 1160px) / 2));
+  background: linear-gradient(145deg, #0b1f4b 0%, #003580 100%);
+  color: #ffffff;
+}
+
+.f-page .f-audience h2,
+.f-page .f-audience .f-eyebrow-light {
+  color: #ffffff;
+}
+
+.f-page .f-audience .f-cards {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.f-page .f-card-glass {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.f-page .f-card-glass h3 {
+  color: #ffffff;
+}
+
+.f-page .f-card-glass p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 900px) {
+  .f-page .f-hero,
+  .f-page .f-section,
+  .f-page .f-cards-3,
+  .f-page .f-cards-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .f-page .f-hero {
+    padding: 36px 24px;
+  }
+
+  .f-page .f-flip > .f-copy {
+    order: 0;
+  }
+}
+
+/* ===== FATTURAZIONE (/invoicing/) — ALLINEAMENTO NUOVI CONTI AZIENDALI & TESORERIA ===== */
+.f-page {
+  color: #0b1f4b;
+}
+
+.f-page .f-ai-block {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.f-page .f-ai-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.f-page .f-ai-header h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #0b1f4b;
+  margin: 0;
+}
+
+.f-page .f-carousel-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.f-page .f-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  background: #ffffff;
+  color: #0b1f4b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.f-page .f-icon-btn:hover {
+  background: #eef4ff;
+}
+
+.f-page .f-ai-card .t-eyebrow {
+  color: #0047ab;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+/* ===== FATTURAZIONE — NESSUN MOVIMENTO AL PASSAGGIO DEL CURSORE SULLE 6 CARD AI ===== */
+.f-page .f-ai-card-nohover,
+.t-page.f-page .f-ai-card-nohover {
+  transition: none !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+
+.f-page .f-ai-card-nohover:hover,
+.t-page.f-page .f-ai-card-nohover:hover {
+  transform: none !important;
+  box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05) !important;
+}
+
+/* ===== CARTE AZIENDALI (/cards/) — ALLINEAMENTO NUOVI CONTI AZIENDALI & TESORERIA ===== */
+.c-page {
+  color: #0b1f4b;
+}
+
+.c-page .c-steps {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.c-page .c-steps-head h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #0b1f4b;
+  margin: 8px 0 28px;
+}
+
+.c-page .c-step-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.c-page .c-step-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 71, 171, 0.16);
+  background: #ffffff;
+  color: #0b1f4b;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.c-page .c-step-tab.is-active {
+  background: #0b1f4b;
+  color: #ffffff;
+  border-color: #0b1f4b;
+}
+
+.c-page .c-step-num {
+  font-size: 0.8rem;
+  font-weight: 800;
+  opacity: 0.85;
+}
+
+.c-page .c-step-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(15, 98, 254, 0.08) 100%);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(0, 71, 171, 0.24);
+  border-radius: 24px;
+  padding: 40px 44px;
+  box-shadow: 0 18px 42px rgba(0, 71, 171, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.c-page .c-step-panel .img-slot {
+  background: rgba(255, 255, 255, 0.68);
+  border-color: rgba(0, 71, 171, 0.24);
+}
+
+.c-page .c-step-icon-slot.t-card-icon-slot {
+  width: auto !important;
+  min-width: 152px;
+  min-height: 44px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+}
+
+.c-page .c-step-copy h3 {
+  color: #0b1f4b;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.c-page .c-step-copy p {
+  color: #4a5b7c;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.c-page .c-step-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.c-page .c-step-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(11, 31, 75, 0.22);
+  cursor: pointer;
+  transition: width 0.22s ease, background-color 0.22s ease;
+}
+
+.c-page .c-step-dot.is-active {
+  width: 24px;
+  background: #0b1f4b;
+}
+
+@media (max-width: 900px) {
+  .c-page .c-step-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .c-page .c-step-panel {
+    grid-template-columns: 1fr;
+    padding: 28px 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .c-page .c-step-tabs {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== EVIDENZIA VOCE ATTIVA NEL MENU A TENDINA STRUMENTI ===== */
+.dropdown-panel a.is-active-route,
+.mobile-menu a.is-active-route {
+  background: rgba(0, 71, 171, 0.1);
+  color: #0047ab;
+  font-weight: 700;
+}
+
+/* ===== CARTE AZIENDALI — BLOCCO "LE CARTE" SU SFONDO BIANCO ===== */
+.c-page .t-platform-band {
+  background: #ffffff !important;
+}
+
+/* ===== FRECCE STEP CONTI & CARTE + RIMOZIONE RIGHE + SLOT CONTENUTO ===== */
+.a-step-carousel,
+.c-step-carousel {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 16px;
+}
+
+.a-step-arrow,
+.c-step-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #d5dbe6;
+  background: #ffffff;
+  color: #0b1f4b;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.a-step-arrow:hover,
+.c-step-arrow:hover {
+  background: #eef4ff;
+  border-color: #0047ab;
+  transform: translateY(-1px);
+}
+
+/* Rimuove la riga orizzontale prima di "Le carte — Cosa puoi fare con le carte di Nerva" */
+.c-page .c-intro-head,
+.c-page #come-funziona {
+  border-top: 0 !important;
+}
+
+/* Rimuove la riga orizzontale dopo la sezione 03 (carte-05-fisica-virtuale.png) */
+.c-page .c-section:last-of-type,
+.c-page .c-section:last-of-type + .c-steps,
+.c-page .c-steps {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* Mantiene carte-05-fisica-virtuale.png dentro i margini del contenitore, mai edge-to-edge */
+.c-page .c-slot-contained,
+.c-page .c-section:last-of-type .img-slot {
+  width: 100%;
+  max-width: 560px;
+  justify-self: center;
+}
+
+@media (max-width: 700px) {
+  .a-step-carousel,
+  .c-step-carousel {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 8px;
+  }
+
+  .a-step-arrow,
+  .c-step-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+}
+
+/* ===== FIX DEFINITIVO FRECCE, PALLINI, RIGHE E SLOT CARTE-05 ===== */
+.a-page .a-step-carousel,
+.c-page .c-step-carousel {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.a-page .a-step-dots,
+.c-page .c-step-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+  width: 100%;
+}
+
+/* Rimuove la riga orizzontale prima di "Le carte — Cosa puoi fare con le carte di Nerva" */
+.c-page .t-platform-band,
+.c-page .t-platform-band::before,
+.c-page .t-platform-band::after,
+.c-page .t-platform-head {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* Rimuove la riga orizzontale dopo lo step 03 (carte-05-fisica-virtuale.png) */
+.c-page .t-platform-band .t-section:last-of-type {
+  border-bottom: 0 !important;
+  padding-bottom: 24px !important;
+}
+
+.c-page .t-platform-band + .c-steps {
+  border-top: 0 !important;
+  padding-top: 24px !important;
+}
+
+/* Evita che carte-05-fisica-virtuale.png si allarghi a tutta larghezza */
+.c-page .c-slot-contained,
+.c-page .t-platform-band .t-section:last-of-type .img-slot {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+@media (max-width: 700px) {
+  .a-page .a-step-carousel,
+  .c-page .c-step-carousel {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 8px;
+  }
+}

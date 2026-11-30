@@ -21,7 +21,7 @@ function IconSlot({ file }) {
 
 const COPY = {
   it: {
-    heroLead: "Gestisci entrate e uscite ",
+    heroLead: "Fai tutti i pagamenti aziendali ",
     heroHighlight: "in un unico posto",
     heroDesc:
       "Saldi, movimenti e previsioni di cassa sempre aggiornati grazie all'AI. Collega i tuoi conti bancari e controlla la cassa della tua impresa da un'unica vista.",
@@ -492,9 +492,6 @@ export default function TreasuryPage() {
           <div className="t-hero-actions">
             <Link className="btn btn-primary" href="https://app.avren.it/login">
               {d.ctaPrimary}
-            </Link>
-            <Link className="btn btn-ghost" href="/how-it-works/">
-              {d.howItWorks}
             </Link>
           </div>
         </div>

@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext, useState, useEffect } from 'react';
+import { isPageEnabled } from '@/config/pages';
 
 export const LANGUAGES = [
   { code: 'en', label: 'English', flag: '🇬🇧' },
@@ -29,7 +30,7 @@ const RAW_PAGES = [
   { key: 'tools', path: '/tools/', env: 'NEXT_PUBLIC_PAGE_RISORSE', labels: { en: 'Tools', it: 'Risorse', pt: 'Recursos' } },
 ];
 
-export const ALL_PAGES = RAW_PAGES.map((p) => ({ ...p, visible: envVisible(p.env) }));
+export const ALL_PAGES = RAW_PAGES.map((p) => ({ ...p, visible: isPageEnabled(p.key) }));
 
 const UI_STRINGS = {
   en: { login: 'Log in', getStarted: 'Get started', features: 'Features' },

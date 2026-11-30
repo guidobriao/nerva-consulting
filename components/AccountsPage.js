@@ -80,9 +80,6 @@ export default function AccountsPage() {
             <Link className="btn btn-primary" href="https://app.avren.it/login">
               Prova ora
             </Link>
-            <Link className="btn btn-ghost" href="/how-it-works/">
-              Come funziona
-            </Link>
           </div>
         </div>
         <Slot file="conti-01-hero.png" />
@@ -244,14 +241,33 @@ export default function AccountsPage() {
             </button>
           ))}
         </div>
-        <div className="a-step-panel">
-          <div className="a-step-copy">
-            <IconSlot file={stepsData[activeStep].icon} className="a-step-icon-slot" />
-            <h3>{stepsData[activeStep].title}</h3>
-            <p>{stepsData[activeStep].desc}</p>
+        <div className="a-step-carousel">
+          <button
+            type="button"
+            className="a-step-arrow a-step-prev"
+            aria-label="Passaggio precedente"
+            onClick={() => setActiveStep((prev) => (prev - 1 + stepsData.length) % stepsData.length)}
+          >
+            &lsaquo;
+          </button>
+          <div className="a-step-panel">
+            <div className="a-step-copy">
+              <IconSlot file={stepsData[activeStep].icon} className="a-step-icon-slot" />
+              <h3>{stepsData[activeStep].title}</h3>
+              <p>{stepsData[activeStep].desc}</p>
+            </div>
+            <Slot file={`conti-07-step-${stepsData[activeStep].n}.png`} />
           </div>
-          <Slot file={`conti-07-step-${stepsData[activeStep].n}.png`} />
+          <button
+            type="button"
+            className="a-step-arrow a-step-next"
+            aria-label="Passaggio successivo"
+            onClick={() => setActiveStep((prev) => (prev + 1) % stepsData.length)}
+          >
+            &rsaquo;
+          </button>
         </div>
+
         <div className="a-step-dots" role="group" aria-label="Stato avanzamento passaggi">
           {stepsData.map((s, idx) => (
             <button
