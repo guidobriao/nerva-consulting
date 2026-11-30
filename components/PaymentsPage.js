@@ -42,7 +42,7 @@ const COPY = {
       },
       {
         num: '02',
-        eyebrow: 'DA PDF',
+        eyebrow: 'Da PDF',
         title: 'Pagamenti da PDF',
         desc: "Carica un documento da pagare (fattura, cedolino, proforma, preventivo): l'AI legge beneficiario, IBAN e importo e compila il bonifico al posto tuo. Tu controlli e confermi.",
         file: 'pagamenti-03-pdf.png',
@@ -50,7 +50,7 @@ const COPY = {
       },
       {
         num: '03',
-        eyebrow: 'BONIFICI',
+        eyebrow: 'Bonifici',
         title: 'Bonifici singoli o massivi',
         desc: 'Disponi un singolo bonifico oppure seleziona i pagamenti che vuoi fare e procedi con un unico invio per tutti. Ideale per pagare più fornitori insieme, senza ripetere ogni volta gli stessi passaggi.',
         file: 'pagamenti-04-bonifici.png',
@@ -58,7 +58,7 @@ const COPY = {
       },
       {
         num: '04',
-        eyebrow: 'SCADENZARIO',
+        eyebrow: 'Scadenzario',
         title: 'Pagamenti da scadenzario in un click',
         desc: 'Registri nello scadenzario F24, bonifici fornitori, stipendi e contributi, anche come ricorrenze, che tornano in lista da sole. Una sola vista con importi, date e stato: sai cosa esce e quando. Il pagamento degli F24 è incluso con il conto Nerva.',
         file: 'pagamenti-04-scadenzario.png',
@@ -150,7 +150,7 @@ const COPY = {
     steps: [
       {
         num: '01',
-        eyebrow: 'TAX PAYMENTS',
+        eyebrow: 'Tax payments',
         title: 'Automated tax form payments',
         desc: 'Pay tax forms online with Nerva: AI extracts the details automatically and you pay in one click. Available with your Nerva account, schedule the payment and we take care of it on the due date.',
         file: 'pagamenti-02-f24.png',
@@ -158,7 +158,7 @@ const COPY = {
       },
       {
         num: '02',
-        eyebrow: 'FROM PDF',
+        eyebrow: 'From PDF',
         title: 'Payments from PDF',
         desc: 'Upload a document to pay (invoice, payslip, proforma, quote): AI reads beneficiary, IBAN, and amount and fills out the transfer for you. You review and confirm.',
         file: 'pagamenti-03-pdf.png',
@@ -166,7 +166,7 @@ const COPY = {
       },
       {
         num: '03',
-        eyebrow: 'TRANSFERS',
+        eyebrow: 'Transfers',
         title: 'Single or batch transfers',
         desc: 'Initiate a single transfer or select the payments you want to make and submit them all in one batch. Ideal for paying multiple suppliers at once without repeating the same steps.',
         file: 'pagamenti-04-bonifici.png',
@@ -174,7 +174,7 @@ const COPY = {
       },
       {
         num: '04',
-        eyebrow: 'PAYMENT SCHEDULE',
+        eyebrow: 'Payment schedule',
         title: 'One-click payments from your schedule',
         desc: 'Record tax filings, supplier transfers, payroll, and contributions in your schedule—including recurring items that reappear automatically. One view with amounts, dates, and status so you know what goes out and when.',
         file: 'pagamenti-04-scadenzario.png',
@@ -267,7 +267,7 @@ const COPY = {
     steps: [
       {
         num: '01',
-        eyebrow: 'IMPOSTOS',
+        eyebrow: 'Impostos',
         title: 'Pagamentos de guias e impostos automáticos',
         desc: 'Pague impostos online com a Nerva: a IA extrai os dados automaticamente e paga tudo num clique. Disponível com a conta Nerva, agenda o pagamento e nós tratamos no vencimento.',
         file: 'pagamenti-02-f24.png',
@@ -275,7 +275,7 @@ const COPY = {
       },
       {
         num: '02',
-        eyebrow: 'A PARTIR DE PDF',
+        eyebrow: 'A partir de PDF',
         title: 'Pagamentos a partir de PDF',
         desc: 'Carregue um documento a pagar (fatura, recibo, proforma, orçamento): a IA lê beneficiário, IBAN e valor e preenche a transferência por si. Você revê e confirma.',
         file: 'pagamenti-03-pdf.png',
@@ -283,7 +283,7 @@ const COPY = {
       },
       {
         num: '03',
-        eyebrow: 'TRANSFERÊNCIAS',
+        eyebrow: 'Transferências',
         title: 'Transferências simples ou em lote',
         desc: 'Ordene uma transferência individual ou selecione os pagamentos que pretende fazer e avance num único envio. Ideal para pagar vários fornecedores em conjunto sem repetir passos.',
         file: 'pagamenti-04-bonifici.png',
@@ -291,7 +291,7 @@ const COPY = {
       },
       {
         num: '04',
-        eyebrow: 'VENCIMENTOS',
+        eyebrow: 'Vencimentos',
         title: 'Pagamentos a partir da agenda num clique',
         desc: 'Registe na agenda impostos, transferências a fornecedores, salários e contribuições—incluindo recorrências que voltam automaticamente à lista. Uma vista única com valores, datas e estado.',
         file: 'pagamenti-04-scadenzario.png',
@@ -433,8 +433,10 @@ export default function PaymentsPage() {
             key={step.num}
           >
             <div className="t-copy">
-              <div className="t-step-num">{step.num}</div>
-              <p className="t-eyebrow">{step.eyebrow}</p>
+              <div className="t-step-kicker-row">
+            <span className="t-step-num">{step.num}</span>
+            <span className="t-eyebrow">{step.eyebrow}</span>
+          </div>
               <h3>{step.title}</h3>
               <p>{step.desc}</p>
             </div>

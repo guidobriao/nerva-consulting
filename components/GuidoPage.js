@@ -112,17 +112,17 @@ const COPY = {
     colGeneric: 'Assistente AI generico',
     comparisonRows: [
       {
-        criterion: 'I TUOI DATI',
+        criterion: 'I tuoi dati',
         guido: 'Già disponibili: fatture, movimenti, scadenze e categorie',
         generic: 'Devi esportarli e caricarli ogni volta',
       },
       {
-        criterion: 'COMPETENZA',
+        criterion: 'Competenza',
         guido: 'Specializzata in tesoreria e gestione finanziaria italiana',
         generic: 'Generica: i concetti li spieghi tu',
       },
       {
-        criterion: 'DOVE LAVORI',
+        criterion: 'Dove lavori',
         guido: 'Dentro Nerva, senza cambiare strumento',
         generic: 'Su un servizio esterno, tra copia e incolla',
       },

@@ -94,14 +94,14 @@ const COPY = {
       [
         {
           icon: 'invoicing-ai-1.svg',
-          tag: 'DOCUMENTI',
+          tag: 'Documenti',
           title: 'Crea preventivi e DDT',
           desc: 'Crea preventivi e trasformali in fattura con un click, ed emetti documenti di trasporto direttamente su Nerva.',
           file: 'fatturazione-ai-preventivi-ddt.png',
         },
         {
           icon: 'invoicing-ai-2.svg',
-          tag: 'SOLLECITI',
+          tag: 'Solleciti',
           title: 'Invia solleciti automatici',
           desc: 'Fatture in ritardo? Grazie all\x27AI i solleciti di pagamento partono in automatico direttamente da Nerva.',
           file: 'fatturazione-ai-solleciti.png',
@@ -117,21 +117,21 @@ const COPY = {
       [
         {
           icon: 'invoicing-ai-4.svg',
-          tag: 'COMMERCIALISTA',
+          tag: 'Commercialista',
           title: 'Condividi con il tuo commercialista',
           desc: 'Condividi le informazioni chiave con il tuo commercialista e tienilo sempre aggiornato sulla situazione della tua azienda.',
           file: 'fatturazione-ai-commercialista.png',
         },
         {
           icon: 'invoicing-ai-5.svg',
-          tag: 'CLIENTI',
+          tag: 'Clienti',
           title: 'Invia la copia di cortesia in automatico',
           desc: 'Con la fatturazione di Nerva puoi impostare l\x27invio di una copia di cortesia della fattura in un click.',
           file: 'fatturazione-ai-copia-cortesia.png',
         },
         {
           icon: 'invoicing-ai-6.svg',
-          tag: 'ANAGRAFICHE',
+          tag: 'Anagrafiche',
           title: 'Scarica le anagrafiche dei tuoi clienti',
           desc: 'Tu inserisci i codici fiscali e le partite IVA, noi li verifichiamo automaticamente con i dati ufficiali.',
           file: 'fatturazione-ai-anagrafiche.png',
@@ -265,14 +265,14 @@ const COPY = {
       [
         {
           icon: 'invoicing-ai-1.svg',
-          tag: 'DOCUMENTS',
+          tag: 'Documents',
           title: 'Create quotes and delivery notes',
           desc: 'Create quotes and convert them into invoices in one click, and issue delivery notes directly in Nerva.',
           file: 'fatturazione-ai-preventivi-ddt.png',
         },
         {
           icon: 'invoicing-ai-2.svg',
-          tag: 'REMINDERS',
+          tag: 'Reminders',
           title: 'Send automatic payment reminders',
           desc: 'Overdue invoices? With AI, payment reminders go out automatically right from Nerva.',
           file: 'fatturazione-ai-solleciti.png',
@@ -288,21 +288,21 @@ const COPY = {
       [
         {
           icon: 'invoicing-ai-4.svg',
-          tag: 'ACCOUNTANT',
+          tag: 'Accountant',
           title: 'Share with your accountant',
           desc: 'Share key information with your accountant and keep them up to date on your company status.',
           file: 'fatturazione-ai-commercialista.png',
         },
         {
           icon: 'invoicing-ai-5.svg',
-          tag: 'CUSTOMERS',
+          tag: 'Customers',
           title: 'Send courtesy copies automatically',
           desc: 'With Nerva invoicing, set up automatic delivery of a courtesy invoice copy in one click.',
           file: 'fatturazione-ai-copia-cortesia.png',
         },
         {
           icon: 'invoicing-ai-6.svg',
-          tag: 'CONTACTS',
+          tag: 'Contacts',
           title: 'Fetch customer records',
           desc: 'Enter tax IDs and VAT numbers and Nerva verifies them automatically against official registries.',
           file: 'fatturazione-ai-anagrafiche.png',
@@ -436,14 +436,14 @@ const COPY = {
       [
         {
           icon: 'invoicing-ai-1.svg',
-          tag: 'DOCUMENTOS',
+          tag: 'Documentos',
           title: 'Crie orçamentos e guias',
           desc: 'Crie orçamentos e converta-os em fatura num clique, e emita guias de transporte diretamente na Nerva.',
           file: 'fatturazione-ai-preventivi-ddt.png',
         },
         {
           icon: 'invoicing-ai-2.svg',
-          tag: 'LEMBRETES',
+          tag: 'Lembretes',
           title: 'Envie lembretes automáticos',
           desc: 'Faturas em atraso? Com IA, os lembretes de pagamento partem automaticamente a partir da Nerva.',
           file: 'fatturazione-ai-solleciti.png',
@@ -459,21 +459,21 @@ const COPY = {
       [
         {
           icon: 'invoicing-ai-4.svg',
-          tag: 'CONTABILISTA',
+          tag: 'Contabilista',
           title: 'Partilhe com o seu contabilista',
           desc: 'Partilhe informações essenciais com o contabilista e mantenha-o atualizado sobre a empresa.',
           file: 'fatturazione-ai-commercialista.png',
         },
         {
           icon: 'invoicing-ai-5.svg',
-          tag: 'CLIENTES',
+          tag: 'Clientes',
           title: 'Envie cópia de cortesia automaticamente',
           desc: 'Com a faturação da Nerva, configure o envio automático da cópia da fatura num clique.',
           file: 'fatturazione-ai-copia-cortesia.png',
         },
         {
           icon: 'invoicing-ai-6.svg',
-          tag: 'CLIENTES',
+          tag: 'Clientes',
           title: 'Obtenha dados de clientes',
           desc: 'Insira NIFs e identificadores fiscais e a Nerva verifica-os automaticamente com dados oficiais.',
           file: 'fatturazione-ai-anagrafiche.png',
@@ -613,8 +613,10 @@ export default function InvoicingPage() {
             key={step.num}
           >
             <div className="t-copy">
-              <div className="t-step-num">{step.num}</div>
-              <p className="t-eyebrow">{step.eyebrow}</p>
+              <div className="t-step-kicker-row">
+            <span className="t-step-num">{step.num}</span>
+            <span className="t-eyebrow">{step.eyebrow}</span>
+          </div>
               <h3>{step.title}</h3>
               <p>{step.desc}</p>
             </div>
@@ -624,44 +626,59 @@ export default function InvoicingPage() {
       </div>
 
       <section className="f-ai-block">
-        <div className="f-ai-header">
-          <div>
-            <div className="t-why-pill">{d.aiPill}</div>
-            <h2>
-              {d.aiLead}
-              <span className="txt-cobalt">{d.aiHighlight}</span>
-            </h2>
-          </div>
-          <div className="f-carousel-controls">
-            <button
-              type="button"
-              aria-label={d.prevLabel}
-              className="f-icon-btn"
-              onClick={() =>
-                setSlideIdx((prev) => (prev === 0 ? d.aiSlides.length - 1 : prev - 1))
-              }
-            >
-              <ChevronLeft size={18} />
-            </button>
-            <button
-              type="button"
-              aria-label={d.nextLabel}
-              className="f-icon-btn"
-              onClick={() => setSlideIdx((prev) => (prev + 1) % d.aiSlides.length)}
-            >
-              <ChevronRight size={18} />
-            </button>
-          </div>
+        <div className="f-ai-header-center">
+          <div className="t-why-pill">{d.aiPill}</div>
+          <h2>
+            {d.aiLead}
+            <span className="txt-cobalt">{d.aiHighlight}</span>
+          </h2>
         </div>
 
-        <div className="t-cards t-cards-3">
-          {d.aiSlides[slideIdx].map((card) => (
-            <article className="t-card f-ai-card f-ai-card-nohover" key={card.title}>
-              <p className="t-eyebrow">{card.tag}</p>
-              <h3>{card.title}</h3>
-              <p>{card.desc}</p>
-              <Slot file={card.file} className="t-card-img-slot" />
-            </article>
+        <div className="f-ai-stage">
+          <button
+            type="button"
+            aria-label={d.prevLabel}
+            className="f-icon-btn f-side-arrow"
+            onClick={() =>
+              setSlideIdx((prev) => (prev === 0 ? d.aiSlides.length - 1 : prev - 1))
+            }
+          >
+            <ChevronLeft size={18} />
+          </button>
+
+          <div className="t-cards t-cards-3 f-ai-cards-grid">
+            {d.aiSlides[slideIdx].map((card) => (
+              <article className="t-card f-ai-card f-ai-card-nohover" key={card.title}>
+                <div className="f-ai-badge-wrap">
+                  <span className="f-ai-badge-card">{card.tag}</span>
+                </div>
+                <h3 className="f-ai-card-title">{card.title}</h3>
+                <p className="f-ai-card-desc">{card.desc}</p>
+                <Slot file={card.file} className="t-card-img-slot f-ai-card-img" />
+              </article>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            aria-label={d.nextLabel}
+            className="f-icon-btn f-side-arrow"
+            onClick={() => setSlideIdx((prev) => (prev + 1) % d.aiSlides.length)}
+          >
+            <ChevronRight size={18} />
+          </button>
+        </div>
+
+        <div className="f-step-dots" role="group" aria-label="Stato avanzamento schede AI">
+          {d.aiSlides.map((_, idx) => (
+            <button
+              key={idx}
+              type="button"
+              aria-label={`Vai alla scheda ${idx + 1}`}
+              aria-pressed={slideIdx === idx}
+              className={`f-step-dot ${slideIdx === idx ? "is-active" : ""}`}
+              onClick={() => setSlideIdx(idx)}
+            />
           ))}
         </div>
       </section>

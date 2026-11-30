@@ -75,7 +75,7 @@ const COPY = {
     features: [
       {
         num: '01',
-        eyebrow: 'BONIFICI',
+        eyebrow: 'Bonifici',
         title: 'Bonifici nazionali e internazionali',
         desc: "Paga fornitori e stipendi in un click, in Italia e all'estero. Bonifici SEPA e internazionali direttamente dal conto, senza cambiare piattaforma.",
         file: 'conti-02-bonifici.png',
@@ -83,7 +83,7 @@ const COPY = {
       },
       {
         num: '02',
-        eyebrow: 'DA PDF',
+        eyebrow: 'Da PDF',
         title: 'Pagamenti singoli e massivi',
         desc: 'Esegui pagamenti singoli o massivi, anche importando i dati direttamente da un PDF: Nerva legge IBAN, importo e causale e compila tutto per te.',
         file: 'conti-03-pdf.png',
@@ -91,7 +91,7 @@ const COPY = {
       },
       {
         num: '03',
-        eyebrow: 'PROGRAMMATI',
+        eyebrow: 'Programmati',
         title: 'Programma i pagamenti',
         desc: "Programma i tuoi bonifici in anticipo: scegli data e importo e Nerva li esegue per te al momento giusto, dagli stipendi all'F24 fino ai pagamenti dei fornitori.",
         file: 'conti-04-programmati.png',
@@ -99,7 +99,7 @@ const COPY = {
       },
       {
         num: '04',
-        eyebrow: 'CARTE',
+        eyebrow: 'Carte',
         title: 'Gestione carte e limiti di spesa',
         desc: 'Emetti carte fisiche e virtuali per il team, imposta limiti di spesa per ciascuno e blocca o riattiva una carta in qualsiasi momento.',
         file: 'conti-05-carte.png',
@@ -107,7 +107,7 @@ const COPY = {
       },
       {
         num: '05',
-        eyebrow: 'BUDGET',
+        eyebrow: 'Budget',
         title: 'Assegna budget al team',
         desc: "Assegna un budget per persona o per reparto e monitora l'andamento delle spese in tempo reale, così non ci sono più sorprese a fine mese.",
         file: 'conti-06-budget.png',
@@ -244,7 +244,7 @@ const COPY = {
     features: [
       {
         num: '01',
-        eyebrow: 'TRANSFERS',
+        eyebrow: 'Transfers',
         title: 'Domestic and international transfers',
         desc: 'Pay suppliers and salaries in one click, locally and abroad. SEPA and international transfers directly from your account without switching tools.',
         file: 'conti-02-bonifici.png',
@@ -252,7 +252,7 @@ const COPY = {
       },
       {
         num: '02',
-        eyebrow: 'FROM PDF',
+        eyebrow: 'From PDF',
         title: 'Single and batch payments',
         desc: 'Run single or batch payments, including importing details straight from a PDF: Nerva reads IBAN, amount, and reference and fills it out for you.',
         file: 'conti-03-pdf.png',
@@ -260,7 +260,7 @@ const COPY = {
       },
       {
         num: '03',
-        eyebrow: 'SCHEDULED',
+        eyebrow: 'Scheduled',
         title: 'Schedule payments in advance',
         desc: 'Schedule transfers ahead of time: choose date and amount and Nerva executes them at the right moment, from payroll and taxes to supplier bills.',
         file: 'conti-04-programmati.png',
@@ -268,7 +268,7 @@ const COPY = {
       },
       {
         num: '04',
-        eyebrow: 'CARDS',
+        eyebrow: 'Cards',
         title: 'Card management and spending limits',
         desc: 'Issue physical and virtual cards for your team, set per-card spending limits, and freeze or unfreeze any card anytime.',
         file: 'conti-05-carte.png',
@@ -276,7 +276,7 @@ const COPY = {
       },
       {
         num: '05',
-        eyebrow: 'BUDGETS',
+        eyebrow: 'Budgets',
         title: 'Assign budgets to your team',
         desc: 'Assign a budget per person or department and track spending in real time so there are no surprises at month-end.',
         file: 'conti-06-budget.png',
@@ -408,7 +408,7 @@ const COPY = {
     features: [
       {
         num: '01',
-        eyebrow: 'TRANSFERÊNCIAS',
+        eyebrow: 'Transferências',
         title: 'Transferências nacionais e internacionais',
         desc: 'Pague a fornecedores e salários num clique, no país e no estrangeiro. Transferências SEPA e internacionais diretamente a partir da conta, sem mudar de plataforma.',
         file: 'conti-02-bonifici.png',
@@ -416,7 +416,7 @@ const COPY = {
       },
       {
         num: '02',
-        eyebrow: 'A PARTIR DE PDF',
+        eyebrow: 'A partir de PDF',
         title: 'Pagamentos simples e em lote',
         desc: 'Execute pagamentos individuais ou em lote, incluindo importar dados diretamente de um PDF: a Nerva lê IBAN, valor e descritivo e preenche tudo por si.',
         file: 'conti-03-pdf.png',
@@ -424,7 +424,7 @@ const COPY = {
       },
       {
         num: '03',
-        eyebrow: 'AGENDADOS',
+        eyebrow: 'Agendados',
         title: 'Agende pagamentos com antecedência',
         desc: 'Agende transferências com antecedência: escolha data e valor e a Nerva executa no momento certo, de salários e impostos a pagamentos a fornecedores.',
         file: 'conti-04-programmati.png',
@@ -432,7 +432,7 @@ const COPY = {
       },
       {
         num: '04',
-        eyebrow: 'CARTÕES',
+        eyebrow: 'Cartões',
         title: 'Gestão de cartões e limites de gastos',
         desc: 'Emita cartões físicos e virtuais para a equipa, defina limites de gastos para cada um e bloqueie ou reative um cartão a qualquer momento.',
         file: 'conti-05-carte.png',
@@ -440,7 +440,7 @@ const COPY = {
       },
       {
         num: '05',
-        eyebrow: 'ORÇAMENTOS',
+        eyebrow: 'Orçamentos',
         title: 'Atribua orçamentos à equipa',
         desc: 'Atribua um orçamento por pessoa ou departamento e acompanhe os gastos em tempo real, sem surpresas no fim do mês.',
         file: 'conti-06-budget.png',
@@ -599,8 +599,10 @@ export default function AccountsPage() {
             key={feat.num}
           >
             <div className="t-copy">
-              <div className="t-step-num">{feat.num}</div>
-              <p className="t-eyebrow">{feat.eyebrow}</p>
+              <div className="t-step-kicker-row">
+            <span className="t-step-num">{feat.num}</span>
+            <span className="t-eyebrow">{feat.eyebrow}</span>
+          </div>
               <h3>{feat.title}</h3>
               <p>{feat.desc}</p>
             </div>

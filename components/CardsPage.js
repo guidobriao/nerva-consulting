@@ -539,8 +539,10 @@ export default function CardsPage() {
             key={step.num}
           >
             <div className="t-copy">
-              <div className="t-step-num">{step.num}</div>
-              <p className="t-eyebrow">{step.eyebrow}</p>
+              <div className="t-step-kicker-row">
+                <span className="t-step-num">{step.num}</span>
+                <span className="t-eyebrow">{step.eyebrow}</span>
+              </div>
               <h3>{step.title}</h3>
               <p>{step.desc}</p>
             </div>
