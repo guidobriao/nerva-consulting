@@ -547,6 +547,8 @@ export default function CardsPage() {
         ))}
       </div>
 
+      <div className="c-steps-divider" aria-hidden="true" />
+
       <section className="c-steps">
         <div className="c-steps-head">
           <div className="t-why-pill">{d.flowPill}</div>
@@ -613,17 +615,48 @@ export default function CardsPage() {
         </div>
       </section>
 
-      <section className="t-audience t-audience-navy">
-        <div className="t-why-pill">{d.audiencePill}</div>
-        <h2>{d.audienceTitle}</h2>
-        <div className="t-cards t-cards-3">
-          {d.audienceCards.map((card) => (
-            <Link href={card.href} className="t-card t-audience-link" key={card.title}>
-              <IconSlot file={card.icon} />
-              <h3>{card.title}</h3>
-              <p>{card.desc}</p>
-            </Link>
-          ))}
+      <section className="c-beyond">
+        <div className="t-why-pill">Non solo carte</div>
+        <h2 className="c-beyond-title">
+          Cosa ottieni oltre alle <span className="txt-cobalt">carte aziendali</span>
+        </h2>
+        <div className="c-bento-grid">
+          <Link href="/payments/" className="c-bento-card c-bento-main">
+            <IconSlot file="cards-beyond-1.svg" className="c-bento-icon-slot" />
+            <div>
+              <h3>Pagamenti aziendali</h3>
+              <p>Bonifici singoli e massivi, F24 e pagamenti strutturati direttamente dalla piattaforma.</p>
+            </div>
+            <span className="c-bento-link">Scopri i pagamenti →</span>
+          </Link>
+
+          <div className="c-bento-side">
+            <div className="c-bento-card c-bento-wide">
+              <IconSlot file="cards-beyond-2.svg" className="c-bento-icon-slot" />
+              <div>
+                <h3>Budgeting e previsionale</h3>
+                <p>Assegna budget al team e monitora i flussi di cassa in tempo reale con l&apos;AI.</p>
+              </div>
+            </div>
+
+            <div className="c-bento-bottom-row">
+              <div className="c-bento-card">
+                <IconSlot file="cards-beyond-3.svg" className="c-bento-icon-slot" />
+                <div>
+                  <h3>Conto online aziendale</h3>
+                  <p>Un conto integrato con carte fisiche e virtuali e controllo centralizzato.</p>
+                </div>
+              </div>
+
+              <div className="c-bento-card">
+                <IconSlot file="cards-beyond-4.svg" className="c-bento-icon-slot" />
+                <div>
+                  <h3>Controllo delle spese</h3>
+                  <p>Ogni spesa categorizzata e riconciliata in automatico, senza fogli di calcolo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
