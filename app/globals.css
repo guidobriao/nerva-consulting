@@ -6356,3 +6356,751 @@ main.gdo-page .prl-vs .prl-table .prl-table-row .prl-crit {
   background: rgba(0, 71, 171, 0.14);
   margin: 0 auto 56px;
 }
+
+
+@media (max-width: 900px) {
+  .acc-page .acc-hero {
+    padding: 48px 24px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-hero {
+    padding: 48px 24px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): HERO NAVY FULL-BLEED + BOTTONI ===== */
+.acc-page .acc-hero {
+  width: 100vw !important;
+  max-width: none !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  margin-top: 0 !important;
+  margin-bottom: 56px !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: linear-gradient(145deg, #0b1f4b 0%, #002b6b 100%) !important;
+  color: #ffffff !important;
+  padding: 72px max(24px, calc((100vw - 1160px) / 2)) !important;
+}
+
+.acc-page .acc-hero h1,
+.acc-page .acc-hero p {
+  color: #ffffff !important;
+}
+
+.acc-page .acc-hero p {
+  opacity: 0.9 !important;
+}
+
+main.acc-page > section.acc-hero .acc-hero-actions a.button.primary,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.primary:link,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.primary:visited,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.primary:hover,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.primary:focus {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+main.acc-page > section.acc-hero .acc-hero-actions a.button.acc-btn-ghost,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.acc-btn-ghost:link,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.acc-btn-ghost:visited,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.acc-btn-ghost:hover,
+main.acc-page > section.acc-hero .acc-hero-actions a.button.acc-btn-ghost:focus {
+  background: #0b1f4b !important;
+  background-color: #0b1f4b !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-hero {
+    padding: 48px 24px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): NO LINEE ORIZZONTALI SEZIONI, CENTRATURA INTRO & BADGE STEP ===== */
+main.acc-page > section.acc-section,
+main.acc-page > section.acc-video-block,
+main.acc-page > section.acc-steps,
+main.acc-page > section.p-faq,
+main.acc-page > section.acc-form-section,
+.acc-page .acc-section,
+.acc-page .acc-video-block,
+.acc-page .acc-steps {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.acc-page .acc-intro-head {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.acc-page .acc-intro-head h2 {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.acc-page .acc-eyebrow-normalcase {
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+}
+
+.acc-page .acc-step-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(0, 71, 171, 0.08);
+  border: 1px solid rgba(0, 71, 171, 0.2);
+  color: #0047ab;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): "FA LE COSE PER TE" IN AZZURRO CHIARO ===== */
+.acc-page .acc-hero h1 .txt-cobalt {
+  color: #60a5fa !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): SFONDO COBALTO SFOCATO-TRASPARENTE + STEP NUM CARD ===== */
+.acc-page .acc-cobalt-band {
+  width: 100vw !important;
+  max-width: none !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  padding: 56px max(24px, calc((100vw - 1120px) / 2)) !important;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 71, 171, 0.11) 0%,
+    rgba(0, 71, 171, 0.16) 50%,
+    rgba(0, 71, 171, 0.11) 100%
+  ) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.acc-page .acc-cobalt-band .acc-intro-head {
+  padding-top: 0 !important;
+  margin-bottom: 16px !important;
+}
+
+.acc-page .acc-cobalt-band .acc-section {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.acc-page .acc-step-row {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-bottom: 14px !important;
+}
+
+.acc-page .acc-step-num-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 34px !important;
+  height: 30px !important;
+  padding: 0 10px !important;
+  border-radius: 10px !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  line-height: 1 !important;
+}
+
+.acc-page .acc-step-title-outside {
+  display: inline-block !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: #0047ab !important;
+  font-size: 0.92rem !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1.2 !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-cobalt-band {
+    padding: 40px 24px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): RIMUOVI BARRA BIANCA LATERALE SU FASCIA COBALTO ===== */
+main.acc-page {
+  overflow-x: clip !important;
+}
+
+.acc-page .acc-cobalt-band {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box !important;
+  padding: 56px max(24px, calc((100% - 1120px) / 2)) !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  box-shadow: none !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): ELIMINA SPAZIO BIANCO TRA HERO NAVY E FASCIA COBALTO ===== */
+.acc-page .acc-hero {
+  margin-bottom: 0 !important;
+}
+
+.acc-page .acc-cobalt-band {
+  margin-top: 0 !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): "PIÙ CONSULENZA" IN COBALTO ===== */
+.acc-page .acc-intro-head h2 .txt-cobalt {
+  color: #0047ab !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): VIDEO IN FASCIA COBALTO, BARRA CENTRALE, "CON NERVA" & CAROSELLO STEP ===== */
+.acc-page .acc-mid-divider {
+  width: min(720px, calc(100% - 48px));
+  height: 1px;
+  margin: 24px auto 8px;
+  background: rgba(0, 71, 171, 0.2);
+}
+
+.acc-page .acc-cobalt-band .acc-video-block {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  padding-top: 48px;
+  padding-bottom: 24px;
+}
+
+.acc-page .acc-steps h2 .txt-cobalt {
+  color: #0047ab !important;
+}
+
+.acc-page .acc-step-carousel {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 16px;
+}
+
+.acc-page .acc-step-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  background: #ffffff;
+  color: #0b1f4b;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.acc-page .acc-step-arrow:hover {
+  background: #eef4ff;
+  border-color: #0047ab;
+  transform: translateY(-1px);
+}
+
+.acc-page .acc-step-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.acc-page .acc-step-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(11, 31, 75, 0.22);
+  cursor: pointer;
+  transition: width 0.22s ease, background-color 0.22s ease;
+}
+
+.acc-page .acc-step-dot.is-active {
+  width: 24px;
+  background: #0b1f4b;
+}
+
+@media (max-width: 700px) {
+  .acc-page .acc-step-carousel {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 8px;
+  }
+
+  .acc-page .acc-step-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): "DOMANDE FREQUENTI" NON MAIUSC ===== */
+.acc-page .p-faq .acc-eyebrow-normalcase {
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): CARD FORM DIVISA IN DUE CON SFONDO COBALTO SFOCATO A SINISTRA ===== */
+.acc-page .acc-form-split-wrap {
+  padding-top: 24px;
+  padding-bottom: 72px;
+}
+
+.acc-page .acc-form-split-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  align-items: stretch;
+  border-radius: 2rem;
+  overflow: hidden;
+  border: 1px solid rgba(0, 71, 171, 0.2);
+  box-shadow: 0 20px 50px rgba(11, 31, 75, 0.08);
+  background: #ffffff;
+}
+
+.acc-page .acc-form-split-card .acc-form-left {
+  padding: 44px 40px;
+  background: linear-gradient(
+    145deg,
+    rgba(0, 71, 171, 0.12) 0%,
+    rgba(0, 71, 171, 0.18) 100%
+  ) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2 .txt-cobalt {
+  color: #0047ab !important;
+}
+
+.acc-page .acc-form-divider-v {
+  width: 1px;
+  align-self: stretch;
+  background: rgba(0, 71, 171, 0.2);
+}
+
+.acc-page .acc-form-split-card .acc-form-card {
+  padding: 44px 40px;
+  background: #ffffff !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-form-split-card {
+    grid-template-columns: 1fr;
+  }
+
+  .acc-page .acc-form-divider-v {
+    width: 100%;
+    height: 1px;
+  }
+
+  .acc-page .acc-form-split-card .acc-form-left,
+  .acc-page .acc-form-split-card .acc-form-card {
+    padding: 32px 24px;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): ALLARGA CARD FORM DIVISA IN DUE ===== */
+.acc-page .acc-form-split-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 28px 24px 72px !important;
+  box-sizing: border-box !important;
+}
+
+.acc-page .acc-form-split-card {
+  width: min(1160px, 100%) !important;
+  max-width: 1160px !important;
+  margin: 0 auto !important;
+  grid-template-columns: minmax(0, 1.05fr) 1px minmax(0, 1fr) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left {
+  padding: 52px 48px !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-card {
+  padding: 52px 48px !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-form-split-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .acc-page .acc-form-split-card .acc-form-left,
+  .acc-page .acc-form-split-card .acc-form-card {
+    padding: 32px 24px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): CENTRATURA ORIZZONTALE E LARGHEZZA PIENA CARD FORM ===== */
+.acc-page > section.acc-form-split-wrap,
+.acc-page .acc-form-split-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 36px 24px 80px !important;
+  display: flex !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+.acc-page .acc-form-split-card {
+  width: min(1240px, 100%) !important;
+  max-width: 1240px !important;
+  margin: 0 auto !important;
+  grid-template-columns: minmax(0, 1.05fr) 1px minmax(0, 1fr) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left {
+  padding: 56px 52px !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-card {
+  padding: 56px 52px !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-form-split-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .acc-page .acc-form-split-card .acc-form-left,
+  .acc-page .acc-form-split-card .acc-form-card {
+    padding: 32px 24px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): SFONDO COBALTO DIETRO LA CARD + CARD PIÙ CONTENUTA E CENTRATA ===== */
+.acc-page > section.acc-form-split-wrap,
+.acc-page .acc-form-split-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 56px 24px 80px !important;
+  display: flex !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 71, 171, 0.11) 0%,
+    rgba(0, 71, 171, 0.16) 50%,
+    rgba(0, 71, 171, 0.11) 100%
+  ) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.acc-page .acc-form-split-card {
+  width: min(960px, 100%) !important;
+  max-width: 960px !important;
+  margin: 0 auto !important;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left,
+.acc-page .acc-form-split-card .acc-form-card {
+  padding: 40px 36px !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-form-split-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .acc-page .acc-form-split-card .acc-form-left,
+  .acc-page .acc-form-split-card .acc-form-card {
+    padding: 28px 22px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): CARD FORM PIÙ STRETTA E CENTRATA SU SFONDO COBALTO ===== */
+.acc-page > section.acc-form-split-wrap,
+.acc-page .acc-form-split-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 56px 24px 80px !important;
+  display: flex !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 71, 171, 0.11) 0%,
+    rgba(0, 71, 171, 0.16) 50%,
+    rgba(0, 71, 171, 0.11) 100%
+  ) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.acc-page .acc-form-split-card {
+  width: min(780px, 100%) !important;
+  max-width: 780px !important;
+  margin: 0 auto !important;
+  grid-template-columns: minmax(0, 0.95fr) 1px minmax(0, 1.05fr) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left,
+.acc-page .acc-form-split-card .acc-form-card {
+  padding: 36px 30px !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-form-split-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .acc-page .acc-form-split-card .acc-form-left,
+  .acc-page .acc-form-split-card .acc-form-card {
+    padding: 28px 22px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): RIPRISTINA CARDONA LARGA + STRINGI SOLO PILLOLA "PARLIAMO DEL TUO STUDIO" ===== */
+.acc-page > section.acc-form-split-wrap,
+.acc-page .acc-form-split-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 56px 24px 80px !important;
+  display: flex !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 71, 171, 0.11) 0%,
+    rgba(0, 71, 171, 0.16) 50%,
+    rgba(0, 71, 171, 0.11) 100%
+  ) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+.acc-page .acc-form-split-card {
+  width: min(1240px, 100%) !important;
+  max-width: 1240px !important;
+  margin: 0 auto !important;
+  grid-template-columns: minmax(0, 1.05fr) 1px minmax(0, 1fr) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  display: inline-block !important;
+  width: fit-content !important;
+  max-width: fit-content !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left,
+.acc-page .acc-form-split-card .acc-form-card {
+  padding: 52px 48px !important;
+}
+
+@media (max-width: 900px) {
+  .acc-page .acc-form-split-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .acc-page .acc-form-split-card .acc-form-left,
+  .acc-page .acc-form-split-card .acc-form-card {
+    padding: 32px 24px !important;
+  }
+}
+
+/* ===== COMMERCIALISTI (/accountants/): CENTRATURA ORIZZONTALE DI "PARLIAMO DEL TUO STUDIO" ===== */
+.acc-page .acc-form-split-card .acc-form-left {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-top: 0 !important;
+  margin-bottom: 14px !important;
+  align-self: center !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): CENTRA PILLOLA "PARLIAMO DEL TUO STUDIO" ===== */
+.acc-page .acc-form-split-card .acc-form-left {
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2,
+.acc-page .acc-form-split-card .acc-form-left p {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): SFONDO ESTERNO NAVY + PARTE SINISTRA CARD BIANCA ===== */
+.acc-page > section.acc-form-split-wrap,
+.acc-page .acc-form-split-wrap {
+  background: linear-gradient(145deg, #091a3d 0%, #0b1f4b 55%, #003580 100%) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: #0b1f4b !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2,
+.acc-page .acc-form-split-card .acc-form-left p {
+  color: #0b1f4b !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2 .txt-cobalt {
+  color: #0047ab !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  background: #eef4ff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+}
+
+.acc-page .acc-form-divider-v {
+  background: rgba(11, 31, 75, 0.16) !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): SFONDO COBALTO SFOCATO DIETRO LA CARD + PARTE SINISTRA NAVY ===== */
+.acc-page > section.acc-form-split-wrap,
+.acc-page .acc-form-split-wrap {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 71, 171, 0.11) 0%,
+    rgba(0, 71, 171, 0.16) 50%,
+    rgba(0, 71, 171, 0.11) 100%
+  ) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left {
+  background: linear-gradient(145deg, #0b1f4b 0%, #002b6b 100%) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: #ffffff !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2,
+.acc-page .acc-form-split-card .acc-form-left p {
+  color: #ffffff !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2 .txt-cobalt {
+  color: #60a5fa !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+}
+
+.acc-page .acc-form-divider-v {
+  background: rgba(255, 255, 255, 0.22) !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): PILLOLA CENTRATA BIANCA/COBALTO + TESTI SINISTRA ALLINEATI A SINISTRA ===== */
+.acc-page .acc-form-split-card .acc-form-left {
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left .acc-eyebrow-normalcase {
+  align-self: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 6px 18px rgba(4, 12, 32, 0.2) !important;
+}
+
+.acc-page .acc-form-split-card .acc-form-left h2,
+.acc-page .acc-form-split-card .acc-form-left p {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+/* ===== COMMERCIALISTI (/accountants/): ALLINEA LARGHEZZA RIGHE ORIZZONTALI ALLE ALTRE PAGINE ===== */
+.acc-page .acc-mid-divider {
+  width: min(1120px, calc(100% - 48px)) !important;
+}
