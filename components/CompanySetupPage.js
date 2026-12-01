@@ -27,7 +27,7 @@ const COPY = {
     heroDesc:
       "Hai un commercialista dedicato, l'assistenza di un notaio e il software Nerva per fatturare e incassare da subito. 100% supporto dedicato e zero burocrazia.",
     quoteCta: 'Richiedi un preventivo gratuito',
-    tryNow: 'Prova ora',
+    tryNow: 'Get started',
     includePill: 'Cosa include il servizio',
     includeLead: 'Le 3 cose che ti servono, ',
     includeHighlight: 'in un unico servizio completo',
@@ -277,7 +277,7 @@ const COPY = {
     quoteBoxTitle: 'Request your quote',
     quoteBoxDesc:
       'Answer a few questions about your project and we will get back to you shortly.',
-    faqEyebrow: 'FREQUENTLY ASKED QUESTIONS',
+    faqEyebrow: 'Frequently asked questions',
     faqTitle: 'Have questions?',
     faqs: [
       {
@@ -412,7 +412,7 @@ const COPY = {
     quoteBoxTitle: 'Peça o seu orçamento',
     quoteBoxDesc:
       'Responda a algumas perguntas sobre o seu projeto e regressamos em breve.',
-    faqEyebrow: 'PERGUNTAS FREQUENTES',
+    faqEyebrow: 'Perguntas frequentes',
     faqTitle: 'Tem dúvidas?',
     faqs: [
       {

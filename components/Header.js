@@ -19,6 +19,7 @@ export const routes = {
   Risorse: '/tools/',
   'Lavora con noi': '/careers/',
   Consulting: '/consulting/',
+  Journey: '/journey/',
 };
 
 export function pathFor(label) {

@@ -42,9 +42,10 @@ export default function Footer() {
   const companyPages = ALL_PAGES.filter(
     (p) => (p.key === 'about-us' || p.key === 'careers') && p.visible
   );
-  const resourcePages = ALL_PAGES.filter(
-    (p) => (p.key === 'pricing' || p.key === 'blog' || p.key === 'tools') && p.visible
-  );
+  const resourceOrder = ["journey", "pricing", "blog", "tools"];
+  const resourcePages = ALL_PAGES
+    .filter((p) => resourceOrder.includes(p.key) && p.visible)
+    .sort((a, b) => resourceOrder.indexOf(a.key) - resourceOrder.indexOf(b.key));
 
   return (
     <footer className="footer-v2">

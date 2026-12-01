@@ -18,7 +18,7 @@ const COPY = {
     heroTitle: 'Guido Assistant: agente AI per analisi dati e decisioni in tempo reale',
     heroDesc:
       'Nerva presenta il suo AI Assistant: ricevi risposte sui dati della tua impresa e crei grafici in pochi click. Trasforma i tuoi dati in decisioni.',
-    tryNow: 'Prova ora',
+    tryNow: 'Get started',
     howItWorks: 'Guarda come funziona',
     heroNote: 'Guido Assistant è disponibile solo con un abbonamento attivo.',
     featuresEyebrow: 'Tutte le funzionalità',
@@ -175,9 +175,9 @@ const COPY = {
     tryNow: 'Get started',
     howItWorks: 'How it works',
     heroNote: 'Guido Assistant is available with an active subscription.',
-    featuresEyebrow: 'ALL FEATURES',
+    featuresEyebrow: 'All features',
     featuresTitle: 'What you can do with Guido Assistant',
-    interactiveEyebrow: 'HOW IT WORKS',
+    interactiveEyebrow: 'How it works',
     interactiveTitleLead: 'No complex filters or formulas. ',
     interactiveTitleSpan: 'Just questions and answers',
     interactiveSub:
@@ -258,7 +258,7 @@ const COPY = {
         desc: 'Numbers, charts, insights, and ready-to-use dashboards.',
       },
     ],
-    vsEyebrow: 'GUIDO ASSISTANT VS GENERIC AI',
+    vsEyebrow: 'Guido Assistant vs generic AI',
     vsTitle: 'No more data exports. Guido Assistant already knows your business',
     vsSub:
       'Context makes the difference: Guido Assistant lives inside Nerva, has your data, and knows how the platform works. More relevant answers in less time.',
@@ -286,7 +286,7 @@ const COPY = {
         generic: 'You upload data to an external service',
       },
     ],
-    faqEyebrow: 'FREQUENTLY ASKED QUESTIONS',
+    faqEyebrow: 'Frequently asked questions',
     faqTitle: 'Have questions?',
     faqs: [
       {
@@ -329,14 +329,14 @@ const COPY = {
     tryNow: 'Experimentar agora',
     howItWorks: 'Veja como funciona',
     heroNote: 'O Guido Assistant está disponível apenas com uma subscrição ativa.',
-    featuresEyebrow: 'TODAS AS FUNCIONALIDADES',
+    featuresEyebrow: 'Todas as funcionalidades',
     featuresTitle: 'O que pode fazer com o Guido Assistant',
-    interactiveEyebrow: 'COMO FUNCIONA',
+    interactiveEyebrow: 'Como funciona',
     interactiveTitleLead: 'Sem filtros nem fórmulas complexas. ',
     interactiveTitleSpan: 'Apenas perguntas e respostas',
     interactiveSub:
       'Não sabe por onde começar? Escolha um tema: o Guido Assistant sugere as perguntas certas.',
-    suggestedHeadPrefix: 'PERGUNTAS SUGERIDAS ·',
+    suggestedHeadPrefix: 'Perguntas sugeridas ·',
     suggestedFoot: '…e qualquer outra pergunta sobre os seus dados.',
     topics: [
       {
@@ -412,7 +412,7 @@ const COPY = {
         desc: 'Números, gráficos, análises e dashboards prontos a usar.',
       },
     ],
-    vsEyebrow: 'GUIDO ASSISTANT VS IA GENÉRICA',
+    vsEyebrow: 'Guido Assistant vs IA genérica',
     vsTitle: 'Chega de exportar dados. O Guido Assistant já conhece a sua empresa',
     vsSub:
       'A diferença está no contexto: o Guido Assistant está dentro da Nerva, tem os seus dados e conhece a plataforma. Respostas mais relevantes em menos tempo.',
@@ -440,7 +440,7 @@ const COPY = {
         generic: 'Carrega os dados num serviço externo',
       },
     ],
-    faqEyebrow: 'PERGUNTAS FREQUENTES',
+    faqEyebrow: 'Perguntas frequentes',
     faqTitle: 'Tem dúvidas?',
     faqs: [
       {

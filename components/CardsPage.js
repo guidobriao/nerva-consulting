@@ -88,6 +88,10 @@ const COPY = {
     flowPill: 'In 4 passaggi',
     flowLead: 'Come richiedere le ',
     flowHighlight: 'carte aziendali di Nerva',
+    prevStepLabel: 'Passaggio precedente',
+    nextStepLabel: 'Passaggio successivo',
+    progressLabel: 'Stato avanzamento passaggi',
+    goToStepLabel: (n, tab) => `Vai al passaggio ${n}: ${tab}`,
     cardSteps: [
       {
         n: '1',
@@ -118,6 +122,30 @@ const COPY = {
         desc: 'Imposti limiti di spesa, blocchi e sblocchi le carte e monitori ogni transazione in tempo reale, con riconciliazione automatica.',
       },
     ],
+    beyondPill: 'Non solo carte',
+    beyondLead: 'Cosa ottieni oltre alle ',
+    beyondHighlight: 'carte aziendali',
+    beyondPayments: {
+      icon: 'cards-beyond-1.svg',
+      title: 'Pagamenti aziendali',
+      desc: 'Bonifici singoli e massivi, F24 e pagamenti strutturati direttamente dalla piattaforma.',
+      cta: 'Scopri i pagamenti →',
+    },
+    beyondBudget: {
+      icon: 'cards-beyond-2.svg',
+      title: 'Budgeting e previsionale',
+      desc: "Assegna budget al team e monitora i flussi di cassa in tempo reale con l'AI.",
+    },
+    beyondAccount: {
+      icon: 'cards-beyond-3.svg',
+      title: 'Conto online aziendale',
+      desc: 'Un conto integrato con carte fisiche e virtuali e controllo centralizzato.',
+    },
+    beyondExpenses: {
+      icon: 'cards-beyond-4.svg',
+      title: 'Controllo delle spese',
+      desc: 'Ogni spesa categorizzata e riconciliata in automatico, senza fogli di calcolo.',
+    },
     audiencePill: 'A chi ci rivolgiamo',
     audienceTitle: 'Una tesoreria per ogni realtà',
     audienceCards: [
@@ -180,9 +208,9 @@ const COPY = {
     heroHighlight: 'for your team',
     heroDesc:
       'Physical and virtual cards for you and your team, with spending limits, real-time control, and automatic reconciliation—all inside Nerva.',
-    ctaPrimary: 'Prova ora',
-    howItWorks: 'Come funziona',
-    whyPill: 'Perché Nerva',
+    ctaPrimary: 'Get started',
+    howItWorks: 'How it works',
+    whyPill: 'Why Nerva',
     whyLead: 'Why choose Nerva ',
     whyHighlight: 'company cards',
     whyCards: [
@@ -207,7 +235,7 @@ const COPY = {
         desc: 'Get up to 3% cashback on card spend during your first 6 months.',
       },
     ],
-    platformPill: 'Le carte',
+    platformPill: 'The cards',
     platformLead: 'What you can do with ',
     platformHighlight: 'Nerva cards',
     steps: [
@@ -237,41 +265,69 @@ const COPY = {
         flip: false,
       },
     ],
-    flowPill: 'In 4 passaggi',
+    flowPill: 'In 4 steps',
     flowLead: 'How to get ',
     flowHighlight: 'Nerva company cards',
+    prevStepLabel: 'Previous step',
+    nextStepLabel: 'Next step',
+    progressLabel: 'Step progress',
+    goToStepLabel: (n, tab) => `Go to step ${n}: ${tab}`,
     cardSteps: [
       {
         n: '1',
         icon: 'card-step-1.svg',
-        tab: 'Apri il conto',
+        tab: 'Open the account',
         title: 'Open your Nerva account online',
         desc: 'Account opening is 100% online and takes just a few minutes, with zero paperwork or queues.',
       },
       {
         n: '2',
         icon: 'card-step-2.svg',
-        tab: 'Scegli le carte',
+        tab: 'Choose cards',
         title: 'Choose card types and count',
         desc: 'Pick how many physical and virtual cards you need and activate them independently whenever you want.',
       },
       {
         n: '3',
         icon: 'card-step-3.svg',
-        tab: 'Ricevile a casa',
+        tab: 'Receive at home',
         title: 'Receive cards at your address',
         desc: 'Physical cards ship to your chosen address while virtual cards are ready to use right away.',
       },
       {
         n: '4',
         icon: 'card-step-4.svg',
-        tab: 'Gestiscile',
+        tab: 'Manage them',
         title: 'Manage everything in the platform',
         desc: 'Set spending limits, freeze or unfreeze cards, and track every transaction in real time with automatic reconciliation.',
       },
     ],
-    audiencePill: 'A chi ci rivolgiamo',
-    audienceTitle: 'Una tesoreria per ogni realtà',
+    beyondPill: 'More than cards',
+    beyondLead: 'What you get beyond ',
+    beyondHighlight: 'company cards',
+    beyondPayments: {
+      icon: 'cards-beyond-1.svg',
+      title: 'Business payments',
+      desc: 'Single and batch transfers, tax payments, and structured payouts directly from the platform.',
+      cta: 'Explore payments →',
+    },
+    beyondBudget: {
+      icon: 'cards-beyond-2.svg',
+      title: 'Budgeting and forecasting',
+      desc: 'Assign team budgets and monitor cash flows in real time with AI.',
+    },
+    beyondAccount: {
+      icon: 'cards-beyond-3.svg',
+      title: 'Online business account',
+      desc: 'An integrated account with physical and virtual cards and centralized control.',
+    },
+    beyondExpenses: {
+      icon: 'cards-beyond-4.svg',
+      title: 'Expense control',
+      desc: 'Every expense categorized and reconciled automatically, without spreadsheets.',
+    },
+    audiencePill: 'Who it is for',
+    audienceTitle: 'Built for every business',
     audienceCards: [
       {
         icon: 'cards-target-1.svg',
@@ -292,8 +348,8 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Domande frequenti',
-    faqTitle: 'Hai delle domande?',
+    faqEyebrow: 'Frequently asked questions',
+    faqTitle: 'Have questions?',
     faqs: [
       {
         open: true,
@@ -322,8 +378,8 @@ const COPY = {
       },
     ],
     ctaLead: 'Free up time for your business ',
-    ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Richiedi una prova gratuita senza impegno.',
+    ctaHighlight: 'with AI',
+    ctaDesc: 'Request a free trial with no commitment.',
   },
   pt: {
     pillIcon: 'hero-cards.svg',
@@ -332,9 +388,9 @@ const COPY = {
     heroHighlight: 'para a sua equipa',
     heroDesc:
       'Cartões físicos e virtuais para si e para a sua equipa, com limites de gastos, controlo em tempo real e reconciliação automática na Nerva.',
-    ctaPrimary: 'Prova ora',
-    howItWorks: 'Come funziona',
-    whyPill: 'Perché Nerva',
+    ctaPrimary: 'Experimentar agora',
+    howItWorks: 'Como funciona',
+    whyPill: 'Porquê a Nerva',
     whyLead: 'Porquê escolher os cartões ',
     whyHighlight: 'Nerva',
     whyCards: [
@@ -359,7 +415,7 @@ const COPY = {
         desc: 'Receba até 3% de cashback nos pagamentos com cartão durante os primeiros 6 meses.',
       },
     ],
-    platformPill: 'Le carte',
+    platformPill: 'Os cartões',
     platformLead: 'O que pode fazer com os ',
     platformHighlight: 'cartões Nerva',
     steps: [
@@ -389,41 +445,69 @@ const COPY = {
         flip: false,
       },
     ],
-    flowPill: 'In 4 passaggi',
+    flowPill: 'Em 4 passos',
     flowLead: 'Como pedir os ',
     flowHighlight: 'cartões empresariais Nerva',
+    prevStepLabel: 'Passo anterior',
+    nextStepLabel: 'Passo seguinte',
+    progressLabel: 'Progresso dos passos',
+    goToStepLabel: (n, tab) => `Ir para o passo ${n}: ${tab}`,
     cardSteps: [
       {
         n: '1',
         icon: 'card-step-1.svg',
-        tab: 'Apri il conto',
+        tab: 'Abra a conta',
         title: 'Abra a sua conta Nerva online',
         desc: 'A abertura da conta é 100% online e demora poucos minutos, sem papelada nem filas.',
       },
       {
         n: '2',
         icon: 'card-step-2.svg',
-        tab: 'Scegli le carte',
+        tab: 'Escolha os cartões',
         title: 'Escolha tipo e quantidade',
         desc: 'Escolha quantos cartões físicos e virtuais precisa e ative-os em autonomia quando quiser.',
       },
       {
         n: '3',
         icon: 'card-step-3.svg',
-        tab: 'Ricevile a casa',
+        tab: 'Receba em casa',
         title: 'Receba os cartões na morada indicada',
         desc: 'Os cartões físicos chegam à morada que indicar e os virtuais ficam prontos de imediato.',
       },
       {
         n: '4',
         icon: 'card-step-4.svg',
-        tab: 'Gestiscile',
+        tab: 'Gira tudo',
         title: 'Gira tudo na plataforma',
         desc: 'Defina limites de gastos, bloqueie ou desbloqueie cartões e acompanhe cada transação em tempo real com reconciliação automática.',
       },
     ],
-    audiencePill: 'A chi ci rivolgiamo',
-    audienceTitle: 'Una tesoreria per ogni realtà',
+    beyondPill: 'Mais do que cartões',
+    beyondLead: 'O que obtém além dos ',
+    beyondHighlight: 'cartões empresariais',
+    beyondPayments: {
+      icon: 'cards-beyond-1.svg',
+      title: 'Pagamentos empresariais',
+      desc: 'Transferências pontuais e em lote, impostos e pagamentos estruturados diretamente na plataforma.',
+      cta: 'Explorar pagamentos →',
+    },
+    beyondBudget: {
+      icon: 'cards-beyond-2.svg',
+      title: 'Orçamento e previsão',
+      desc: 'Defina orçamentos para a equipa e acompanhe os fluxos de caixa em tempo real com IA.',
+    },
+    beyondAccount: {
+      icon: 'cards-beyond-3.svg',
+      title: 'Conta empresarial online',
+      desc: 'Uma conta integrada com cartões físicos e virtuais e controlo centralizado.',
+    },
+    beyondExpenses: {
+      icon: 'cards-beyond-4.svg',
+      title: 'Controlo de despesas',
+      desc: 'Cada despesa categorizada e reconciliada automaticamente, sem folhas de cálculo.',
+    },
+    audiencePill: 'A quem se destina',
+    audienceTitle: 'Uma solução para cada empresa',
     audienceCards: [
       {
         icon: 'cards-target-1.svg',
@@ -444,8 +528,8 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Domande frequenti',
-    faqTitle: 'Hai delle domande?',
+    faqEyebrow: 'Perguntas frequentes',
+    faqTitle: 'Tem dúvidas?',
     faqs: [
       {
         open: true,
@@ -473,9 +557,9 @@ const COPY = {
         a: 'O pedido inicia a verificação da empresa e da identidade; após aprovação, a conta fica ativa com IBAN e cartões incluídos.',
       },
     ],
-    ctaLead: 'Libera tempo per la tua impresa ',
-    ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Richiedi una prova gratuita senza impegno.',
+    ctaLead: 'Liberte tempo para a sua empresa ',
+    ctaHighlight: 'com a IA',
+    ctaDesc: 'Peça um teste gratuito sem compromisso.',
   },
 };
 
@@ -493,8 +577,6 @@ function Cta({ d }) {
     </section>
   );
 }
-
-
 
 export default function CardsPage() {
   const { lang } = useSite();
@@ -582,7 +664,7 @@ export default function CardsPage() {
           <button
             type="button"
             className="c-step-arrow c-step-prev"
-            aria-label="Passaggio precedente"
+            aria-label={d.prevStepLabel}
             onClick={() => setActiveStep((prev) => (prev - 1 + d.cardSteps.length) % d.cardSteps.length)}
           >
             &lsaquo;
@@ -598,19 +680,19 @@ export default function CardsPage() {
           <button
             type="button"
             className="c-step-arrow c-step-next"
-            aria-label="Passaggio successivo"
+            aria-label={d.nextStepLabel}
             onClick={() => setActiveStep((prev) => (prev + 1) % d.cardSteps.length)}
           >
             &rsaquo;
           </button>
         </div>
 
-        <div className="c-step-dots" role="group" aria-label="Stato avanzamento passaggi">
+        <div className="c-step-dots" role="group" aria-label={d.progressLabel}>
           {d.cardSteps.map((s, idx) => (
             <button
               key={s.n}
               type="button"
-              aria-label={`Vai al passaggio ${s.n}: ${s.tab}`}
+              aria-label={d.goToStepLabel(s.n, s.tab)}
               aria-pressed={activeStep === idx}
               className={`c-step-dot ${activeStep === idx ? 'is-active' : ''}`}
               onClick={() => setActiveStep(idx)}
@@ -620,43 +702,43 @@ export default function CardsPage() {
       </section>
 
       <section className="c-beyond">
-        <div className="t-why-pill">Non solo carte</div>
+        <div className="t-why-pill">{d.beyondPill}</div>
         <h2 className="c-beyond-title">
-          Cosa ottieni oltre alle <span className="txt-cobalt">carte aziendali</span>
+          {d.beyondLead} <span className="txt-cobalt">{d.beyondHighlight}</span>
         </h2>
         <div className="c-bento-grid">
           <Link href="/payments/" className="c-bento-card c-bento-main">
-            <IconSlot file="cards-beyond-1.svg" className="c-bento-icon-slot" />
+            <IconSlot file={d.beyondPayments.icon} className="c-bento-icon-slot" />
             <div>
-              <h3>Pagamenti aziendali</h3>
-              <p>Bonifici singoli e massivi, F24 e pagamenti strutturati direttamente dalla piattaforma.</p>
+              <h3>{d.beyondPayments.title}</h3>
+              <p>{d.beyondPayments.desc}</p>
             </div>
-            <span className="c-bento-link">Scopri i pagamenti →</span>
+            <span className="c-bento-link">{d.beyondPayments.cta}</span>
           </Link>
 
           <div className="c-bento-side">
             <div className="c-bento-card c-bento-wide">
-              <IconSlot file="cards-beyond-2.svg" className="c-bento-icon-slot" />
+              <IconSlot file={d.beyondBudget.icon} className="c-bento-icon-slot" />
               <div>
-                <h3>Budgeting e previsionale</h3>
-                <p>Assegna budget al team e monitora i flussi di cassa in tempo reale con l&apos;AI.</p>
+                <h3>{d.beyondBudget.title}</h3>
+                <p>{d.beyondBudget.desc}</p>
               </div>
             </div>
 
             <div className="c-bento-bottom-row">
               <div className="c-bento-card">
-                <IconSlot file="cards-beyond-3.svg" className="c-bento-icon-slot" />
+                <IconSlot file={d.beyondAccount.icon} className="c-bento-icon-slot" />
                 <div>
-                  <h3>Conto online aziendale</h3>
-                  <p>Un conto integrato con carte fisiche e virtuali e controllo centralizzato.</p>
+                  <h3>{d.beyondAccount.title}</h3>
+                  <p>{d.beyondAccount.desc}</p>
                 </div>
               </div>
 
               <div className="c-bento-card">
-                <IconSlot file="cards-beyond-4.svg" className="c-bento-icon-slot" />
+                <IconSlot file={d.beyondExpenses.icon} className="c-bento-icon-slot" />
                 <div>
-                  <h3>Controllo delle spese</h3>
-                  <p>Ogni spesa categorizzata e riconciliata in automatico, senza fogli di calcolo.</p>
+                  <h3>{d.beyondExpenses.title}</h3>
+                  <p>{d.beyondExpenses.desc}</p>
                 </div>
               </div>
             </div>

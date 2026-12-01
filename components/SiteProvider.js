@@ -23,6 +23,7 @@ const RAW_PAGES = [
   { key: 'guido', path: '/guido/', group: 'features', env: 'NEXT_PUBLIC_PAGE_AGENTE_AI', labels: { en: 'AI Assistant', it: 'Assistente AI', pt: 'Assistente de IA' } },
   { key: 'accountants', path: '/accountants/', group: 'features', env: 'NEXT_PUBLIC_PAGE_COMMERCIALISTI', labels: { en: 'Accountants', it: 'Commercialisti', pt: 'Contabilistas' } },
   { key: 'consulting', path: '/consulting/', group: 'features', env: 'NEXT_PUBLIC_PAGE_CONSULTING', labels: { en: 'Consulting', it: 'Consulting', pt: 'Consulting' } },
+  { key: 'journey', path: '/journey/', env: 'NEXT_PUBLIC_PAGE_JOURNEY', labels: { en: 'Journey', it: 'Journey', pt: 'Journey' } },
   { key: 'pricing', path: '/pricing/', env: 'NEXT_PUBLIC_PAGE_PREZZI', labels: { en: 'Pricing', it: 'Prezzi', pt: 'Preços' } },
   { key: 'about-us', path: '/about-us/', env: 'NEXT_PUBLIC_PAGE_CHI_SIAMO', labels: { en: 'About us', it: 'Chi siamo', pt: 'Sobre nós' } },
   { key: 'careers', path: '/careers/', env: 'NEXT_PUBLIC_PAGE_LAVORA_CON_NOI', labels: { en: 'Careers', it: 'Lavora con noi', pt: 'Carreiras' } },

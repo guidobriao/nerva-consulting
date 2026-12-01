@@ -27,7 +27,7 @@ const COPY = {
     heroHighlight: 'impresa',
     heroDesc:
       'Gestisci fatture, scadenze, pagamenti di fornitori, dipendenti, tasse e F24 da un unico posto con il conto Nerva.',
-    ctaPrimary: 'Prova ora',
+    ctaPrimary: 'Get started',
     whyPill: 'Perché Nerva',
     whyLead: 'Perché scegliere il ',
     whyHighlight: 'conto Nerva',
@@ -197,7 +197,7 @@ const COPY = {
     heroDesc:
       'Manage invoices, due dates, supplier payments, payroll, and taxes from one place with your Nerva business account.',
     ctaPrimary: 'Get started',
-    whyPill: 'WHY NERVA',
+    whyPill: 'Why Nerva',
     whyLead: 'Why choose the ',
     whyHighlight: 'Nerva account',
     whyCards: [
@@ -238,7 +238,7 @@ const COPY = {
         soft: true,
       },
     ],
-    platformPill: 'THE ACCOUNT',
+    platformPill: 'The account',
     platformLead: 'What you can do with ',
     platformHighlight: 'the Nerva account',
     features: [
@@ -283,7 +283,7 @@ const COPY = {
         flip: false,
       },
     ],
-    secEyebrow: 'SECURITY',
+    secEyebrow: 'Security',
     secTitle: 'Your business deserves strong protection',
     secLead: 'Operate with peace of mind. Your company is protected.',
     secItems: [
@@ -298,7 +298,7 @@ const COPY = {
         desc: 'Data processed in compliance with GDPR and high security standards.',
       },
     ],
-    stepsEyebrow: 'IN 3 STEPS',
+    stepsEyebrow: 'In 3 steps',
     stepsTitle: 'How to open your Nerva business account',
     prevLabel: 'Previous step',
     nextLabel: 'Next step',
@@ -326,7 +326,7 @@ const COPY = {
         desc: 'Once active, start collecting payments, paying bills, and monitoring liquidity from one place.',
       },
     ],
-    faqEyebrow: 'FREQUENTLY ASKED QUESTIONS',
+    faqEyebrow: 'Frequently asked questions',
     faqTitle: 'Have questions?',
     faqs: [
       {
@@ -361,7 +361,7 @@ const COPY = {
     heroDesc:
       'Gira faturas, vencimentos, pagamentos a fornecedores, salários e impostos num único lugar com a conta Nerva.',
     ctaPrimary: 'Experimentar agora',
-    whyPill: 'PORQUÊ A NERVA',
+    whyPill: 'Porquê a Nerva',
     whyLead: 'Porquê escolher a ',
     whyHighlight: 'conta Nerva',
     whyCards: [
@@ -402,7 +402,7 @@ const COPY = {
         soft: true,
       },
     ],
-    platformPill: 'A CONTA',
+    platformPill: 'A conta',
     platformLead: 'O que pode fazer com ',
     platformHighlight: 'a conta Nerva',
     features: [
@@ -447,7 +447,7 @@ const COPY = {
         flip: false,
       },
     ],
-    secEyebrow: 'SEGURANÇA',
+    secEyebrow: 'Segurança',
     secTitle: 'A sua atividade merece proteção de excelência',
     secLead: 'Faça tudo com tranquilidade. A sua empresa está segura.',
     secItems: [
@@ -462,7 +462,7 @@ const COPY = {
         desc: 'Dados tratados em conformidade com o RGPD e com elevados padrões de segurança.',
       },
     ],
-    stepsEyebrow: 'EM 3 PASSOS',
+    stepsEyebrow: 'Em 3 passos',
     stepsTitle: 'Como abrir a conta empresarial Nerva',
     prevLabel: 'Passo anterior',
     nextLabel: 'Passo seguinte',
@@ -490,7 +490,7 @@ const COPY = {
         desc: 'Com a conta ativa, comece já a receber, pagar e controlar a liquidez num único lugar.',
       },
     ],
-    faqEyebrow: 'PERGUNTAS FREQUENTES',
+    faqEyebrow: 'Perguntas frequentes',
     faqTitle: 'Tem dúvidas?',
     faqs: [
       {

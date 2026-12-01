@@ -29,9 +29,9 @@ const COPY = {
     heroHighlight: 'in un unico posto',
     heroDesc:
       'Hai tutto quello che ti serve per la fatturazione direttamente su Nerva.',
-    ctaPrimary: 'Prova ora',
+    ctaPrimary: 'Get started',
     howItWorks: 'Come funziona',
-    whyPill: 'Perché Nerva',
+    whyPill: 'Why Nerva',
     whyLead: 'Perché scegliere Nerva per la ',
     whyHighlight: 'fatturazione aziendale',
     whyCards: [
@@ -85,7 +85,7 @@ const COPY = {
         flip: false,
       },
     ],
-    aiPill: 'Piattaforma AI',
+    aiPill: 'AI Platform',
     aiLead: 'Fai tutto ',
     aiHighlight: 'dentro Nerva',
     prevLabel: 'Schede precedenti',
@@ -138,7 +138,7 @@ const COPY = {
         },
       ],
     ],
-    audiencePill: 'A chi ci rivolgiamo',
+    audiencePill: 'Who we serve',
     audienceTitle: 'Una tesoreria per ogni realtà',
     audienceCards: [
       {
@@ -160,8 +160,8 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Domande frequenti',
-    faqTitle: 'Hai delle domande?',
+    faqEyebrow: 'Frequently asked questions',
+    faqTitle: 'Have questions?',
     faqs: [
       {
         open: true,
@@ -191,7 +191,7 @@ const COPY = {
     ],
     ctaLead: 'Libera tempo per la tua impresa ',
     ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Richiedi una prova gratuita senza impegno.',
+    ctaDesc: 'Request a free trial with no commitment.',
   },
   en: {
     pillIcon: 'hero-invoicing.svg',
@@ -200,9 +200,9 @@ const COPY = {
     heroHighlight: 'in one place',
     heroDesc:
       'Everything you need for invoicing is available directly in Nerva: issuing, tax portal sync, automatic reconciliation, and payment reminders.',
-    ctaPrimary: 'Prova ora',
+    ctaPrimary: 'Get started',
     howItWorks: 'Come funziona',
-    whyPill: 'Perché Nerva',
+    whyPill: 'Why Nerva',
     whyLead: 'Why choose Nerva for ',
     whyHighlight: 'business invoicing',
     whyCards: [
@@ -256,7 +256,7 @@ const COPY = {
         flip: false,
       },
     ],
-    aiPill: 'Piattaforma AI',
+    aiPill: 'AI Platform',
     aiLead: 'Do everything ',
     aiHighlight: 'inside Nerva',
     prevLabel: 'Schede precedenti',
@@ -309,7 +309,7 @@ const COPY = {
         },
       ],
     ],
-    audiencePill: 'A chi ci rivolgiamo',
+    audiencePill: 'Who we serve',
     audienceTitle: 'Invoicing built for every business',
     audienceCards: [
       {
@@ -331,8 +331,8 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Domande frequenti',
-    faqTitle: 'Hai delle domande?',
+    faqEyebrow: 'Frequently asked questions',
+    faqTitle: 'Have questions?',
     faqs: [
       {
         open: true,
@@ -362,7 +362,7 @@ const COPY = {
     ],
     ctaLead: 'Free up time for your business ',
     ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Richiedi una prova gratuita senza impegno.',
+    ctaDesc: 'Request a free trial with no commitment.',
   },
   pt: {
     pillIcon: 'hero-invoicing.svg',
@@ -371,9 +371,9 @@ const COPY = {
     heroHighlight: 'num único lugar',
     heroDesc:
       'Tudo o que precisa para a faturação está disponível diretamente na Nerva: emissão, dados fiscais, reconciliação automática e lembretes.',
-    ctaPrimary: 'Prova ora',
+    ctaPrimary: 'Get started',
     howItWorks: 'Come funziona',
-    whyPill: 'Perché Nerva',
+    whyPill: 'Why Nerva',
     whyLead: 'Porquê escolher a Nerva para a ',
     whyHighlight: 'faturação empresarial',
     whyCards: [
@@ -427,7 +427,7 @@ const COPY = {
         flip: false,
       },
     ],
-    aiPill: 'Piattaforma AI',
+    aiPill: 'AI Platform',
     aiLead: 'Faça tudo ',
     aiHighlight: 'dentro da Nerva',
     prevLabel: 'Schede precedenti',
@@ -480,7 +480,7 @@ const COPY = {
         },
       ],
     ],
-    audiencePill: 'A chi ci rivolgiamo',
+    audiencePill: 'Who we serve',
     audienceTitle: 'Uma faturação para cada realidade',
     audienceCards: [
       {
@@ -502,8 +502,8 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Domande frequenti',
-    faqTitle: 'Hai delle domande?',
+    faqEyebrow: 'Frequently asked questions',
+    faqTitle: 'Have questions?',
     faqs: [
       {
         open: true,
@@ -533,7 +533,7 @@ const COPY = {
     ],
     ctaLead: 'Libera tempo per la tua impresa ',
     ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Richiedi una prova gratuita senza impegno.',
+    ctaDesc: 'Request a free trial with no commitment.',
   },
 };
 

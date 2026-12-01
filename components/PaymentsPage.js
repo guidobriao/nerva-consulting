@@ -26,7 +26,7 @@ const COPY = {
     heroHighlight: 'in un unico posto',
     heroDesc:
       'Paga fornitori, F24 e bonifici massivi direttamente da Nerva, senza cambiare conto e senza costi aggiuntivi.',
-    ctaPrimary: 'Prova ora',
+    ctaPrimary: 'Get started',
     howItWorks: 'How it works',
     platformPill: 'La piattaforma',
     platformLead: 'Che tipo di pagamenti puoi fare ',
@@ -137,14 +137,14 @@ const COPY = {
     ctaDesc: 'Richiedi una prova gratuita senza impegno.'
   },
   en: {
-    pill: 'BUSINESS PAYMENTS',
+    pill: 'Business payments',
     heroLead: 'Make all your business payments ',
     heroHighlight: 'in one place',
     heroDesc:
       'Pay suppliers, tax filings, and batch transfers directly from Nerva without changing bank accounts or paying extra fees.',
     ctaPrimary: 'Get started',
     howItWorks: 'How it works',
-    platformPill: 'THE PLATFORM',
+    platformPill: 'The platform',
     platformLead: 'What types of payments you can make ',
     platformHighlight: 'with Nerva',
     steps: [
@@ -181,7 +181,7 @@ const COPY = {
         flip: true,
       },
     ],
-    whyPill: 'WHY NERVA',
+    whyPill: 'Why Nerva',
     whyLead: 'Why make ',
     whyHighlight: 'payments from Nerva',
     why1Title: 'No need to switch bank accounts',
@@ -197,7 +197,7 @@ const COPY = {
     why4Title: 'Avoid mistakes',
     why4Desc:
       'Beneficiary, IBAN, and amount fill in automatically from the invoice, with automatic reconciliation.',
-    audiencePill: 'WHO WE SERVE',
+    audiencePill: 'Who we serve',
     audienceTitle: 'Who Nerva is built for',
     audienceCards: [
       {
@@ -219,7 +219,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'FREQUENTLY ASKED QUESTIONS',
+    faqEyebrow: 'Frequently asked questions',
     faqTitle: 'Have questions?',
     faqs: [
       {
@@ -254,14 +254,14 @@ const COPY = {
     trust: ['★ Excellent Trustpilot', '+5000 client companies', '100% Dedicated'],
   },
   pt: {
-    pill: 'PAGAMENTOS EMPRESARIAIS',
+    pill: 'Pagamentos empresariais',
     heroLead: 'Faça todos os pagamentos da empresa ',
     heroHighlight: 'num único lugar',
     heroDesc:
       'Pague fornecedores, impostos e transferências em lote diretamente na Nerva, sem mudar de banco e sem comissões adicionais.',
     ctaPrimary: 'Experimentar agora',
     howItWorks: 'How it works',
-    platformPill: 'A PLATAFORMA',
+    platformPill: 'A plataforma',
     platformLead: 'Que tipos de pagamentos pode fazer ',
     platformHighlight: 'com a Nerva',
     steps: [
@@ -298,7 +298,7 @@ const COPY = {
         flip: true,
       },
     ],
-    whyPill: 'PORQUÊ A NERVA',
+    whyPill: 'Porquê a Nerva',
     whyLead: 'Porquê fazer os ',
     whyHighlight: 'pagamentos na Nerva',
     why1Title: 'Não precisa de mudar de conta',
@@ -314,7 +314,7 @@ const COPY = {
     why4Title: 'Evita erros',
     why4Desc:
       'Beneficiário, IBAN e valor preenchem-se automaticamente a partir da fatura, com reconciliação automática.',
-    audiencePill: 'A QUEM NOS DIRIGIMOS',
+    audiencePill: 'A quem nos dirigimos',
     audienceTitle: 'Para quem foi pensada a Nerva',
     audienceCards: [
       {
@@ -336,7 +336,7 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'PERGUNTAS FREQUENTES',
+    faqEyebrow: 'Perguntas frequentes',
     faqTitle: 'Tem dúvidas?',
     faqs: [
       {
