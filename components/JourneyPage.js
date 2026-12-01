@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle2, LineChart, Cpu, Compass } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Layers, LineChart, Cpu, Compass } from 'lucide-react';
 
 function Slot({ file }) {
   return (
@@ -74,21 +74,21 @@ const journeyStages = [
 const pillars = [
   {
     icon: Cpu,
-    tag: 'Ambito 01',
-    title: 'Infrastruttura digitale, AI e software su misura',
-    desc: 'Dalle piattaforme web e SEO tecnica ad agenti AI, automazioni, CRM e soluzioni software progettate sui tuoi processi reali.'
+    tag: 'PILLAR 01',
+    title: 'Digital Infrastructure, AI & Custom Software',
+    desc: 'From high-converting web platforms and technical SEO to custom AI agents, voice/chat automation, CRM setups, and bespoke enterprise software engineered around your workflow.'
   },
   {
     icon: LineChart,
-    tag: 'Ambito 02',
-    title: 'Finanza aziendale e consulenza di cassa',
-    desc: 'Trasforma i dati bancari e contabili in decisioni operative: gestione liquidità, controllo costi, budget e previsioni di flussi di cassa.'
+    tag: 'PILLAR 02',
+    title: 'Corporate Finance & Cash Flow Advisory',
+    desc: 'Turn raw Nerva accounting and banking data into executive decisions: liquidity management, cost reduction, zero-based budgeting, and multi-scenario free cash flow forecasting.'
   },
   {
     icon: Compass,
-    tag: 'Ambito 03',
-    title: 'Strategia di mercato e sviluppo commerciale',
-    desc: 'Esecuzione commerciale end-to-end: analisi clienti e concorrenti, generazione lead, partnership B2B, processi CRM ed espansione territoriale.'
+    tag: 'PILLAR 03',
+    title: 'Market Strategy & Commercial Operations',
+    desc: 'End-to-end revenue execution: customer & competitor intelligence, multi-channel lead generation, B2B partnerships, inbound CRM sales ops, and expansion/geomarketing analysis.'
   }
 ];
 
@@ -163,10 +163,10 @@ export default function JourneyPage() {
 
       <section className="jny-thesis">
         <div className="jny-thesis-head">
-          <p className="jny-eyebrow">Il nostro metodo</p>
-          <h2>Perché il software viene prima della consulenza</h2>
+          <p className="jny-eyebrow">OUR METHODOLOGY</p>
+          <h2>Why software comes before consulting</h2>
           <p>
-            Avviare un ERP complesso prima di ordinare i processi fa perdere tempo e risorse. Centralizzando prima i numeri su Nerva, ogni intervento tecnico, finanziario o commerciale nasce da dati concreti.
+            Buying a complex ERP before structuring your processes wastes capital. Hiring consultants before centralizing your numbers produces theory. By anchoring your business on Nerva first, every custom build, financial intervention, and growth campaign is driven by real operational data.
           </p>
         </div>
 
@@ -187,8 +187,8 @@ export default function JourneyPage() {
         </div>
 
         <div className="jny-pillars-cta">
-          <Link href="/how-it-works/" className="jny-text-link">
-            Scopri come attivare Nerva e i moduli su misura <ArrowRight size={16} />
+          <Link href="/consulting/" className="jny-text-link">
+            Explore our full Consulting &amp; Custom Development capabilities <ArrowRight size={16} />
           </Link>
         </div>
       </section>

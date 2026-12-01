@@ -7190,19 +7190,6 @@ main.acc-page {
 .jny-hero-metrics strong { display: block; font-size: 1.35rem; font-weight: 800; color: #fff; }
 .jny-hero-metrics span { font-size: .84rem; color: rgba(255,255,255,.7); }
 
-.jny-thesis { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
-.jny-thesis-head { max-width: 760px; margin-bottom: 40px; }
-.jny-thesis-head h2 { font-family: 'Manrope', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 14px; }
-.jny-thesis-head p:last-child { color: #0b1f4b; font-size: 1.02rem; line-height: 1.6; margin: 0; }
-.jny-pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.jny-pillar-card { background: #fff; border: 1px solid rgba(0, 71, 171, 0.16); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
-.jny-pillar-top { display: flex; justify-content: space-between; align-items: center; color: #0047ab; }
-.jny-pillar-tag { font-size: .75rem; font-weight: 800; letter-spacing: .08em; }
-.jny-pillar-card h3 { margin: 0; font-size: 1.18rem; line-height: 1.3; }
-.jny-pillar-card p { margin: 0; color: #0b1f4b; font-size: .95rem; line-height: 1.58; }
-.jny-pillars-cta { margin-top: 28px; }
-.jny-text-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #0047ab; }
-
 .jny-roadmap { max-width: 1120px; margin: 0 auto; padding: 72px 24px; border-top: 1px solid #eee; }
 .jny-roadmap-head { max-width: 720px; margin-bottom: 32px; }
 .jny-roadmap-head h2 { font-family: 'Manrope', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 12px; }
@@ -7236,8 +7223,7 @@ main.acc-page {
 
 @media (max-width: 900px) {
   .jny-hero, .jny-stage-panel { grid-template-columns: 1fr; }
-  .jny-pillars-grid { grid-template-columns: 1fr; }
-  .jny-table-head, .jny-table-row { grid-template-columns: 1fr; gap: 8px; }
+.jny-table-head, .jny-table-row { grid-template-columns: 1fr; gap: 8px; }
 }
 
 
@@ -8889,9 +8875,6 @@ main.acc-page {
 }
 
 .jny-page .jny-eyebrow,
-.jny-page .jny-pillar-top,
-.jny-page .jny-pillar-tag,
-.jny-page .jny-text-link,
 .jny-page .jny-stage-badge,
 .jny-page .jny-deliverables li svg,
 .jny-page .jny-table-head h3.is-nerva,
@@ -8960,7 +8943,6 @@ main.acc-page {
   border: 1px solid #ffffff !important;
 }
 
-.jny-page .jny-pillar-card,
 .jny-page .jny-table,
 .jny-page .jny-btn-outline,
 .hiw-page .hiw-left,
@@ -9192,697 +9174,156 @@ main.acc-page {
   }
 }
 
-/* ===== JOURNEY (/journey/): ETICHETTE IN CARD BIANCA COBALTO NON-MAIUSC + 3 LINEE SEPARATE SUI BLOCCHI ===== */
-.jny-page .jny-pill,
-.jny-page .jny-eyebrow,
-.jny-page .p-faq .p-eyebrow,
-.jny-page [class*="eyebrow"],
-.jny-page [class*="pill"] {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  background: #ffffff !important;
-  color: #0047ab !important;
-  border: 1px solid rgba(0, 71, 171, 0.22) !important;
-  border-radius: 12px !important;
-  padding: 6px 14px !important;
-  font-size: 0.85rem !important;
-  font-weight: 700 !important;
-  line-height: 1.25 !important;
-  letter-spacing: 0.01em !important;
-  text-transform: none !important;
-  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
-}
 
-.jny-page .jny-hero-metrics {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 28px !important;
+/* ===== JOURNEY (/journey/): SOLO CARDINA SU PILLAR 01..03 E CARDONA SU .jny-pillar-card ===== */
+.jny-page .jny-thesis {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 72px 24px !important;
+  background: transparent !important;
   border-top: 0 !important;
-  padding-top: 0 !important;
-  margin-top: 28px !important;
 }
 
-.jny-page .jny-hero-metrics > div {
-  position: relative !important;
-  padding-top: 14px !important;
+.jny-page .jny-thesis-head {
+  max-width: 760px !important;
+  margin: 0 0 40px 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  text-align: left !important;
 }
 
-.jny-page .jny-hero-metrics > div::before {
-  content: "" !important;
-  position: absolute !important;
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  height: 1px !important;
-  background: rgba(255, 255, 255, 0.28) !important;
-}
-
-@media (max-width: 900px) {
-  .jny-page .jny-hero-metrics {
-    grid-template-columns: 1fr !important;
-    gap: 20px !important;
-  }
-}
-
-
-
-
-
-/* ===== JOURNEY (/journey/): RIMOZIONE CARD INTORNO A AMBITO 01..03 E AL LINK SOTTO ===== */
-.jny-page .jny-pillars-grid {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 32px !important;
+.jny-page .jny-thesis-head .jny-eyebrow {
+  display: block !important;
   background: transparent !important;
   border: 0 !important;
-  border-radius: 0 !important;
-  padding: 0 !important;
   box-shadow: none !important;
-}
-
-.jny-page .jny-pillar-card {
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
   padding: 0 !important;
-  box-shadow: none !important;
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 12px !important;
-}
-
-.jny-page .jny-pillar-top {
-  display: flex !important;
-  justify-content: flex-start !important;
-  align-items: center !important;
-  gap: 10px !important;
-  color: #0047ab !important;
-}
-
-.jny-page .jny-pillar-tag {
-  display: inline-block !important;
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  padding: 0 !important;
-  box-shadow: none !important;
-  color: #0047ab !important;
-  font-size: 0.85rem !important;
+  margin: 0 0 10px 0 !important;
+  font-size: 0.78rem !important;
   font-weight: 700 !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: #5a28d6 !important;
+  text-align: left !important;
 }
 
-.jny-page .jny-text-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  padding: 0 !important;
-  box-shadow: none !important;
-  color: #0047ab !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
+.jny-page .jny-thesis-head h2 {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: clamp(2rem, 3.8vw, 3rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.03em !important;
+  margin: 0 0 14px 0 !important;
+  color: #111111 !important;
+  text-align: left !important;
 }
 
-.jny-page .jny-text-link:hover {
-  text-decoration: underline !important;
+.jny-page .jny-thesis-head p:last-child {
+  color: #555555 !important;
+  font-size: 1.02rem !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+  max-width: none !important;
+  text-align: left !important;
 }
 
-@media (max-width: 900px) {
-  .jny-page .jny-pillars-grid {
-    grid-template-columns: 1fr !important;
-    gap: 24px !important;
-  }
-}
-
-/* ===== JOURNEY (/journey/): RIMOZIONE DEFINITIVA PILLOLE/CARD SU AMBITO 01..03 E LINK SOTTO ===== */
-.jny-page .jny-pillars-grid,
-.jny-page .jny-pillar-card,
-.jny-page .jny-pillar-top,
-.jny-page .jny-pillar-top > *,
-.jny-page .jny-pillar-tag,
-.jny-page .jny-pillar-card [class*="pill"],
-.jny-page .jny-pillar-card [class*="tag"],
-.jny-page .jny-pillar-card [class*="badge"],
-.jny-page .jny-pillar-card [class*="eyebrow"],
-.jny-page .jny-text-link,
-.jny-page a.jny-text-link {
-  background: transparent !important;
-  background-color: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-}
-
-.jny-page .jny-pillar-top {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 8px !important;
-  margin-bottom: 4px !important;
-}
-
-.jny-page .jny-text-link,
-.jny-page a.jny-text-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  margin-top: 24px !important;
-  color: #0047ab !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-}
-
-.jny-page .jny-text-link:hover,
-.jny-page a.jny-text-link:hover {
-  text-decoration: underline !important;
-}
-
-/* ===== JOURNEY (/journey/): RIMOZIONE RIQUADRO ANCHE SUL CONTENITORE PADRE DEL LINK ===== */
-.jny-page .jny-pillars-cta,
-.jny-page .jny-pillars-footer,
-.jny-page .jny-pillars-actions,
-.jny-page .jny-method > div:last-child,
-.jny-page section:has(.jny-text-link) > div:last-child,
-.jny-page .jny-text-link,
-.jny-page .jny-text-link * {
-  background: transparent !important;
-  background-color: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-}
-
-/* ===== JOURNEY (/journey/): ESATTAMENTE 3 CARD, UNA PER CIASCUN BLOCCO AMBITO 01..03 ===== */
 .jny-page .jny-pillars-grid {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   gap: 20px !important;
+  padding: 0 !important;
+  margin: 0 !important;
   background: transparent !important;
   border: 0 !important;
   border-radius: 0 !important;
-  padding: 0 !important;
   box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
+/* Cardona esterna sul singolo pillar */
 .jny-page .jny-pillar-card {
   background: #ffffff !important;
-  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border: 1px solid #ece8f6 !important;
   border-radius: 20px !important;
   padding: 28px !important;
   display: flex !important;
   flex-direction: column !important;
   gap: 12px !important;
-  box-shadow: 0 10px 28px rgba(11, 31, 75, 0.05) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  transform: none !important;
 }
 
-.jny-page .jny-pillar-card > *,
-.jny-page .jny-pillar-top,
-.jny-page .jny-pillar-top > *,
-.jny-page .jny-pillar-tag {
+/* Riga superiore senza alcuna card intorno a tag + icona */
+.jny-page .jny-pillar-top {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 12px !important;
   background: transparent !important;
-  background-color: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: #5a28d6 !important;
+}
+
+/* Cardina solo su PILLAR 01 / PILLAR 02 / PILLAR 03 */
+.jny-page .jny-pillar-tag {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: #f5f0ff !important;
+  border: 1px solid #e3d8ff !important;
+  border-radius: 999px !important;
+  padding: 4px 10px !important;
+  font-size: 0.75rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+  color: #5a28d6 !important;
+  box-shadow: none !important;
+}
+
+.jny-page .jny-pillar-card h3 {
+  margin: 0 !important;
+  font-size: 1.18rem !important;
+  line-height: 1.3 !important;
+  color: #111111 !important;
+  text-align: left !important;
+}
+
+.jny-page .jny-pillar-card p {
+  margin: 0 !important;
+  color: #555555 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.58 !important;
+  text-align: left !important;
+}
+
+.jny-page .jny-pillars-cta {
+  margin-top: 28px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.jny-page .jny-text-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-weight: 700 !important;
+  color: #5a28d6 !important;
+  background: transparent !important;
   border: 0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   padding: 0 !important;
 }
 
-.jny-page .jny-pillar-top {
-  display: flex !important;
-  justify-content: space-between !important;
-  align-items: center !important;
-  color: #0047ab !important;
-}
-
-.jny-page .jny-pillar-tag {
-  color: #0047ab !important;
-  font-size: 0.78rem !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.06em !important;
-}
-
 @media (max-width: 900px) {
   .jny-page .jny-pillars-grid {
     grid-template-columns: 1fr !important;
-  }
-}
-
-/* ===== JOURNEY (/journey/): SEZIONE "COME FUNZIONA IL PERCORSO NERVA" STILE /consulting ===== */
-.jny-page .jny-roadmap {
-  max-width: 1120px !important;
-  margin: 0 auto !important;
-  padding: 72px 24px !important;
-  border-top: 1px solid rgba(0, 71, 171, 0.14) !important;
-}
-
-.jny-page .jny-roadmap-head {
-  max-width: 780px !important;
-  margin: 0 auto 36px auto !important;
-  text-align: center !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-}
-
-.jny-page .jny-roadmap-head .jny-eyebrow {
-  margin-left: auto !important;
-  margin-right: auto !important;
-  margin-bottom: 16px !important;
-}
-
-.jny-page .jny-roadmap-head h2 {
-  text-align: center !important;
-  margin: 0 auto 14px auto !important;
-  color: #0b1f4b !important;
-}
-
-.jny-page .jny-roadmap-head p:last-child {
-  text-align: center !important;
-  margin: 0 auto !important;
-  max-width: 640px !important;
-  color: #0b1f4b !important;
-  opacity: 0.78 !important;
-}
-
-.jny-page .jny-tabs {
-  display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  gap: 14px !important;
-  margin: 0 auto 28px auto !important;
-  width: 100% !important;
-}
-
-.jny-page .jny-tab {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: flex-start !important;
-  gap: 12px !important;
-  width: 100% !important;
-  padding: 14px 18px !important;
-  border-radius: 16px !important;
-  border: 1px solid rgba(0, 71, 171, 0.2) !important;
-  background: #ffffff !important;
-  color: #0b1f4b !important;
-  font-size: 0.92rem !important;
-  font-weight: 700 !important;
-  text-align: left !important;
-  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.04) !important;
-}
-
-.jny-page .jny-tab .jny-tab-num {
-  width: 24px !important;
-  height: 24px !important;
-  min-width: 24px !important;
-  border-radius: 999px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  font-size: 0.78rem !important;
-  font-weight: 800 !important;
-  background: rgba(0, 71, 171, 0.1) !important;
-  color: #0047ab !important;
-}
-
-.jny-page .jny-tab.is-active {
-  background: #0047ab !important;
-  border-color: #0047ab !important;
-  color: #ffffff !important;
-  box-shadow: 0 12px 26px rgba(0, 71, 171, 0.22) !important;
-}
-
-.jny-page .jny-tab.is-active .jny-tab-num {
-  background: #ffffff !important;
-  color: #0047ab !important;
-}
-
-.jny-page .jny-stage-panel {
-  max-width: 960px !important;
-  margin: 0 auto !important;
-  background: linear-gradient(145deg, #ffffff 0%, #f3f7fd 100%) !important;
-  border: 1px solid rgba(0, 71, 171, 0.18) !important;
-  border-radius: 24px !important;
-  padding: 36px !important;
-  box-shadow: 0 16px 38px rgba(11, 31, 75, 0.05) !important;
-}
-
-@media (max-width: 960px) {
-  .jny-page .jny-tabs {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-}
-
-@media (max-width: 560px) {
-  .jny-page .jny-tabs {
-    grid-template-columns: 1fr !important;
-  }
-}
-
-/* ===== JOURNEY (/journey/): FRECCE LATERALI E PALLINI DI AVANZAMENTO ===== */
-.jny-page .jny-step-carousel {
-  display: grid !important;
-  grid-template-columns: 44px minmax(0, 1fr) 44px !important;
-  align-items: center !important;
-  gap: 16px !important;
-  width: 100% !important;
-}
-
-.jny-page .jny-step-arrow {
-  width: 44px !important;
-  height: 44px !important;
-  border-radius: 999px !important;
-  border: 1px solid rgba(0, 71, 171, 0.22) !important;
-  background: #ffffff !important;
-  color: #0b1f4b !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  font-size: 1.4rem !important;
-  line-height: 1 !important;
-  cursor: pointer !important;
-  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06) !important;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
-}
-
-.jny-page .jny-step-arrow:hover {
-  background: #0047ab !important;
-  border-color: #0047ab !important;
-  color: #ffffff !important;
-}
-
-.jny-page .jny-step-dots {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 8px !important;
-  margin-top: 22px !important;
-  width: 100% !important;
-}
-
-.jny-page .jny-step-dot {
-  width: 9px !important;
-  height: 9px !important;
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 999px !important;
-  background: rgba(11, 31, 75, 0.25) !important;
-  cursor: pointer !important;
-  transition: width 0.22s ease, background-color 0.22s ease !important;
-}
-
-.jny-page .jny-step-dot.is-active {
-  width: 24px !important;
-  background: #0b1f4b !important;
-}
-
-@media (max-width: 768px) {
-  .jny-page .jny-step-carousel {
-    grid-template-columns: 36px minmax(0, 1fr) 36px !important;
-    gap: 8px !important;
-  }
-
-  .jny-page .jny-step-arrow {
-    width: 36px !important;
-    height: 36px !important;
-    font-size: 1.2rem !important;
-  }
-}
-
-/* ===== BOTTONI: "PROVA ORA" NAVY + "VEDI I PIANI" BIANCO ===== */
-a[href="https://app.avren.it/login"].button,
-a[href="https://app.avren.it/login"].btn,
-.jny-page a[href="https://app.avren.it/login"],
-.hiw-page a[href="https://app.avren.it/login"] {
-  background: #0b1f4b !important;
-  background-color: #0b1f4b !important;
-  border-color: #0b1f4b !important;
-  color: #ffffff !important;
-}
-
-a[href="https://app.avren.it/login"].button:hover,
-a[href="https://app.avren.it/login"].btn:hover,
-.jny-page a[href="https://app.avren.it/login"]:hover,
-.hiw-page a[href="https://app.avren.it/login"]:hover {
-  background: #0047ab !important;
-  background-color: #0047ab !important;
-  border-color: #0047ab !important;
-  color: #ffffff !important;
-}
-
-a[href*="/pricing"].button,
-a[href*="/pricing"].btn,
-.jny-page a[href*="/pricing"],
-.hiw-page a[href*="/pricing"] {
-  background: #ffffff !important;
-  background-color: #ffffff !important;
-  border: 1px solid #ffffff !important;
-  color: #0b1f4b !important;
-}
-
-a[href*="/pricing"].button:hover,
-a[href*="/pricing"].btn:hover,
-.jny-page a[href*="/pricing"]:hover,
-.hiw-page a[href*="/pricing"]:hover {
-  background: #f2f6ff !important;
-  background-color: #f2f6ff !important;
-  border-color: #ffffff !important;
-  color: #0b1f4b !important;
-}
-
-/* ===== JOURNEY (/journey/): CENTRATURA METODO & DIFFERENZA + COLORI ETICHETTE ===== */
-.jny-page .jny-method-head,
-.jny-page .jny-method-head > *,
-.jny-page .jny-method > .jny-eyebrow,
-.jny-page .jny-method > h2,
-.jny-page .jny-method > p,
-.jny-page .jny-compare-head,
-.jny-page .jny-compare-head > *,
-.jny-page .jny-compare > .jny-eyebrow,
-.jny-page .jny-compare > h2,
-.jny-page .jny-compare > .jny-compare-sub,
-.jny-page .jny-compare > p {
-  text-align: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.jny-page .jny-method-head,
-.jny-page .jny-compare-head {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  max-width: 780px !important;
-  margin-bottom: 36px !important;
-}
-
-.jny-page .jny-method-head p,
-.jny-page .jny-compare-sub,
-.jny-page .jny-compare > p {
-  max-width: 680px !important;
-}
-
-/* "Percorso Nerva" in navy */
-.jny-page .jny-table-head h3.is-nerva {
-  color: #0b1f4b !important;
-}
-
-/* "Costo d’ingresso e tempi", "Dati e contesto", "Personalizzazione", "Copertura operativa" in cobalto */
-.jny-page .jny-crit,
-.jny-page .jny-table-row > div:first-child,
-.jny-page .jny-row > div:first-child,
-.jny-page .jny-compare [class*="crit"],
-.jny-page .jny-compare [class*="label"] {
-  color: #0047ab !important;
-}
-
-/* ===== JOURNEY (/journey/): CENTRATURA ORIZZONTALE "IL NOSTRO METODO" E "LA DIFFERENZA" ===== */
-.jny-page .jny-method,
-.jny-page .jny-method-head,
-.jny-page .jny-method-head > *,
-.jny-page .jny-method > .jny-eyebrow,
-.jny-page .jny-method > h2,
-.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p),
-.jny-page .jny-compare,
-.jny-page .jny-compare-head,
-.jny-page .jny-compare-head > *,
-.jny-page .jny-compare > .jny-eyebrow,
-.jny-page .jny-compare > h2,
-.jny-page .jny-compare > .jny-compare-sub,
-.jny-page .jny-compare > p:not(.jny-table *) {
-  text-align: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.jny-page .jny-method,
-.jny-page .jny-method-head,
-.jny-page .jny-compare-head {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-}
-
-.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p),
-.jny-page .jny-method-head p,
-.jny-page .jny-compare-sub,
-.jny-page .jny-compare > p:not(.jny-table *) {
-  max-width: 720px !important;
-}
-
-/* ===== JOURNEY (/journey/): ALLINEAMENTO CENTRALE BLOCCO "IL NOSTRO METODO" ===== */
-.jny-page .jny-method-head,
-.jny-page .jny-method > .jny-eyebrow,
-.jny-page .jny-method > h2,
-.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
-  text-align: center !important;
-  align-items: center !important;
-  justify-content: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.jny-page .jny-method-head h2,
-.jny-page .jny-method-head p,
-.jny-page .jny-method > h2,
-.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
-  text-align: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  max-width: 720px !important;
-}
-
-/* ===== JOURNEY (/journey/): CENTRATURA ORIZZONTALE BLOCCO "IL NOSTRO METODO" ===== */
-.jny-page .jny-method-head,
-.jny-page .jny-method > .jny-eyebrow,
-.jny-page .jny-method > h2,
-.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
-  text-align: center !important;
-  align-items: center !important;
-  justify-content: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.jny-page .jny-method-head h2,
-.jny-page .jny-method-head p,
-.jny-page .jny-method > h2,
-.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
-  text-align: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  max-width: 720px !important;
-}
-
-/* ===== FORCE CENTRATURA "IL NOSTRO METODO" SU /journey ===== */
-main.jny-page .jny-method,
-main.jny-page .jny-method > div:first-child,
-main.jny-page .jny-method-head,
-main.jny-page [class*="method-head"],
-main.jny-page [class*="method"] > header {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-  text-align: center !important;
-  width: 100% !important;
-  max-width: 820px !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-main.jny-page .jny-method h2,
-main.jny-page .jny-method-head h2,
-main.jny-page [class*="method"] h2,
-main.jny-page .jny-method > div:first-child > p,
-main.jny-page .jny-method-head > p,
-main.jny-page [class*="method-head"] > p {
-  text-align: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  max-width: 720px !important;
-}
-
-/* ===== CENTRATURA REALE BLOCCO "IL NOSTRO METODO" (.jny-thesis / .jny-thesis-head) ===== */
-.jny-page .jny-thesis-head {
-  max-width: 780px !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-  margin-bottom: 40px !important;
-  text-align: center !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-}
-
-.jny-page .jny-thesis-head > *,
-.jny-page .jny-thesis-head .jny-eyebrow,
-.jny-page .jny-thesis-head h2,
-.jny-page .jny-thesis-head p {
-  text-align: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-.jny-page .jny-thesis-head p:last-child {
-  max-width: 720px !important;
-}
-
-/* ===== JOURNEY (/journey/): TABELLA ALLINEATA A SINISTRA + "PERCORSO NERVA" IN COBALTO ===== */
-.jny-page .jny-table,
-.jny-page .jny-table-head,
-.jny-page .jny-table-row,
-.jny-page .jny-table-head > *,
-.jny-page .jny-table-row > * {
-  text-align: left !important;
-  justify-items: start !important;
-}
-
-.jny-page .jny-table-head h3.is-nerva {
-  color: #0047ab !important;
-}
-
-/* ===== FIX INTESTAZIONE TABELLA /journey (: 4 COLONNE AFFIANCATE + "PERCORSO NERVA" COBALTO) ===== */
-.jny-page .jny-table {
-  display: block !important;
-  width: 100% !important;
-  overflow: hidden !important;
-}
-
-.jny-page .jny-table-head,
-.jny-page .jny-table-row {
-  display: grid !important;
-  grid-template-columns: minmax(170px, 0.9fr) repeat(3, minmax(0, 1fr)) !important;
-  gap: 20px !important;
-  align-items: center !important;
-  text-align: left !important;
-}
-
-.jny-page .jny-table-head > *,
-.jny-page .jny-table-row > * {
-  min-width: 0 !important;
-  width: auto !important;
-  margin: 0 !important;
-  text-align: left !important;
-  justify-self: start !important;
-}
-
-.jny-page .jny-table-head h3 {
-  margin: 0 !important;
-  font-weight: 700 !important;
-}
-
-.jny-page .jny-table-head h3.is-nerva {
-  color: #0047ab !important;
-}
-
-@media (max-width: 900px) {
-  .jny-page .jny-table-head,
-  .jny-page .jny-table-row {
-    grid-template-columns: 1fr !important;
-    gap: 10px !important;
   }
 }
