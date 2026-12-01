@@ -1,75 +1,218 @@
-import Link from 'next/link';
+'use client';
 
-function Slot({ file }) {
+import Link from 'next/link';
+import React from 'react';
+import { useSite } from './SiteProvider';
+
+function Slot({ file, className = '', alt = '' }) {
+  const [failed, setFailed] = React.useState(false);
+  if (failed) {
+    return (
+      <div className={`img-slot ${className}`.trim()}>
+        <span>public/assets/images/{file}</span>
+      </div>
+    );
+  }
   return (
-    <div className="img-slot">
-      <span>public/assets/images/{file}</span>
-    </div>
+    <img
+      src={`/assets/images/${file}`}
+      alt={alt || file}
+      className={`abt-team-img ${className}`.trim()}
+      onError={() => setFailed(true)}
+    />
   );
 }
 
-const values = [
-  {
-    title: 'Ambizione',
-    desc: 'Non ci fermiamo mai: ci poniamo sempre obiettivi molto sfidanti.'
+function IconSlot({ file, className = '' }) {
+  return (
+    <span className={`abt-icon-slot ${className}`.trim()} aria-hidden="true">
+      <span>public/assets/icons/{file}</span>
+    </span>
+  );
+}
+
+const COPY = {
+  it: {
+    heroBadge: 'Chi siamo',
+    heroTitleLead: 'Vogliamo rendere semplice la gestione amministrativa, finanziaria e contabile di imprese e commercialisti grazie ',
+    heroTitleHighlight: "all'AI",
+    heroDesc:
+      'Lo facciamo misurando quello che imprese e commercialisti non devono più fare, o fanno meglio, grazie a Nerva.',
+    heroCta: 'Scopri le posizioni aperte',
+    missionEyebrow: 'La nostra missione',
+    missionTitleLead: 'Perché ',
+    missionTitleBrand: 'Nerva',
+    missionTitleEnd: '?',
+    missionParagraphs: [
+      'Nerva nasce per aiutare le piccole e medie imprese e gli studi commercialisti a semplificare la gestione amministrativa e finanziaria con la tecnologia.',
+      'Il nome “Nerva” si ispira alla Nerva, figura della mitologia greco-romana capace di interpretare i segni e prevedere il futuro. Le Nerva aiutavano gli eroi a compiere missioni straordinarie.',
+      'Allo stesso modo, Nerva aiuta chi fa impresa ad avere una visione chiara e a prendere decisioni consapevoli.'
+    ],
+    valuesEyebrow: 'La nostra cultura',
+    valuesTitleLead: 'I nostri ',
+    valuesTitleHighlight: 'valori',
+    values: [
+      {
+        icon: 'about-value-1.svg',
+        title: 'Ambizione',
+        desc: 'Non ci fermiamo mai: ci poniamo sempre obiettivi molto sfidanti.'
+      },
+      {
+        icon: 'about-value-2.svg',
+        title: 'Pragmatismo',
+        desc: 'Le nostre azioni sono concrete, misurabili, orientate ai risultati, efficaci e coerenti.'
+      },
+      {
+        icon: 'about-value-3.svg',
+        title: 'Efficienza',
+        desc: 'Vogliamo avere i risultati migliori con lo stretto necessario.'
+      },
+      {
+        icon: 'about-value-4.svg',
+        title: 'Integrità',
+        desc: 'Prendiamo decisioni restando fedeli a chi siamo, senza secondi fini.'
+      }
+    ],
+    bioKicker: 'Profilo professionale',
+    linkedinAria: (name) => `Profilo LinkedIn di ${name}`, teamMembers: [ { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.png', linkedin: 'https://www.linkedin.com/', bio: 'Laureato con 108/110 in Ingegneria Gestionale all’Università di Pisa, magistrale al Politecnico di Milano (con exchange alla RWTH Aachen) e in Data Science & Engineering all’Instituto Superior Técnico di Lisbona. Come Data Scientist ha sviluppato pipeline di demand forecasting (LightGBM, SARIMAX), sistemi di riconciliazione automatica tra flussi bancari e fatture su AWS Lambda e soluzioni LLM/RAG con Amazon Bedrock e Q.' }, { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.png', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laureato in Ingegneria Aerospaziale all’Università di Pisa e studente magistrale in Ingegneria Gestionale al Politecnico di Torino. In Olivia ha seguito lo sviluppo del prodotto e delle operazioni fin dalle fasi iniziali fino a ~450k€ di ricavi annui e all’acquisizione, gestendo oltre 200 clienti e coordinando team commerciali, tecnici e operativi su forecasting, reportistica KPI e automazione dei processi.' } ], joinTitleLead: 'Vuoi entrare in ', joinTitleHighlight: 'Nerva', joinDesc: "Cerchiamo persone motivate e desiderose di fare la differenza per le PMI e per il futuro dell'Italia.", joinCta: 'Scopri le posizioni aperte' }, en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually—or can do better—thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help small and medium-sized businesses and accounting firms simplify administrative and financial management through technology.', 'The name “Nerva” draws inspiration from classical heritage—a symbol of foresight, clarity, and sound judgment.', 'In the same way, Nerva gives business owners clear visibility into their numbers so they can make confident, informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], bioKicker: 'Professional profile', linkedinAria: (name) => `${name} LinkedIn profile`,
+    teamMembers: [
+      {
+        name: 'Gabriele Guidotti',
+        role: 'Data Scientist & AI Engineer',
+        file: 'about-team-gabriele.png',
+        linkedin: 'https://www.linkedin.com/',
+        bio: 'BSc in Management Engineering (108/110) from the University of Pisa, MSc at Politecnico di Milano (with an exchange at RWTH Aachen), and MSc in Data Science & Engineering at Instituto Superior Técnico in Lisbon. As a Data Scientist, he built production demand-forecasting pipelines (LightGBM, SARIMAX), automated bank-to-invoice reconciliation services on Dockerized AWS Lambda, and LLM/RAG solutions with Amazon Bedrock and Amazon Q.'
+      },
+      {
+        name: 'Davide Guariniello',
+        role: 'Product Manager & Business Operations',
+        file: 'about-team-davide.png',
+        linkedin: 'https://www.linkedin.com/in/dguariniello',
+        bio: 'BSc in Aerospace Engineering from the University of Pisa and MSc student in Management Engineering at Politecnico di Torino. At Olivia, he helped scale the business from early stage to ~€450k in annual revenue and a successful acquisition, supporting 200+ clients and aligning commercial, technical, and operations teams across forecasting, KPI reporting, and process automation.'
+      }
+    ],
+    joinTitleLead: 'Want to join ',
+    joinTitleHighlight: 'Nerva',
+    joinDesc:
+      'We are looking for motivated people eager to make a real difference for SMEs and the future of European business.',
+    joinCta: 'Explore open positions'
   },
-  {
-    title: 'Pragmatismo',
-    desc: 'Le nostre azioni sono concrete, misurabili, orientate ai risultati, efficaci e coerenti.'
-  },
-  {
-    title: 'Efficienza',
-    desc: 'Vogliamo avere i risultati migliori con lo stretto necessario.'
-  },
-  {
-    title: 'Integrità',
-    desc: 'Prendiamo decisioni restando fedeli a chi siamo, senza secondi fini.'
+  pt: {
+    heroBadge: 'Sobre nós',
+    heroTitleLead: 'Queremos simplificar a gestão administrativa, financeira e contabilística de empresas e contabilistas ',
+    heroTitleHighlight: 'com a IA',
+    heroDesc:
+      'Fazemo-lo medindo aquilo que empresas e contabilistas deixam de ter de fazer manualmente — ou passam a fazer melhor — graças à Nerva.',
+    heroCta: 'Ver vagas abertas',
+    missionEyebrow: 'A nossa missão',
+    missionTitleLead: 'Porquê a ',
+    missionTitleBrand: 'Nerva',
+    missionTitleEnd: '?',
+    missionParagraphs: [
+      'A Nerva nasceu para ajudar pequenas e médias empresas e gabinetes de contabilidade a simplificar a gestão administrativa e financeira através da tecnologia.',
+      'O nome “Nerva” inspira-se na tradição clássica, evocando visão clara, rigor e capacidade de antecipação.',
+      'Da mesma forma, a Nerva ajuda quem gere um negócio a ter visibilidade sobre os números e a tomar decisões informadas.'
+    ],
+    valuesEyebrow: 'A nossa cultura',
+    valuesTitleLead: 'Os nossos ',
+    valuesTitleHighlight: 'valores',
+    values: [
+      {
+        icon: 'about-value-1.svg',
+        title: 'Ambição',
+        desc: 'Nunca paramos: definimos sempre objetivos exigentes e ambiciosos.'
+      },
+      {
+        icon: 'about-value-2.svg',
+        title: 'Pragmatismo',
+        desc: 'As nossas ações são concretas, mensuráveis, orientadas para resultados, eficazes e coerentes.'
+      },
+      {
+        icon: 'about-value-3.svg',
+        title: 'Eficiência',
+        desc: 'Procuramos alcançar os melhores resultados com o estritamente necessário.'
+      },
+      {
+        icon: 'about-value-4.svg',
+        title: 'Integridade',
+        desc: 'Tomamos decisões mantendo-nos fiéis a quem somos, sem segundas intenções.'
+      }
+    ],
+    bioKicker: 'Perfil profissional',
+    linkedinAria: (name) => `Perfil LinkedIn de ${name}`,
+    teamMembers: [
+      {
+        name: 'Gabriele Guidotti',
+        role: 'Data Scientist & AI Engineer',
+        file: 'about-team-gabriele.png',
+        linkedin: 'https://www.linkedin.com/',
+        bio: 'Licenciado com 108/110 em Engenharia de Gestão pela Universidade de Pisa, mestrado no Politecnico di Milano (com intercâmbio na RWTH Aachen) e mestrado em Data Science & Engineering no Instituto Superior Técnico, em Lisboa. Como Data Scientist, desenvolveu pipelines de demand forecasting (LightGBM, SARIMAX), serviços automáticos de reconciliação bancária e de faturas em AWS Lambda e soluções LLM/RAG com Amazon Bedrock e Q.'
+      },
+      {
+        name: 'Davide Guariniello',
+        role: 'Product Manager & Business Operations',
+        file: 'about-team-davide.png',
+        linkedin: 'https://www.linkedin.com/in/dguariniello',
+        bio: 'Licenciado em Engenharia Aeroespacial pela Universidade de Pisa e mestrando em Engenharia de Gestão no Politecnico di Torino. Na Olivia acompanhou o desenvolvimento do produto e das operações desde a fase inicial até ~450 mil € de receita anual e à aquisição, apoiando mais de 200 clientes e coordenando equipas comerciais, técnicas e operacionais em forecasting, reporting de KPI e automação de processos.'
+      }
+    ],
+    joinTitleLead: 'Quer juntar-se à ',
+    joinTitleHighlight: 'Nerva',
+    joinDesc:
+      'Procuramos pessoas motivadas e com vontade de fazer a diferença para as PME e para o futuro das empresas.',
+    joinCta: 'Ver vagas abertas'
   }
-];
+};
 
 export default function AboutUsPage() {
+  const { lang } = useSite();
+  const d = COPY[lang] || COPY.it;
+
   return (
     <main className="abt-page">
       <section className="abt-hero">
         <div className="abt-hero-inner">
-          <span className="abt-pill">Chi siamo</span>
+          <div className="abt-hero-badge-card">
+            <IconSlot file="about-hero.svg" className="abt-hero-badge-icon" />
+            <span className="abt-hero-badge-label">{d.heroBadge}</span>
+          </div>
           <h1>
-            Vogliamo rendere semplice la gestione amministrativa, finanziaria e contabile di imprese e commercialisti grazie <span>all&apos;AI</span>
+            {d.heroTitleLead}
+            <span className="abt-cobalt">{d.heroTitleHighlight}</span>
           </h1>
-          <p>
-            Lo facciamo misurando quello che imprese e commercialisti non devono più fare, o fanno meglio, grazie a Nerva.
-          </p>
+          <p>{d.heroDesc}</p>
           <div className="abt-hero-actions">
-            <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
+            <Link className="button dark" href="/open-positions/">{d.heroCta}</Link>
           </div>
         </div>
       </section>
 
       <section className="abt-mission">
         <div className="abt-mission-copy">
-          <p className="abt-eyebrow">LA NOSTRA MISSIONE</p>
-          <h2>Perché <span>Nerva?</span></h2>
-          <p>
-            Nerva nasce per aiutare le piccole e medie imprese e gli studi commercialisti a semplificare la gestione amministrativa e finanziaria con la tecnologia.
-          </p>
-          <p>
-            Il nome &ldquo;Nerva&rdquo; si ispira alla Nerva, figura della mitologia greco-romana capace di interpretare i segni e prevedere il futuro. Le Nerva aiutavano gli eroi a compiere missioni straordinarie.
-          </p>
-          <p>
-            Allo stesso modo, Nerva aiuta chi fa impresa ad avere una visione chiara e a prendere decisioni consapevoli.
-          </p>
+          <p className="abt-eyebrow">{d.missionEyebrow}</p>
+          <h2>
+            <span className="abt-navy">{d.missionTitleLead}</span>
+            <span className="abt-cobalt">{d.missionTitleBrand}</span>
+            <span className="abt-navy">{d.missionTitleEnd}</span>
+          </h2>
+          {d.missionParagraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
         <Slot file="about-01-missione.png" />
       </section>
 
       <section className="abt-values">
-        <p className="abt-eyebrow abt-center">LA NOSTRA CULTURA</p>
-        <h2 className="abt-center">I nostri <span>valori</span></h2>
+        <p className="abt-eyebrow abt-center">{d.valuesEyebrow}</p>
+        <h2 className="abt-center">
+          <span className="abt-navy">{d.valuesTitleLead}</span>
+          <span className="abt-cobalt">{d.valuesTitleHighlight}</span>
+        </h2>
 
         <div className="abt-values-grid">
-          {values.map((v) => (
+          {d.values.map((v) => (
             <article className="abt-value-card" key={v.title}>
-              <span className="abt-value-icon" aria-hidden="true">✦</span>
+              <IconSlot file={v.icon} className="abt-value-icon-slot" />
               <h3>{v.title}</h3>
               <p>{v.desc}</p>
             </article>
@@ -78,28 +221,49 @@ export default function AboutUsPage() {
       </section>
 
       <section className="abt-quote-band">
-        <div className="abt-quote-inner">
-          <Slot file="about-02-ceo.png" />
-          <div className="abt-quote-copy">
-            <span className="abt-quote-marks" aria-hidden="true">“</span>
-            <blockquote>
-              Vogliamo che Nerva sia il posto dove prendersi cura e far crescere la propria impresa o studio, grazie alla semplicità e all&apos;automazione che offre oggi la tecnologia.
-            </blockquote>
-            <p className="abt-author">
-              <strong>Mattia Montepara</strong>
-              <span>CEO &amp; Co-founder di Nerva</span>
-            </p>
-          </div>
+        <div className="abt-team-row">
+          {d.teamMembers.map((member) => (
+            <article className="abt-member-card" key={member.name} tabIndex={0}>
+              <div className="abt-member-main">
+                <div className="abt-member-photo">
+                  <Slot file={member.file} alt={member.name} className="abt-member-slot" />
+                </div>
+                <div className="abt-member-footer">
+                  <div className="abt-member-meta">
+                    <h3>{member.name}</h3>
+                    <p>{member.role}</p>
+                  </div>
+                  <a
+                    href={member.linkedin}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="abt-member-in"
+                    aria-label={d.linkedinAria(member.name)}
+                  >
+                    in
+                  </a>
+                </div>
+              </div>
+
+              <div className="abt-member-bio-panel">
+                <div className="abt-member-bio-inner">
+                  <span className="abt-member-bio-kicker">{d.bioKicker}</span>
+                  <p>{member.bio}</p>
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
       <section className="abt-join">
         <div className="abt-join-inner">
-          <h2>Vuoi entrare in <span>Nerva</span></h2>
-          <p>
-            Cerchiamo persone motivate e desiderose di fare la differenza per le PMI e per il futuro dell&apos;Italia.
-          </p>
-          <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
+          <h2>
+            <span className="abt-navy">{d.joinTitleLead}</span>
+            <span className="abt-cobalt">{d.joinTitleHighlight}</span>
+          </h2>
+          <p>{d.joinDesc}</p>
+          <Link className="button dark" href="/open-positions/">{d.joinCta}</Link>
         </div>
       </section>
     </main>

@@ -11,20 +11,32 @@ function Slot({ file }) {
   );
 }
 
+function IconSlot({ file, className = '' }) {
+  return (
+    <span className={`car-icon-slot ${className}`.trim()} aria-hidden="true">
+      <span>public/assets/icons/{file}</span>
+    </span>
+  );
+}
+
 const fourReasons = [
   {
+    icon: 'careers-reason-1.svg',
     title: 'Impatto',
     desc: 'Il tuo lavoro ha un effetto reale e tangibile. Siamo in piena trasformazione: chi entra oggi contribuisce a costruire quello che Nerva sarà tra qualche anno.'
   },
   {
+    icon: 'careers-reason-2.svg',
     title: 'Crescita',
     desc: 'Crescita personale e di ruolo. Puoi ampliare le competenze, cambiare perimetro, muoverti internamente, non solo fare carriera in verticale.'
   },
   {
+    icon: 'careers-reason-3.svg',
     title: 'Flessibilità',
     desc: 'Crediamo e adottiamo un modello ibrido del lavoro, declinato in modo diverso in base alle esigenze dei vari team e dell’impresa.'
   },
   {
+    icon: 'careers-reason-4.svg',
     title: 'Cultura',
     desc: 'Densità di talento. Persone giovani ma con know-how internazionale, che ti supportano e ti sfidano, allineate agli stessi valori.'
   }
@@ -146,15 +158,19 @@ export default function CareersPage() {
     <main className="car-page">
       <section className="car-hero">
         <div className="car-hero-inner">
-          <span className="car-pill">Lavora con noi</span>
+          <div className="car-hero-badge-card">
+            <IconSlot file="careers-hero.svg" className="car-hero-badge-icon" />
+            <span className="car-hero-badge-label">Lavora con noi</span>
+          </div>
           <h1>
-            Un team di talenti dove crescere e <span>fare la differenza</span>
+            <span className="car-navy">Un team di talenti dove crescere e </span>
+            <span className="car-cobalt">fare la differenza</span>
           </h1>
           <p>
             Unisciti a Nerva per contribuire alla digitalizzazione di migliaia di imprese e commercialisti, grazie alla tecnologia.
           </p>
           <div className="car-hero-actions">
-            <a className="button dark" href="/open-positions/">Scopri le posizioni aperte</a>
+            <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
           </div>
           <div className="car-hero-photo">
             <Slot file="careers-01-team.png" />
@@ -162,8 +178,8 @@ export default function CareersPage() {
         </div>
       </section>
 
-      <section className="car-reasons">
-        <p className="car-eyebrow">PERCHÉ LAVORARE IN NERVA</p>
+      <section className="car-reasons car-reasons-centered">
+        <p className="car-eyebrow car-eyebrow-normalcase">Perché lavorare in Nerva</p>
         <h2>
           4 buoni motivi per lavorare <span>in Nerva</span>
         </h2>
@@ -171,7 +187,7 @@ export default function CareersPage() {
         <div className="car-reasons-grid">
           {fourReasons.map((r) => (
             <article className="car-reason-card" key={r.title}>
-              <span className="car-icon" aria-hidden="true">✦</span>
+              <span className="car-why-icon-slot"><span>public/assets/icons/{r.icon}</span></span>
               <h3>{r.title}</h3>
               <p>{r.desc}</p>
             </article>
@@ -179,25 +195,23 @@ export default function CareersPage() {
         </div>
       </section>
 
-      <section className="car-culture-band">
-        <div className="car-culture-inner">
-          <div className="car-culture-top">
-            <div>
-              <p className="car-eyebrow car-eyebrow-light">LA NOSTRA CULTURA</p>
-              <h2>I valori che viviamo ogni giorno</h2>
-            </div>
-
-            <div className="car-values-list">
-              {dailyValues.map((v) => (
-                <div className="car-value-row" key={v.title}>
-                  <h3>{v.title}</h3>
-                  <p>{v.desc}</p>
-                </div>
-              ))}
-            </div>
+      <section className="car-culture-navy-band">
+        <div className="car-culture-navy-inner">
+          <div className="car-culture-header-block">
+            <p className="car-eyebrow car-eyebrow-light">La nostra cultura</p>
+            <h2 className="car-culture-white-title">I valori che viviamo ogni giorno</h2>
           </div>
 
-          <div className="car-practice">
+          <div className="car-values-ruled-list">
+            {dailyValues.map((v) => (
+              <div className="car-value-ruled-row" key={v.title}>
+                <h3>{v.title}</h3>
+                <p>{v.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="car-practice-centered">
             <h3>Come si traducono nella pratica</h3>
             <div className="car-practice-grid">
               {practiceCards.map((p) => (
@@ -212,18 +226,18 @@ export default function CareersPage() {
       </section>
 
       <section className="car-process">
-        <p className="car-eyebrow car-center">COME LAVORIAMO INSIEME</p>
+        <p className="car-eyebrow car-center">Come lavoriamo insieme</p>
         <h2 className="car-center">
           Selezione e <span>onboarding</span>
         </h2>
 
-        <div className="car-mode-switch" role="tablist">
+        <div className="car-mode-switch" role="tablist" aria-label="Percorso selezione e onboarding">
           <button
             type="button"
             role="tab"
             aria-selected={isSelection}
-            className={`car-mode-btn ${isSelection ? 'is-active' : ''}`}
-            onClick={() => setMode('selezione')}
+            className={`car-mode-btn ${isSelection ? "is-active" : ""}`}
+            onClick={() => setMode("selezione")}
           >
             Selezione
           </button>
@@ -231,8 +245,8 @@ export default function CareersPage() {
             type="button"
             role="tab"
             aria-selected={!isSelection}
-            className={`car-mode-btn ${!isSelection ? 'is-active' : ''}`}
-            onClick={() => setMode('onboarding')}
+            className={`car-mode-btn ${!isSelection ? "is-active" : ""}`}
+            onClick={() => setMode("onboarding")}
           >
             Onboarding
           </button>
@@ -240,28 +254,31 @@ export default function CareersPage() {
 
         <p className="car-mode-desc">
           {isSelection
-            ? 'Un percorso chiaro, senza sorprese: sai sempre a che punto sei.'
-            : 'Una immersione totale nel team di Nerva per capire cosa facciamo, come lavoriamo e come parliamo.'}
+            ? "Un percorso chiaro, senza sorprese: sai sempre a che punto sei."
+            : "Un inserimento graduale e accompagnato per conoscere team, prodotti e clienti fin dai primi giorni."}
         </p>
 
         <div className="car-steps-bar">
-          {stepsList.map((s, idx) => (
-            <button
-              key={s.n}
-              type="button"
-              className={`car-step-pill ${currentIndex === idx ? 'is-active' : ''}`}
-              onClick={() => setStepIndex(idx)}
-            >
-              <span>{s.n}</span>
-              <span>{s.label}</span>
-            </button>
-          ))}
+          {stepsList.map((step, idx) => {
+            const active = idx === currentIndex;
+            return (
+              <button
+                type="button"
+                key={`${mode}-${step.n}-${step.label}`}
+                className={`car-step-pill ${active ? "is-active" : ""}`}
+                onClick={() => setStepIndex(idx)}
+              >
+                <span className="car-step-pill-num">{step.n}</span>
+                <span>{step.label}</span>
+              </button>
+            );
+          })}
         </div>
 
-        <div className="car-carousel-wrap">
+        <div className="car-step-stage-wrap">
           <button
             type="button"
-            className="car-nav-arrow"
+            className="car-step-arrow"
             aria-label="Step precedente"
             onClick={() => setStepIndex(currentIndex - 1)}
           >
@@ -270,16 +287,18 @@ export default function CareersPage() {
 
           <div className="car-step-card">
             <div className="car-step-copy">
-              <span className="car-step-icon" aria-hidden="true">▣</span>
+              <IconSlot file="careers-step-icon.svg" className="car-step-icon-slot" />
               <h3>{currentStep.title}</h3>
               <p>{currentStep.desc}</p>
             </div>
-            <Slot file={currentStep.file} />
+            <div className="car-step-media">
+              <Slot file={currentStep.file} alt={currentStep.title} />
+            </div>
           </div>
 
           <button
             type="button"
-            className="car-nav-arrow"
+            className="car-step-arrow"
             aria-label="Step successivo"
             onClick={() => setStepIndex(currentIndex + 1)}
           >
@@ -287,23 +306,38 @@ export default function CareersPage() {
           </button>
         </div>
 
+        <div className="car-step-dots" aria-label="Selettore step">
+          {stepsList.map((step, idx) => (
+            <button
+              type="button"
+              key={`dot-${mode}-${step.n}`}
+              aria-label={`Vai allo step ${step.n}`}
+              className={`car-step-dot ${idx === currentIndex ? "is-active" : ""}`}
+              onClick={() => setStepIndex(idx)}
+            />
+          ))}
+        </div>
+
         <div className="car-center-cta">
-          <a className="button dark" href="/open-positions/">Scopri le posizioni aperte</a>
+          <Link className="button dark" href="/open-positions/">
+            Scopri le posizioni aperte
+          </Link>
         </div>
       </section>
 
       <section className="car-benefits">
-        <p className="car-eyebrow">BENEFIT AZIENDALI</p>
+        <p className="car-eyebrow">Benefit aziendali</p>
         <h2>
-          Oltre il <span>lavoro</span>
+          <span className="car-navy">Oltre il </span>
+          <span className="car-cobalt">lavoro</span>
         </h2>
         <p className="car-benefits-sub">
           Come impresa offriamo una serie di benefit che permettano a tutti i dipendenti di conciliare lavoro e vita personale.
         </p>
 
         <div className="car-benefits-grid">
-          <article className="car-benefit-dark">
-            <span className="car-icon-light" aria-hidden="true">✦</span>
+          <article className="car-benefit-dark car-benefit-welfare">
+            <span className="car-benefit-icon-slot" aria-hidden="true"><span>public/assets/icons/careers-benefit-welfare.svg</span></span>
             <h3>Budget welfare</h3>
             <p>
               Un budget annuale da usare come preferisci per formazione, viaggi o intrattenimento, sì anche per Amazon, Netflix e Spotify.
@@ -312,8 +346,8 @@ export default function CareersPage() {
           </article>
 
           <div className="car-benefits-right">
-            <article className="car-benefit-soft car-benefit-wide">
-              <span className="car-icon" aria-hidden="true">🏛</span>
+            <article className="car-benefit-soft car-benefit-wide car-benefit-office">
+              <span className="car-benefit-icon-slot" aria-hidden="true"><span>public/assets/icons/careers-benefit-office.svg</span></span>
               <div>
                 <h3>Ufficio funzionale</h3>
                 <p>Abbiamo un ufficio in zona Maciachini con sale meeting, cucina e ping pong.</p>
@@ -321,14 +355,14 @@ export default function CareersPage() {
             </article>
 
             <div className="car-benefits-pair">
-              <article className="car-benefit-soft">
-                <span className="car-icon" aria-hidden="true">▣</span>
+              <article className="car-benefit-soft car-benefit-meal">
+                <span className="car-benefit-icon-slot" aria-hidden="true"><span>public/assets/icons/careers-benefit-meal.svg</span></span>
                 <h3>Buoni pasto</h3>
                 <p>Hai ticket da 8 euro per ogni giorno lavorativo, anche quando lavori da casa.</p>
               </article>
 
               <article className="car-benefit-card">
-                <span className="car-icon" aria-hidden="true">◎</span>
+                <IconSlot file="careers-benefit-remote.svg" className="car-benefit-icon-slot" />
                 <h3>Remote / ibrido</h3>
                 <p>In base al ruolo concorderai con il tuo manager quanto lavorare in remote-working.</p>
               </article>
@@ -337,8 +371,41 @@ export default function CareersPage() {
         </div>
       </section>
 
+      <section className="car-life-band">
+        <div className="car-life-inner">
+          <span className="car-life-pill">Dentro Nerva</span>
+          <h2>
+            <span className="car-life-white">La vita in ufficio </span>
+            <span className="car-life-sky">(e non)</span>
+          </h2>
+          <p className="car-life-sub">
+            Momenti di lavoro, confronto e vita quotidiana del team tra Milano, remote e trasferte.
+          </p>
+
+          <div className="car-life-collage">
+            <div className="car-life-main">
+              <Slot file="careers-life-1.png" alt="Vita in ufficio Nerva" className="car-life-slot" />
+            </div>
+            <div className="car-life-side-grid">
+              <div className="car-life-thumb">
+                <Slot file="careers-life-2.png" alt="Team Nerva 2" className="car-life-slot" />
+              </div>
+              <div className="car-life-thumb">
+                <Slot file="careers-life-3.png" alt="Team Nerva 3" className="car-life-slot" />
+              </div>
+              <div className="car-life-thumb">
+                <Slot file="careers-life-4.png" alt="Team Nerva 4" className="car-life-slot" />
+              </div>
+              <div className="car-life-thumb">
+                <Slot file="careers-life-5.png" alt="Team Nerva 5" className="car-life-slot" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="p-faq">
-        <p className="p-eyebrow">DOMANDE FREQUENTI</p>
+        <p className="p-eyebrow">Domande frequenti</p>
         <h2>Hai delle domande?</h2>
         <details open>
           <summary>Quanto dura il processo di selezione?</summary>
@@ -367,23 +434,22 @@ export default function CareersPage() {
       </section>
 
       <section className="car-cta" id="posizioni-aperte">
-        <h2>
-          Scegli un lavoro dove <span>crescere, imparare, avere impatto</span>
-        </h2>
-        <p>
-          Un posto dove succedono cose nuove ogni giorno, un ambiente dove poter essere te stesso e crescere professionalmente.
-        </p>
-        <div className="car-cta-actions">
-          <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
-          <Link className="button car-btn-outline" href="/spontaneous-application/">Candidatura spontanea</Link>
+        <div className="car-cta-inner">
+          <h2>
+            <span className="car-navy">Scegli un lavoro dove </span>
+            <span className="car-cobalt">crescere, imparare, avere impatto</span>
+          </h2>
+          <p>
+            Un posto dove succedono cose nuove ogni giorno, un ambiente dove poter essere te stesso e crescere professionalmente.
+          </p>
+          <div className="car-cta-actions">
+            <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
+            <Link className="button car-btn-outline" href="/spontaneous-application/">Candidatura spontanea</Link>
+          </div>
+          <p className="car-privacy-note">
+            Candidandoti dichiari di aver preso visione dell&apos;informativa privacy per i candidati.
+          </p>
         </div>
-        <div className="car-cta-trust">
-          <span>Eccellente <strong>★★★★★</strong> ★ Trustpilot</span>
-          <span>🇮🇹 100% Italiana</span>
-        </div>
-        <p className="car-privacy-note">
-          Candidandoti dichiari di aver preso visione dell&apos;informativa privacy per i candidati.
-        </p>
       </section>
     </main>
   );

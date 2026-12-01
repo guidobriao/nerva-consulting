@@ -9547,3 +9547,1288 @@ main.acc-page {
     padding: 64px 24px !important;
   }
 }
+
+/* ===== ABOUT US (/about-us/): FASCE COBALTO TRASLUCIDE, BADGE CARD, VALORI E CEO NAVY FULL-BLEED ===== */
+.abt-page {
+  overflow-x: clip;
+  color: #0b1f4b;
+}
+
+.abt-page .abt-navy {
+  color: #0b1f4b !important;
+}
+
+.abt-page .abt-cobalt {
+  color: #0047ab !important;
+}
+
+.abt-page .abt-hero {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 80px 24px 68px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(15, 98, 254, 0.08) 100%);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+.abt-page .abt-hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.abt-page .abt-hero-badge-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.2);
+  box-shadow: 0 8px 22px rgba(11, 31, 75, 0.07);
+  margin-bottom: 18px;
+}
+
+.abt-page .abt-hero-badge-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #0047ab;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.abt-page .abt-hero-badge-icon.abt-icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(0, 71, 171, 0.08);
+  border: 1px dashed rgba(0, 71, 171, 0.28);
+  color: #0047ab;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.abt-page .abt-hero h1 {
+  color: #0b1f4b;
+  font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+  line-height: 1.12;
+  margin: 0 0 18px;
+}
+
+.abt-page .abt-hero p {
+  color: #3f4b69;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 660px;
+  margin: 0 auto 24px;
+}
+
+.abt-page .abt-mission {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 76px 24px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.abt-page .abt-mission .abt-eyebrow {
+  text-transform: none !important;
+  font-variant: normal !important;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0047ab !important;
+  margin: 0 0 8px;
+}
+
+.abt-page .abt-mission h2 {
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  line-height: 1.12;
+  margin: 0 0 16px;
+}
+
+.abt-page .abt-mission p {
+  color: #3f4b69;
+  line-height: 1.65;
+  margin: 0 0 14px;
+}
+
+.abt-page .abt-values {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 68px 24px;
+}
+
+.abt-page .abt-values .abt-eyebrow.abt-center {
+  display: block;
+  width: 100%;
+  text-align: center !important;
+  margin-left: auto;
+  margin-right: auto;
+  text-transform: none !important;
+  font-variant: normal !important;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0047ab !important;
+  margin-bottom: 8px;
+}
+
+.abt-page .abt-values h2.abt-center {
+  text-align: center !important;
+  margin: 0 0 32px;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.1;
+}
+
+.abt-page .abt-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.abt-page .abt-value-card {
+  border-radius: 1.5rem;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.18);
+  box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.abt-page .abt-value-icon-slot.abt-icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: rgba(0, 71, 171, 0.07);
+  border: 1px dashed rgba(0, 71, 171, 0.28);
+  color: #0047ab;
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.abt-page .abt-value-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #0b1f4b;
+}
+
+.abt-page .abt-value-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: #3f4b69;
+  line-height: 1.58;
+}
+
+.abt-page .abt-quote-band {
+  width: 100%;
+  max-width: none;
+  margin: 24px 0 0;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  padding: 76px max(24px, calc((100vw - 1120px) / 2));
+  background: linear-gradient(145deg, #091a3d 0%, #0b1f4b 60%, #003580 100%);
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.abt-page .abt-quote-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.abt-page .abt-quote-band .img-slot {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.abt-page .abt-quote-marks {
+  font-size: 2.6rem;
+  line-height: 1;
+  color: #7cb3ff;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.abt-page .abt-quote-copy blockquote {
+  margin: 0 0 22px;
+  font-size: 1.25rem;
+  line-height: 1.58;
+  color: #ffffff;
+}
+
+.abt-page .abt-author {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.abt-page .abt-author strong {
+  color: #ffffff;
+}
+
+.abt-page .abt-join {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 80px 24px 88px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(15, 98, 254, 0.08) 100%);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-top: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+.abt-page .abt-join-inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.abt-page .abt-join h2 {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.12;
+  margin: 0 0 14px;
+}
+
+.abt-page .abt-join p {
+  color: #3f4b69;
+  font-size: 1.04rem;
+  margin: 0 0 24px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .abt-page .abt-mission,
+  .abt-page .abt-quote-inner,
+  .abt-page .abt-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .abt-page .abt-quote-band {
+    padding: 56px 24px;
+  }
+}
+
+/* ===== CAREERS (/careers/): HERO COBALTO TRASLUCIDO, BADGE CARD, ICONE E CTA FINALE ===== */
+.car-page {
+  overflow-x: clip;
+  color: #0b1f4b;
+}
+
+.car-page .car-navy {
+  color: #0b1f4b !important;
+}
+
+.car-page .car-cobalt {
+  color: #0047ab !important;
+}
+
+.car-page .car-hero {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 76px 24px 56px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(15, 98, 254, 0.08) 100%);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+.car-page .car-hero-inner {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.car-page .car-hero-badge-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.2);
+  box-shadow: 0 8px 22px rgba(11, 31, 75, 0.07);
+  margin-bottom: 18px;
+}
+
+.car-page .car-hero-badge-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #0047ab;
+  letter-spacing: 0.01em;
+}
+
+.car-page .car-icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: rgba(0, 71, 171, 0.07);
+  border: 1px dashed rgba(0, 71, 171, 0.28);
+  color: #0047ab;
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.car-page .car-hero-badge-icon.car-icon-slot {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+}
+
+.car-page .car-hero h1 {
+  font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+  line-height: 1.08;
+  margin: 0 0 16px;
+}
+
+.car-page .car-hero p {
+  font-size: 1.06rem;
+  color: #3f4b69;
+  max-width: 680px;
+  margin: 0 auto 24px;
+  line-height: 1.6;
+}
+
+.car-page .car-hero-photo {
+  margin-top: 32px;
+}
+
+.car-page .car-eyebrow {
+  text-transform: none !important;
+  font-variant: normal !important;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0047ab !important;
+  margin: 0 0 10px;
+}
+
+.car-page .car-reasons {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.car-page .car-reasons h2,
+.car-page .car-process h2,
+.car-page .car-benefits h2 {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.1;
+  margin: 8px 0 32px;
+}
+
+.car-page .car-reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.car-page .car-reason-card {
+  border-radius: 1.5rem;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.18);
+  box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.car-page .car-reason-card h3 {
+  margin: 0;
+  font-size: 1.14rem;
+  color: #0b1f4b;
+}
+
+.car-page .car-reason-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: #3f4b69;
+  line-height: 1.58;
+}
+
+.car-page .car-culture-band {
+  border-radius: 2.2rem;
+  padding: 64px 48px;
+  margin: 24px auto;
+  max-width: 1180px;
+  background: linear-gradient(145deg, #ffffff 0%, #f2f6fc 100%);
+  border: 1px solid rgba(0, 71, 171, 0.16);
+}
+
+.car-page .car-cta {
+  width: 100%;
+  max-width: none;
+  margin: 32px 0 0;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  padding: 80px 24px 88px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.14) 0%, rgba(15, 98, 254, 0.08) 100%);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-top: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+.car-page .car-cta-inner {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.car-page .car-cta h2 {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.12;
+  margin: 0 0 14px;
+}
+
+.car-page .car-cta p {
+  color: #3f4b69;
+  font-size: 1.04rem;
+  margin: 0 auto 24px;
+  line-height: 1.6;
+}
+
+.car-page .car-cta-trust {
+  color: #0b1f4b;
+}
+
+.car-page .car-privacy-note {
+  font-size: 0.82rem !important;
+  color: #556070 !important;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .car-page .car-reasons-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== ABOUT US: CARD "LA NOSTRA CULTURA" LARGA QUANTO LA SCRITTA E CENTRATA ===== */
+.abt-page .abt-values .abt-eyebrow.abt-center {
+  display: inline-block !important;
+  width: fit-content !important;
+  max-width: fit-content !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+/* ===== ABOUT US: CENTRATURA ORIZZONTALE ESATTA CARD "LA NOSTRA CULTURA" ===== */
+.abt-page .abt-values {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.abt-page .abt-values > * {
+  width: 100%;
+}
+
+.abt-page .abt-values .abt-eyebrow.abt-center {
+  display: inline-block !important;
+  width: fit-content !important;
+  max-width: fit-content !important;
+  align-self: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+
+/* ===== ABOUT US: CARD TEAM AFFIANCATE NELLA FASCIA NAVY CON ESPANSIONE E SINOSSI SU HOVER ===== */
+.abt-page .abt-team-row {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 28px;
+}
+
+.abt-page .abt-member-card {
+  flex: 1 1 340px;
+  max-width: 370px;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 18px 42px rgba(3, 10, 28, 0.28);
+  transition:
+    flex-grow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    max-width 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.28s ease,
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+  overflow: hidden;
+  outline: none;
+}
+
+.abt-page .abt-member-card:hover,
+.abt-page .abt-member-card:focus-within {
+  flex-grow: 2.35;
+  max-width: 740px;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(124, 179, 255, 0.5);
+  box-shadow: 0 24px 54px rgba(3, 10, 28, 0.42);
+}
+
+.abt-page .abt-member-main {
+  width: 320px;
+  min-width: 320px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.abt-page .abt-member-photo {
+  width: 100%;
+}
+
+.abt-page .abt-member-slot.img-slot {
+  width: 100%;
+  min-height: 350px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.abt-page .abt-member-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.abt-page .abt-member-meta h3 {
+  margin: 0 0 4px;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.abt-page .abt-member-meta p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.4;
+}
+
+.abt-page .abt-member-in {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-decoration: none;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.abt-page .abt-member-in:hover {
+  background: #ffffff;
+  color: #0b1f4b;
+}
+
+.abt-page .abt-member-bio-panel {
+  flex: 1 1 auto;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding-left: 0;
+  transition:
+    max-width 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.26s ease,
+    padding-left 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.abt-page .abt-member-card:hover .abt-member-bio-panel,
+.abt-page .abt-member-card:focus-within .abt-member-bio-panel {
+  max-width: 390px;
+  opacity: 1;
+  padding-left: 24px;
+}
+
+.abt-page .abt-member-bio-inner {
+  min-width: 290px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+  padding-left: 20px;
+}
+
+.abt-page .abt-member-bio-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #8cc0ff;
+  margin-bottom: 10px;
+}
+
+.abt-page .abt-member-bio-inner p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 960px) {
+  .abt-page .abt-team-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .abt-page .abt-member-card,
+  .abt-page .abt-member-card:hover,
+  .abt-page .abt-member-card:focus-within {
+    flex: none;
+    width: 100%;
+    max-width: 440px;
+    flex-direction: column;
+  }
+
+  .abt-page .abt-member-main {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .abt-page .abt-member-bio-panel,
+  .abt-page .abt-member-card:hover .abt-member-bio-panel,
+  .abt-page .abt-member-card:focus-within .abt-member-bio-panel {
+    max-width: 100%;
+    opacity: 1;
+    padding-left: 0;
+    padding-top: 16px;
+  }
+
+  .abt-page .abt-member-bio-inner {
+    min-width: 0;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    padding-left: 0;
+    padding-top: 14px;
+  }
+}
+
+/* ===== ABOUT US: IMMAGINI FOTO TEAM ===== */
+.abt-page .abt-team-img.abt-member-slot {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* ===== CAREERS: CENTRATURA MOTIVI, FASCIA NAVY CULTURA, LINEE VALORI & PRATICA CENTRATA ===== */
+.car-page .car-reasons.car-reasons-centered {
+  text-align: center;
+}
+
+.car-page .car-reasons.car-reasons-centered .car-eyebrow,
+.car-page .car-reasons.car-reasons-centered h2 {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.car-page .car-reasons.car-reasons-centered .car-reasons-grid {
+  text-align: left;
+}
+
+.car-page .car-culture-navy-band {
+  width: 100%;
+  background: #0b1f4b;
+  color: #ffffff;
+  padding: 84px 24px;
+  box-sizing: border-box;
+}
+
+.car-page .car-culture-navy-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.car-page .car-culture-header-block {
+  margin-bottom: 36px;
+}
+
+.car-page .car-culture-header-block .car-eyebrow {
+  color: rgba(255, 255, 255, 0.78);
+  text-transform: none;
+  letter-spacing: 0.02em;
+  margin-bottom: 10px;
+}
+
+.car-page .car-culture-white-title,
+.car-page .car-culture-navy-band h2.car-culture-white-title {
+  color: #ffffff !important;
+  margin: 0;
+  font-size: clamp(2rem, 3.8vw, 2.9rem);
+  line-height: 1.15;
+}
+
+.car-page .car-values-ruled-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.car-page .car-value-ruled-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: baseline;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.car-page .car-value-ruled-row h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.car-page .car-value-ruled-row p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.6;
+  font-size: 0.98rem;
+}
+
+.car-page .car-practice-centered {
+  margin-top: 60px;
+}
+
+.car-page .car-practice-centered > h3 {
+  text-align: center;
+  color: #ffffff;
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+  margin: 0 0 28px;
+}
+
+.car-page .car-practice-centered .car-practice-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.car-page .car-practice-centered .car-practice-card h4 {
+  color: #ffffff;
+}
+
+.car-page .car-practice-centered .car-practice-card p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+@media (max-width: 768px) {
+  .car-page .car-value-ruled-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+/* ===== CAREERS: CENTRA "LA NOSTRA CULTURA / I VALORI CHE VIVIAMO OGNI GIORNO" & CAROSELLO STEP STILE CONSULTING/JOURNEY ===== */
+.car-page .car-culture-navy-band .car-culture-header-block {
+  text-align: center !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.car-page .car-culture-navy-band .car-culture-header-block .car-eyebrow,
+.car-page .car-culture-navy-band .car-culture-header-block h2 {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.car-page .car-process .car-step-pill {
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.2);
+  color: #0b1f4b;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.16s ease;
+}
+
+.car-page .car-process .car-step-pill-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(0, 71, 171, 0.1);
+  color: #0047ab;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.car-page .car-process .car-step-pill.is-active {
+  background: #0047ab;
+  border-color: #0047ab;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 71, 171, 0.22);
+}
+
+.car-page .car-process .car-step-pill.is-active .car-step-pill-num {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.car-page .car-process .car-step-stage-wrap {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 14px;
+}
+
+.car-page .car-process .car-step-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  background: #ffffff;
+  color: #0047ab;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(11, 31, 75, 0.06);
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.car-page .car-process .car-step-arrow:hover {
+  background: #0047ab;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.car-page .car-process .car-step-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(235, 243, 255, 0.88) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(0, 71, 171, 0.18);
+  border-radius: 26px;
+  padding: 36px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+  box-shadow: 0 20px 48px rgba(11, 31, 75, 0.08);
+}
+
+.car-page .car-process .car-step-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #0047ab;
+  background: rgba(0, 71, 171, 0.1);
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.car-page .car-process .car-step-copy h3 {
+  color: #0b1f4b;
+  font-size: 1.7rem;
+  line-height: 1.18;
+  margin: 0 0 12px;
+}
+
+.car-page .car-process .car-step-copy p {
+  color: #42526e;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.car-page .car-process .car-step-media .img-slot {
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.16);
+  border-radius: 20px;
+  min-height: 250px;
+  color: #0b1f4b;
+}
+
+.car-page .car-process .car-step-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.car-page .car-process .car-step-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: rgba(0, 71, 171, 0.22);
+  cursor: pointer;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.car-page .car-process .car-step-dot.is-active {
+  width: 24px;
+  background: #0047ab;
+}
+
+@media (max-width: 900px) {
+  .car-page .car-process .car-step-stage-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .car-page .car-process .car-step-arrow {
+    display: none;
+  }
+
+  .car-page .car-process .car-step-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+}
+
+/* ===== CAREERS: NON MAIUSC + SLOT ICONE 4 MOTIVI ===== */
+.car-page .car-eyebrow.car-eyebrow-normalcase {
+  text-transform: none !important;
+  letter-spacing: 0.02em !important;
+}
+
+.car-page .car-why-icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px dashed rgba(0, 71, 171, 0.35);
+  background: #f4f7ff;
+  color: #0047ab;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-align: center;
+  word-break: break-all;
+}
+
+/* ===== CAREERS: CENTRA "COME LAVORIAMO INSIEME" & BOTTONI CTA FINALE NAVY / BIANCO ===== */
+.car-page .car-process .car-eyebrow.car-center,
+.car-page .car-process h2.car-center {
+  width: 100% !important;
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: block !important;
+}
+
+.car-page .car-cta .car-cta-actions .button.car-btn-navy,
+.car-page .car-cta .car-cta-actions a.button.car-btn-navy,
+.car-page .car-cta .car-cta-actions a.button.car-btn-navy:hover {
+  background: #0b1f4b !important;
+  background-color: #0b1f4b !important;
+  border: 1px solid #0b1f4b !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 24px rgba(11, 31, 75, 0.22) !important;
+}
+
+.car-page .car-cta .car-cta-actions .button.car-btn-white,
+.car-page .car-cta .car-cta-actions a.button.car-btn-white,
+.car-page .car-cta .car-cta-actions a.button.car-btn-white:hover {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid rgba(11, 31, 75, 0.22) !important;
+  color: #0b1f4b !important;
+  box-shadow: 0 10px 24px rgba(11, 31, 75, 0.08) !important;
+}
+
+/* ===== CAREERS: PILLOLA "COME LAVORIAMO INSIEME" SU MISURA, INTESTAZIONE BENEFIT CENTRATA, COBALTO SFOCATO & LEGGIBILITÀ WELFARE ===== */
+.car-page .car-process .car-eyebrow.car-center {
+  display: block !important;
+  width: fit-content !important;
+  max-width: none !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 6px 14px !important;
+  text-align: center !important;
+}
+
+.car-page .car-benefits {
+  text-align: center !important;
+}
+
+.car-page .car-benefits .car-eyebrow,
+.car-page .car-benefits h2,
+.car-page .car-benefits .car-benefits-sub {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+  max-width: 780px !important;
+}
+
+.car-page .car-benefits .car-benefits-grid {
+  text-align: left !important;
+}
+
+.car-page .car-benefit-icon-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px dashed rgba(0, 71, 171, 0.35);
+  background: rgba(255, 255, 255, 0.72);
+  color: #0047ab;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.25;
+  word-break: break-all;
+}
+
+.car-page .car-benefits .car-benefit-office,
+.car-page .car-benefits .car-benefit-meal {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 71, 171, 0.16) 0%,
+    rgba(15, 98, 254, 0.08) 100%
+  ) !important;
+  backdrop-filter: blur(16px) saturate(135%) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(135%) !important;
+  border: 1px solid rgba(0, 71, 171, 0.24) !important;
+  box-shadow: 0 12px 30px rgba(0, 71, 171, 0.08) !important;
+}
+
+.car-page .car-benefits .car-benefit-office h3,
+.car-page .car-benefits .car-benefit-meal h3 {
+  color: #0b1f4b !important;
+}
+
+.car-page .car-benefits .car-benefit-office p,
+.car-page .car-benefits .car-benefit-meal p {
+  color: #2d3e5e !important;
+}
+
+.car-page .car-benefits .car-benefit-dark,
+.car-page .car-benefits .car-benefit-welfare {
+  background: linear-gradient(155deg, #0b1f4b 0%, #003b8e 100%) !important;
+  border: 1px solid rgba(147, 197, 253, 0.28) !important;
+  color: #ffffff !important;
+  box-shadow: 0 18px 42px rgba(11, 31, 75, 0.22) !important;
+}
+
+.car-page .car-benefits .car-benefit-welfare .car-benefit-icon-slot {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  color: #ffffff !important;
+}
+
+.car-page .car-benefits .car-benefit-welfare h3 {
+  color: #ffffff !important;
+}
+
+.car-page .car-benefits .car-benefit-welfare p {
+  color: rgba(255, 255, 255, 0.94) !important;
+  line-height: 1.62 !important;
+}
+
+.car-page .car-benefits .car-benefit-welfare .car-benefit-tag {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin-top: 14px !important;
+  padding: 6px 14px !important;
+  border-radius: 999px !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  font-weight: 700 !important;
+  font-size: 0.85rem !important;
+  box-shadow: 0 4px 12px rgba(4, 12, 32, 0.16) !important;
+}
+
+/* ===== CAREERS: "✓ PER TUTTO IL TEAM" NAVY, "OLTRE" NAVY / "IL LAVORO" COBALTO & SEZIONE COLLAGE FOTO NAVY/COBALTO ===== */
+.car-page .car-benefits h2 .car-title-navy {
+  color: #0b1f4b !important;
+}
+
+.car-page .car-benefits h2 .car-title-cobalt {
+  color: #0047ab !important;
+}
+
+.car-page .car-benefits .car-benefit-welfare .car-benefit-tag {
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+.car-page .car-life-band {
+  width: 100%;
+  background: linear-gradient(145deg, #0b1f4b 0%, #003580 55%, #0047ab 100%);
+  color: #ffffff;
+  padding: 84px 24px;
+  box-sizing: border-box;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.car-page .car-life-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.car-page .car-life-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(147, 197, 253, 0.35);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.car-page .car-life-inner h2 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.car-page .car-life-white {
+  color: #ffffff !important;
+}
+
+.car-page .car-life-sky {
+  color: #7cb3ff !important;
+}
+
+.car-page .car-life-sub {
+  margin: 0 0 36px;
+  max-width: 680px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.car-page .car-life-collage {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.car-page .car-life-side-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.car-page .car-life-main .car-life-slot.img-slot,
+.car-page .car-life-main .car-life-slot.abt-team-img {
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(147, 197, 253, 0.28);
+  color: rgba(255, 255, 255, 0.9);
+  object-fit: cover;
+}
+
+.car-page .car-life-thumb .car-life-slot.img-slot,
+.car-page .car-life-thumb .car-life-slot.abt-team-img {
+  width: 100%;
+  height: 206px;
+  min-height: 206px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(147, 197, 253, 0.28);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.72rem;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .car-page .car-life-collage {
+    grid-template-columns: 1fr;
+  }
+
+  .car-page .car-life-main .car-life-slot.img-slot,
+  .car-page .car-life-main .car-life-slot.abt-team-img {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .car-page .car-life-side-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== FIX FINALE CAREERS: "OLTRE" NAVY, "IL LAVORO" COBALTO & "✓ PER TUTTO IL TEAM" NAVY ===== */
+html body main.car-page section.car-benefits h2,
+html body main.car-page section.car-benefits h2 span.car-title-navy {
+  color: #0b1f4b !important;
+}
+
+html body main.car-page section.car-benefits h2 span.car-title-cobalt {
+  color: #0047ab !important;
+}
+
+html body main.car-page section.car-benefits span.car-benefit-tag,
+html body main.car-page section.car-benefits article.car-benefit-welfare span.car-benefit-tag,
+html body main.car-page section.car-benefits article.car-benefit-dark span.car-benefit-tag {
+  background-color: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(11, 31, 75, 0.2) !important;
+}
