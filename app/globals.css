@@ -8981,155 +8981,249 @@ main.acc-page {
   background: #0b1f4b !important;
 }
 
-/* ===== JOURNEY (/journey/): RIPRISTINO STILE FAQ E CTA FINALE (BIANCO, COBALTO, NAVY) ===== */
-.jny-page .p-faq {
-  max-width: 920px !important;
-  margin: 0 auto !important;
-  padding: 72px 24px 48px !important;
-  border-top: 1px solid rgba(0, 71, 171, 0.16) !important;
-}
-
+/* ===== JOURNEY (/journey/): DEFINIZIONE UNICA E PULITA ===== */
+.jny-page .jny-pill,
+.jny-page .jny-eyebrow,
 .jny-page .p-faq .p-eyebrow {
-  color: #0047ab !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.12em !important;
-  font-size: 0.78rem !important;
-  font-weight: 700 !important;
-  margin: 0 0 8px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #0047ab;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  border-radius: 12px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08);
 }
 
-.jny-page .p-faq h2 {
-  font-family: var(--font-headline), 'Manrope', sans-serif !important;
-  font-size: clamp(1.9rem, 3.4vw, 2.6rem) !important;
-  line-height: 1.12 !important;
-  letter-spacing: -0.025em !important;
-  color: #0b1f4b !important;
-  margin: 0 0 24px !important;
+.jny-page .jny-thesis {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 24px;
 }
 
-.jny-page .p-faq details {
-  padding: 18px 0 !important;
-  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
-  background: transparent !important;
+.jny-page .jny-thesis-head {
+  max-width: 760px;
+  margin: 0 auto 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
-.jny-page .p-faq summary {
-  font-weight: 700 !important;
-  cursor: pointer !important;
-  font-size: 1.04rem !important;
-  color: #0b1f4b !important;
-  list-style: none !important;
+.jny-page .jny-thesis-head h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 0 0 14px;
+  color: #0b1f4b;
+  text-align: center;
 }
 
-.jny-page .p-faq details p {
-  color: #0b1f4b !important;
-  opacity: 0.85 !important;
-  line-height: 1.6 !important;
-  margin: 12px 0 0 !important;
-  font-size: 0.96rem !important;
+.jny-page .jny-thesis-head p:last-child {
+  color: #0b1f4b;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 720px;
+  text-align: center;
 }
 
-.jny-page .jny-final-cta {
-  max-width: 1120px !important;
-  margin: 32px auto 72px !important;
-  padding: 56px 36px !important;
-  border-radius: 28px !important;
-  background: #f6f9fd !important;
-  border: 1px solid rgba(0, 71, 171, 0.18) !important;
-  text-align: center !important;
+.jny-page .jny-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
 }
 
-.jny-page .jny-final-cta h2 {
-  font-family: var(--font-headline), 'Manrope', sans-serif !important;
-  font-size: clamp(2rem, 3.8vw, 2.9rem) !important;
-  line-height: 1.1 !important;
-  letter-spacing: -0.03em !important;
-  color: #0b1f4b !important;
-  margin: 0 0 12px !important;
+.jny-page .jny-pillar-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 71, 171, 0.16);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 10px 26px rgba(11, 31, 75, 0.05);
 }
 
-.jny-page .jny-final-cta h2 span {
-  color: #0047ab !important;
+.jny-page .jny-pillar-card h3 {
+  margin: 0;
+  font-size: 1.18rem;
+  line-height: 1.3;
+  color: #0b1f4b;
 }
 
-.jny-page .jny-final-cta p {
-  color: #0b1f4b !important;
-  opacity: 0.82 !important;
-  font-size: 1rem !important;
-  margin: 0 auto 24px !important;
-  max-width: 620px !important;
+.jny-page .jny-pillar-card p {
+  margin: 0;
+  color: #0b1f4b;
+  font-size: 0.95rem;
+  line-height: 1.58;
 }
 
-.jny-page .jny-final-cta .button,
-.jny-page .jny-final-cta .button.dark {
-  background: #0047ab !important;
-  border-color: #0047ab !important;
-  color: #ffffff !important;
+.jny-page .jny-pillar-top {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 10px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  box-shadow: none;
 }
 
-.jny-page .jny-final-cta .button:hover,
-.jny-page .jny-final-cta .button.dark:hover {
-  background: #0b1f4b !important;
-  border-color: #0b1f4b !important;
-  color: #ffffff !important;
+.jny-page .jny-pillar-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #0047ab;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  border-radius: 12px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06);
 }
 
-/* ===== JOURNEY (/journey/): CTA FINALE FULL-BLEED + BOTTONE NAVY ===== */
-.jny-page .jny-final-cta {
-  width: 100% !important;
-  max-width: none !important;
-  margin: 48px 0 0 !important;
-  padding: 84px max(24px, calc((100vw - 1160px) / 2)) !important;
-  border-radius: 0 !important;
-  border-left: 0 !important;
-  border-right: 0 !important;
-  border-top: 1px solid rgba(0, 71, 171, 0.16) !important;
-  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
-  background: #f6f9fd !important;
-  box-shadow: none !important;
-  text-align: center !important;
+.jny-page .jny-pillar-side-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0047ab;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  box-shadow: none;
 }
 
-.jny-page .jny-final-cta .button,
-.jny-page .jny-final-cta .button.dark,
-.jny-page .jny-final-cta a.button {
-  background: #0b1f4b !important;
-  border-color: #0b1f4b !important;
-  color: #ffffff !important;
+.jny-page .jny-pillars-cta {
+  margin-top: 28px;
 }
 
-.jny-page .jny-final-cta .button:hover,
-.jny-page .jny-final-cta .button.dark:hover,
-.jny-page .jny-final-cta a.button:hover {
-  background: #0047ab !important;
-  border-color: #0047ab !important;
-  color: #ffffff !important;
+.jny-page .jny-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #0047ab;
+}
+
+.jny-page .jny-hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 28px;
+}
+
+.jny-page .jny-hero-metrics > div {
+  position: relative;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.jny-page .jny-hero-metrics > div::before {
+  content: none;
+}
+
+.jny-page .jny-compare {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.jny-page .jny-compare > .jny-eyebrow,
+.jny-page .jny-compare > h2,
+.jny-page .jny-compare > .jny-compare-sub {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.jny-page .jny-compare > .jny-compare-sub {
+  max-width: 720px;
+}
+
+.jny-page .jny-compare .jny-table {
+  width: 100%;
+  text-align: left;
+}
+
+.jny-page .jny-crit {
+  color: #0047ab;
+  font-weight: 800;
 }
 
 @media (max-width: 900px) {
-  .jny-page .jny-final-cta {
-    padding: 56px 24px !important;
+  .jny-page .jny-pillars-grid,
+  .jny-page .jny-hero-metrics {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 }
 
-/* ===== JOURNEY (/journey/): HERO NAVY FULL-BLEED + HIGHLIGHT AZZURRO + BOTTONI BIANCO & NAVY ===== */
-.jny-page .jny-hero {
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 120px max(24px, calc((100vw - 1160px) / 2)) 84px !important;
-  border-radius: 0 !important;
-  border-left: 0 !important;
-  border-right: 0 !important;
-  border-top: 0 !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
-  background: #0b1f4b !important;
-  color: #ffffff !important;
-  box-shadow: none !important;
+/* ===== RIPRISTINO PILL HERO, SPAN HERO E BOTTONI HERO SU /journey/ ===== */
+.jny-page .jny-hero .jny-pill {
+  background: #ffffff;
+  color: #0047ab;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08);
+  text-transform: none;
 }
 
-.jny-page .jny-hero h1 {
-  color: #ffffff !important;
+.jny-page .jny-hero h1 span {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.jny-page .jny-hero-actions .button:first-child,
+.jny-page .jny-hero-actions a.button:first-child {
+  background: #ffffff;
+  border: 1px solid #ffffff;
+  color: #0b1f4b;
+}
+
+.jny-page .jny-hero-actions .button:first-child:hover,
+.jny-page .jny-hero-actions a.button:first-child:hover {
+  background: #f2f6ff;
+  border-color: #f2f6ff;
+  color: #0b1f4b;
+}
+
+.jny-page .jny-hero-actions .button:nth-child(2),
+.jny-page .jny-hero-actions a.button:nth-child(2),
+.jny-page .jny-hero-actions .jny-btn-ghost {
+  background: #0b1f4b;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  color: #ffffff;
+}
+
+.jny-page .jny-hero-actions .button:nth-child(2):hover,
+.jny-page .jny-hero-actions a.button:nth-child(2):hover,
+.jny-page .jny-hero-actions .jny-btn-ghost:hover {
+  background: #0047ab;
+  border-color: #0047ab;
+  color: #ffffff;
+}
+
+/* ===== FIX DEFINITIVO HERO /journey/: PILL BIANCA/COBALTO, SPAN #60a5fa, BOTTONI BIANCO & NAVY ===== */
+.jny-page .jny-hero .jny-pill,
+.jny-page .jny-pill {
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
+  text-transform: none !important;
 }
 
 .jny-page .jny-hero h1 span {
@@ -9168,162 +9262,288 @@ main.acc-page {
   color: #ffffff !important;
 }
 
-@media (max-width: 900px) {
-  .jny-page .jny-hero {
-    padding: 104px 24px 56px !important;
+/* ===== JOURNEY (/journey/): ROADMAP TABS, CAROSELLO E PALLINI ALLINEATI A /consulting ===== */
+.jny-page .jny-roadmap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 24px;
+  border-top: 1px solid rgba(0, 71, 171, 0.14);
+}
+
+.jny-page .jny-roadmap-head {
+  max-width: 780px;
+  margin: 0 auto 36px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.jny-page .jny-roadmap-head h2 {
+  text-align: center;
+  margin: 4px auto 12px;
+  color: #0b1f4b;
+}
+
+.jny-page .jny-roadmap-head p:last-child {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 640px;
+  color: #0b1f4b;
+}
+
+.jny-page .jny-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 auto 28px;
+  width: 100%;
+}
+
+.jny-page .jny-tab {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 1rem;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  background: #ffffff;
+  color: #0b1f4b;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.jny-page .jny-tab-num {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: rgba(0, 71, 171, 0.12);
+  color: #0047ab;
+}
+
+.jny-page .jny-tab.is-active {
+  background: #0047ab;
+  border-color: #0047ab;
+  color: #ffffff;
+}
+
+.jny-page .jny-tab.is-active .jny-tab-num {
+  background: #ffffff;
+  color: #0047ab;
+}
+
+.jny-page .jny-step-carousel {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.jny-page .jny-stage-panel {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  background: #f6f9fd;
+  border: 1px solid rgba(0, 71, 171, 0.18);
+  border-radius: 24px;
+  padding: 36px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.jny-page .jny-step-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 71, 171, 0.22);
+  background: #ffffff;
+  color: #0047ab;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.jny-page .jny-step-arrow:hover {
+  background: #0047ab;
+  border-color: #0047ab;
+  color: #ffffff;
+}
+
+.jny-page .jny-step-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+  width: 100%;
+}
+
+.jny-page .jny-step-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 71, 171, 0.22);
+  cursor: pointer;
+}
+
+.jny-page .jny-step-dot.is-active {
+  width: 24px;
+  background: #0b1f4b;
+}
+
+@media (max-width: 960px) {
+  .jny-page .jny-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-
-/* ===== JOURNEY (/journey/): SOLO CARDINA SU PILLAR 01..03 E CARDONA SU .jny-pillar-card ===== */
-.jny-page .jny-thesis {
-  max-width: 1120px !important;
-  margin: 0 auto !important;
-  padding: 72px 24px !important;
-  background: transparent !important;
-  border-top: 0 !important;
+@media (max-width: 900px) {
+  .jny-page .jny-stage-panel {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
 }
 
-.jny-page .jny-thesis-head {
-  max-width: 760px !important;
-  margin: 0 0 40px 0 !important;
-  padding: 0 !important;
-  display: block !important;
-  text-align: left !important;
+@media (max-width: 768px) {
+  .jny-page .jny-step-carousel {
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    gap: 8px;
+  }
+
+  .jny-page .jny-step-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.2rem;
+  }
 }
 
-.jny-page .jny-thesis-head .jny-eyebrow {
-  display: block !important;
-  background: transparent !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  margin: 0 0 10px 0 !important;
-  font-size: 0.78rem !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.08em !important;
-  text-transform: uppercase !important;
-  color: #5a28d6 !important;
-  text-align: left !important;
+@media (max-width: 560px) {
+  .jny-page .jny-tabs {
+    grid-template-columns: 1fr;
+  }
 }
 
-.jny-page .jny-thesis-head h2 {
-  font-family: 'Manrope', sans-serif !important;
-  font-size: clamp(2rem, 3.8vw, 3rem) !important;
-  line-height: 1.08 !important;
-  letter-spacing: -0.03em !important;
-  margin: 0 0 14px 0 !important;
-  color: #111111 !important;
-  text-align: left !important;
-}
-
-.jny-page .jny-thesis-head p:last-child {
-  color: #555555 !important;
-  font-size: 1.02rem !important;
-  line-height: 1.6 !important;
-  margin: 0 !important;
+/* ===== FIX FINALE /journey/: BOTTONI FASE, HERO NAVY FULL-BLEED, CRITERI #0047ab E CTA FINALE ===== */
+.jny-page .jny-hero {
+  width: 100% !important;
   max-width: none !important;
-  text-align: left !important;
-}
-
-.jny-page .jny-pillars-grid {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 20px !important;
-  padding: 0 !important;
   margin: 0 !important;
-  background: transparent !important;
-  border: 0 !important;
   border-radius: 0 !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  background: linear-gradient(135deg, #091a3d 0%, #0b1f4b 55%, #003580 100%) !important;
+  padding: 112px max(24px, calc((100vw - 1160px) / 2)) 84px !important;
 }
 
-/* Cardona esterna sul singolo pillar */
-.jny-page .jny-pillar-card {
+.jny-page .jny-stage-actions .button,
+.jny-page .jny-stage-actions a.button {
+  background: #0b1f4b !important;
+  border: 1px solid #0b1f4b !important;
+  color: #ffffff !important;
+}
+
+.jny-page .jny-stage-actions .button:hover,
+.jny-page .jny-stage-actions a.button:hover {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+.jny-page .jny-stage-actions .jny-btn-outline,
+.jny-page .jny-stage-actions a.jny-btn-outline {
   background: #ffffff !important;
-  border: 1px solid #ece8f6 !important;
-  border-radius: 20px !important;
-  padding: 28px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  gap: 12px !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
-  transform: none !important;
+  border: 1px solid rgba(11, 31, 75, 0.24) !important;
+  color: #0b1f4b !important;
 }
 
-/* Riga superiore senza alcuna card intorno a tag + icona */
-.jny-page .jny-pillar-top {
-  display: flex !important;
-  justify-content: space-between !important;
-  align-items: center !important;
-  gap: 12px !important;
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  color: #5a28d6 !important;
+.jny-page .jny-stage-actions .jny-btn-outline:hover,
+.jny-page .jny-stage-actions a.jny-btn-outline:hover {
+  background: #f2f6ff !important;
+  border-color: #0047ab !important;
+  color: #0047ab !important;
 }
 
-/* Cardina solo su PILLAR 01 / PILLAR 02 / PILLAR 03 */
-.jny-page .jny-pillar-tag {
-  display: inline-flex !important;
-  align-items: center !important;
-  background: #f5f0ff !important;
-  border: 1px solid #e3d8ff !important;
-  border-radius: 999px !important;
-  padding: 4px 10px !important;
-  font-size: 0.75rem !important;
+.jny-page .jny-table-row > .jny-crit,
+.jny-page .jny-table-row > :first-child {
+  color: #0047ab !important;
   font-weight: 800 !important;
-  letter-spacing: 0.08em !important;
-  color: #5a28d6 !important;
-  box-shadow: none !important;
 }
 
-.jny-page .jny-pillar-card h3 {
-  margin: 0 !important;
-  font-size: 1.18rem !important;
-  line-height: 1.3 !important;
-  color: #111111 !important;
-  text-align: left !important;
-}
-
-.jny-page .jny-pillar-card p {
-  margin: 0 !important;
-  color: #555555 !important;
-  font-size: 0.95rem !important;
-  line-height: 1.58 !important;
-  text-align: left !important;
-}
-
-.jny-page .jny-pillars-cta {
-  margin-top: 28px !important;
-  padding: 0 !important;
-  background: transparent !important;
-  border: 0 !important;
-  box-shadow: none !important;
-}
-
-.jny-page .jny-text-link {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 8px !important;
-  font-weight: 700 !important;
-  color: #5a28d6 !important;
-  background: transparent !important;
-  border: 0 !important;
+.jny-page .p-cta,
+.jny-page .jny-final-cta {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 56px 0 0 !important;
   border-radius: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  padding: 84px max(24px, calc((100vw - 1160px) / 2)) !important;
+  background: linear-gradient(145deg, #091a3d 0%, #0b1f4b 55%, #003580 100%) !important;
+  color: #ffffff !important;
+  text-align: center !important;
   box-shadow: none !important;
-  padding: 0 !important;
+}
+
+.jny-page .p-cta h2,
+.jny-page .jny-final-cta h2 {
+  color: #ffffff !important;
+  margin: 0 auto 12px !important;
+  max-width: 780px !important;
+}
+
+.jny-page .p-cta h2 span,
+.jny-page .jny-final-cta h2 span {
+  color: #60a5fa !important;
+}
+
+.jny-page .p-cta p,
+.jny-page .jny-final-cta p {
+  color: rgba(255, 255, 255, 0.86) !important;
+  margin: 0 auto 24px !important;
+  max-width: 620px !important;
+}
+
+.jny-page .p-cta .button,
+.jny-page .p-cta a.button,
+.jny-page .jny-final-cta .button,
+.jny-page .jny-final-cta a.button {
+  background: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  color: #0b1f4b !important;
+  font-weight: 700 !important;
+}
+
+.jny-page .p-cta .button:hover,
+.jny-page .p-cta a.button:hover,
+.jny-page .jny-final-cta .button:hover,
+.jny-page .jny-final-cta a.button:hover {
+  background: #f2f6ff !important;
+  border-color: #f2f6ff !important;
+  color: #0047ab !important;
 }
 
 @media (max-width: 900px) {
-  .jny-page .jny-pillars-grid {
-    grid-template-columns: 1fr !important;
+  .jny-page .jny-hero,
+  .jny-page .p-cta,
+  .jny-page .jny-final-cta {
+    padding: 64px 24px !important;
   }
 }

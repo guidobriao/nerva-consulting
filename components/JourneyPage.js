@@ -74,19 +74,19 @@ const journeyStages = [
 const pillars = [
   {
     icon: Cpu,
-    tag: 'PILLAR 01',
+    tag: 'Pillar 01',
     title: 'Digital Infrastructure, AI & Custom Software',
     desc: 'From high-converting web platforms and technical SEO to custom AI agents, voice/chat automation, CRM setups, and bespoke enterprise software engineered around your workflow.'
   },
   {
     icon: LineChart,
-    tag: 'PILLAR 02',
+    tag: 'Pillar 02',
     title: 'Corporate Finance & Cash Flow Advisory',
     desc: 'Turn raw Nerva accounting and banking data into executive decisions: liquidity management, cost reduction, zero-based budgeting, and multi-scenario free cash flow forecasting.'
   },
   {
     icon: Compass,
-    tag: 'PILLAR 03',
+    tag: 'Pillar 03',
     title: 'Market Strategy & Commercial Operations',
     desc: 'End-to-end revenue execution: customer & competitor intelligence, multi-channel lead generation, B2B partnerships, inbound CRM sales ops, and expansion/geomarketing analysis.'
   }
@@ -163,7 +163,7 @@ export default function JourneyPage() {
 
       <section className="jny-thesis">
         <div className="jny-thesis-head">
-          <p className="jny-eyebrow">OUR METHODOLOGY</p>
+          <p className="jny-eyebrow">Our methodology</p>
           <h2>Why software comes before consulting</h2>
           <p>
             Buying a complex ERP before structuring your processes wastes capital. Hiring consultants before centralizing your numbers produces theory. By anchoring your business on Nerva first, every custom build, financial intervention, and growth campaign is driven by real operational data.
@@ -177,7 +177,7 @@ export default function JourneyPage() {
               <article className="jny-pillar-card" key={p.tag}>
                 <div className="jny-pillar-top">
                   <span className="jny-pillar-tag">{p.tag}</span>
-                  <Icon size={20} />
+                  <span className="jny-pillar-side-icon" aria-hidden="true"><Icon size={18} /></span>
                 </div>
                 <h3>{p.title}</h3>
                 <p>{p.desc}</p>
