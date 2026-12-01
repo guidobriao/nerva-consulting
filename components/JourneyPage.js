@@ -16,56 +16,56 @@ const journeyStages = [
   {
     id: 'foundation',
     step: '01',
-    tab: '01 · Core Platform',
-    badge: 'STARTING FROM €9/MONTH',
-    title: 'Centralize operations in minutes—not months',
-    desc: 'Start with Nerva’s core treasury, invoicing, and cash-flow platform at a fraction of traditional ERP costs (€9/mo for micro-enterprises under €1M, €99/mo for SMEs over €1M). Connect your accounts, automate reconciliation, and establish a single source of truth immediately.',
+    tab: 'Piattaforma base',
+    badge: 'A partire da €9/mese',
+    title: 'Centralizza le operazioni in pochi minuti, non in mesi',
+    desc: 'Parti dalla piattaforma Nerva per tesoreria, fatturazione e flussi di cassa a una frazione dei costi di un ERP tradizionale (€9/mese per micro-imprese sotto 1M€, €99/mese per PMI sopra 1M€). Collega i conti, automatizza la riconciliazione e crea subito un’unica fonte di verità.',
     deliverables: [
-      'Live multi-bank treasury, invoicing, and deadline tracking out of the box',
-      'Zero setup friction: operational on day one without internal engineering overhead',
-      'Clean, structured financial and operational data ready for decision-making'
+      'Tesoreria multibanca, fatturazione e scadenzario attivi fin da subito',
+      'Zero complessità di avvio: operativo dal primo giorno senza carico tecnico interno',
+      'Dati finanziari e operativi puliti e strutturati per decidere meglio'
     ],
     file: 'journey-01-foundation.png'
   },
   {
     id: 'diagnostic',
     step: '02',
-    tab: '02 · Data Diagnostic',
-    badge: 'BOTTLENECK & MARGIN AUDIT',
-    title: 'Let your real numbers reveal what to fix next',
-    desc: 'Generic consultants guess; Nerva reads your live cash flows, cost structures, and acquisition funnels. Once your baseline runs on Nerva, we identify where liquidity is trapped, which workflows waste hours, and where commercial conversion drops off.',
+    tab: 'Analisi dati',
+    badge: 'Audit colli di bottiglia e margini',
+    title: 'Lascia che i numeri reali mostrino dove intervenire',
+    desc: 'Una volta avviata la base su Nerva, analizziamo flussi di cassa, struttura dei costi e funnel commerciali per individuare dove si blocca la liquidità, quali attività fanno perdere ore e dove cala la conversione.',
     deliverables: [
-      'Cash-flow, cost-structure, and unit-economics diagnostic directly from live data',
-      'Technical audit of manual processes, disconnected tools, and AI automation gaps',
-      'Prioritized roadmap ranked by immediate ROI and payback period'
+      'Diagnosi di cassa, costi e unit economics direttamente dai dati reali',
+      'Verifica di processi manuali, strumenti scollegati e margini di automazione AI',
+      'Roadmap prioritaria ordinata per impatto e ritorno sull’investimento'
     ],
     file: 'journey-02-diagnostic.png'
   },
   {
     id: 'execution',
     step: '03',
-    tab: '03 · Custom Execution',
-    badge: 'BESPOKE ENGINEERING & ADVISORY',
-    title: 'Build only the custom systems and strategy you actually need',
-    desc: 'When standard software reaches its limit, our team steps in to build and execute on top of Nerva—combining custom software/AI development, hands-on financial optimization, and full-funnel commercial operations under one roof.',
+    tab: 'Esecuzione su misura',
+    badge: 'Sviluppo AI, finanza e crescita',
+    title: 'Realizza solo i sistemi e la strategia che servono davvero',
+    desc: 'Quando il software standard arriva al limite, interveniamo sopra Nerva unendo sviluppo AI/software su misura, ottimizzazione finanziaria e attività commerciali in un unico team.',
     deliverables: [
-      'Custom AI agents, internal web/mobile apps, ERP/CRM integrations, and technical SEO',
-      'Liquidity management, cost optimization, budgeting, and free cash flow forecasting',
-      'Go-to-market execution, paid acquisition, B2B partnerships, and CRM sales pipelines'
+      'Agenti AI su misura, web/app interne, integrazioni CRM/ERP e SEO tecnica',
+      'Gestione liquidità, riduzione costi, budget e previsioni di free cash flow',
+      'Attivazione commerciale, acquisizione, partnership B2B e pipeline CRM'
     ],
     file: 'journey-03-execution.png'
   },
   {
     id: 'governance',
     step: '04',
-    tab: '04 · Continuous Scale',
-    badge: 'KPI GOVERNANCE & EXPANSION',
-    title: 'Scale across locations, markets, and product lines with control',
-    desc: 'As your company grows into new markets or multi-entity operations, Nerva evolves with you. Weekly KPI alignment, custom executive dashboards, and ongoing technical and financial iterations ensure growth never breaks your margins.',
+    tab: 'Scala continua',
+    badge: 'Governance KPI ed espansione',
+    title: 'Cresci su nuovi mercati, sedi e linee con controllo',
+    desc: 'Man mano che l’azienda cresce su nuove sedi o mercati, il percorso evolve con te: allineamento periodico sui KPI, dashboard dedicate e miglioramenti tecnici e finanziari continui senza erodere i margini.',
     deliverables: [
-      'Weekly executive alignment across finance, marketing, sales, and engineering',
-      'Unified reporting stack (Nerva Treasury + GA4 + Search Console + CRM + Looker Studio)',
-      'Expansion readiness: new market entry, geomarketing, and capital allocation modeling'
+      'Allineamento periodico su finanza, acquisizione, vendite e sviluppo',
+      'Vista unificata dei KPI tra tesoreria Nerva, analytics, CRM e reporting',
+      'Supporto all’espansione: nuovi mercati, geomarketing e allocazione risorse'
     ],
     file: 'journey-04-governance.png'
   }
@@ -74,48 +74,48 @@ const journeyStages = [
 const pillars = [
   {
     icon: Cpu,
-    tag: 'PILLAR 01',
-    title: 'Digital Infrastructure, AI & Custom Software',
-    desc: 'From high-converting web platforms and technical SEO to custom AI agents, voice/chat automation, CRM setups, and bespoke enterprise software engineered around your workflow.'
+    tag: 'Ambito 01',
+    title: 'Infrastruttura digitale, AI e software su misura',
+    desc: 'Dalle piattaforme web e SEO tecnica ad agenti AI, automazioni, CRM e soluzioni software progettate sui tuoi processi reali.'
   },
   {
     icon: LineChart,
-    tag: 'PILLAR 02',
-    title: 'Corporate Finance & Cash Flow Advisory',
-    desc: 'Turn raw Nerva accounting and banking data into executive decisions: liquidity management, cost reduction, zero-based budgeting, and multi-scenario free cash flow forecasting.'
+    tag: 'Ambito 02',
+    title: 'Finanza aziendale e consulenza di cassa',
+    desc: 'Trasforma i dati bancari e contabili in decisioni operative: gestione liquidità, controllo costi, budget e previsioni di flussi di cassa.'
   },
   {
     icon: Compass,
-    tag: 'PILLAR 03',
-    title: 'Market Strategy & Commercial Operations',
-    desc: 'End-to-end revenue execution: customer & competitor intelligence, multi-channel lead generation, B2B partnerships, inbound CRM sales ops, and expansion/geomarketing analysis.'
+    tag: 'Ambito 03',
+    title: 'Strategia di mercato e sviluppo commerciale',
+    desc: 'Esecuzione commerciale end-to-end: analisi clienti e concorrenti, generazione lead, partnership B2B, processi CRM ed espansione territoriale.'
   }
 ];
 
 const comparisonRows = [
   {
-    criterion: 'ENTRY COST & SPEED',
-    nerva: '€9–€99/mo live SaaS on day one; pay for custom work only when ROI is clear',
-    consulting: '€10k+ upfront retainers before seeing a single working tool',
-    saas: 'Rigid features; expensive custom tiers or complex ERP migrations'
+    criterion: 'Costo d’ingresso e tempi',
+    nerva: 'SaaS attivo da subito da €9–€99/mese; attivi lavori su misura solo quando serve',
+    consulting: 'Retainer elevati prima ancora di avere uno strumento operativo',
+    saas: 'Funzionalità rigide o migrazioni ERP lunghe e costose'
   },
   {
-    criterion: 'DATA & CONTEXT',
-    nerva: 'Advisory and custom builds sit directly on top of your live Nerva financial data',
-    consulting: 'Disconnected slide decks built from static, outdated exports',
-    saas: 'Gives you raw charts, but leaves you alone to interpret and act on them'
+    criterion: 'Dati e contesto',
+    nerva: 'Consulenza e sviluppi partono dai dati vivi già centralizzati su Nerva',
+    consulting: 'Report statici basati su esportazioni manuali non aggiornate',
+    saas: 'Mostra grafici grezzi senza accompagnarti nelle azioni successive'
   },
   {
-    criterion: 'CUSTOMIZATION',
-    nerva: 'Modular AI agents, integrations, CRM, and workflows tailored to your exact bottleneck',
-    consulting: 'Everything built from scratch—slow to ship and expensive to maintain',
-    saas: 'One-size-fits-all; forces your team to adapt to software limitations'
+    criterion: 'Personalizzazione',
+    nerva: 'Moduli, agenti AI, integrazioni e flussi costruiti sul tuo collo di bottiglia',
+    consulting: 'Sviluppi lenti da zero e onerosi da mantenere nel tempo',
+    saas: 'Approccio standard che costringe il team ad adattarsi ai limiti del tool'
   },
   {
-    criterion: 'EXECUTION SCOPE',
-    nerva: 'Unified Software + Finance + Go-to-Market execution from one partner',
-    consulting: 'Siloed vendors (dev shop vs. CFO advisor vs. marketing agency)',
-    saas: 'Software license only—zero operational or strategic execution'
+    criterion: 'Copertura operativa',
+    nerva: 'Software, finanza e sviluppo commerciale coordinati da un unico referente',
+    consulting: 'Fornitori separati tra sviluppo, consulenza finanziaria e marketing',
+    saas: 'Solo licenza software, senza supporto operativo o strategico'
   }
 ];
 
@@ -127,33 +127,34 @@ export default function JourneyPage() {
     <main className="jny-page">
       <section className="jny-hero">
         <div className="jny-hero-copy">
-          <span className="jny-pill">THE NERVA JOURNEY</span>
+          <span className="jny-pill">Il percorso Nerva</span>
           <h1>
-            Start with €9/mo software. <span>Scale with tailored execution.</span>
+            Parti dal software.{' '}
+            <span className="txt-cobalt">Scala con l’esecuzione su misura.</span>
           </h1>
           <p>
-            Most companies are forced to choose between rigid off-the-shelf SaaS and overpriced consulting retainers. The Nerva Journey gives you an instant operational backbone first—then layers custom AI, financial strategy, and commercial execution directly onto your live data.
+            Il percorso Nerva ti dà subito una base operativa chiara per cassa, fatture e scadenze, e aggiunge sviluppo AI, finanza e strategia commerciale direttamente sui tuoi dati reali solo quando ti serve.
           </p>
           <div className="jny-hero-actions">
-            <Link className="button primary" href="/demo/">
-              Start with Nerva <ArrowRight size={18} />
+            <Link className="button primary" href="/how-it-works/">
+              Prova ora <ArrowRight size={18} />
             </Link>
             <a className="button jny-btn-ghost" href="#roadmap">
-              Explore the 4 stages
+              Scopri le 4 fasi
             </a>
           </div>
           <div className="jny-hero-metrics">
             <div>
-              <strong>€9 / mo</strong>
-              <span>Micro-enterprises (&lt;€1M)</span>
+              <strong>€9 / mese</strong>
+              <span>Aziende neo costituite</span>
             </div>
             <div>
-              <strong>€99 / mo</strong>
-              <span>Growing SMEs (&gt;€1M)</span>
+              <strong>€19–€99 / mese</strong>
+              <span>Micro-imprese e PMI</span>
             </div>
             <div>
-              <strong>3-in-1</strong>
-              <span>Tech · Finance · Growth</span>
+              <strong>3 ambiti</strong>
+              <span>AI &amp; Tech · Finanza · Crescita</span>
             </div>
           </div>
         </div>
@@ -162,10 +163,10 @@ export default function JourneyPage() {
 
       <section className="jny-thesis">
         <div className="jny-thesis-head">
-          <p className="jny-eyebrow">OUR METHODOLOGY</p>
-          <h2>Why software comes before consulting</h2>
+          <p className="jny-eyebrow">Il nostro metodo</p>
+          <h2>Perché il software viene prima della consulenza</h2>
           <p>
-            Buying a complex ERP before structuring your processes wastes capital. Hiring consultants before centralizing your numbers produces theory. By anchoring your business on Nerva first, every custom build, financial intervention, and growth campaign is driven by real operational data.
+            Avviare un ERP complesso prima di ordinare i processi fa perdere tempo e risorse. Centralizzando prima i numeri su Nerva, ogni intervento tecnico, finanziario o commerciale nasce da dati concreti.
           </p>
         </div>
 
@@ -186,17 +187,17 @@ export default function JourneyPage() {
         </div>
 
         <div className="jny-pillars-cta">
-          <Link href="/consulting/" className="jny-text-link">
-            Explore our full Consulting &amp; Custom Development capabilities <ArrowRight size={16} />
+          <Link href="/how-it-works/" className="jny-text-link">
+            Scopri come attivare Nerva e i moduli su misura <ArrowRight size={16} />
           </Link>
         </div>
       </section>
 
       <section className="jny-roadmap" id="roadmap">
         <div className="jny-roadmap-head">
-          <p className="jny-eyebrow">STEP-BY-STEP PROGRESSION</p>
-          <h2>How the Nerva Journey works</h2>
-          <p>Move at your own pace—use Nerva purely as a self-serve platform, or activate custom engineering and advisory at any stage.</p>
+          <p className="jny-eyebrow">Progressione step by step</p>
+          <h2>Come funziona il percorso Nerva</h2>
+          <p>Avanza al tuo ritmo: puoi usare Nerva in autonomia oppure attivare supporto tecnico, finanziario o commerciale in qualsiasi fase.</p>
         </div>
 
         <div className="jny-tabs" role="tablist">
@@ -209,12 +210,24 @@ export default function JourneyPage() {
               className={`jny-tab ${activeStage === idx ? 'is-active' : ''}`}
               onClick={() => setActiveStage(idx)}
             >
-              {s.tab}
+              <span className="jny-tab-num">{idx + 1}</span><span>{s.tab}</span>
             </button>
           ))}
         </div>
 
-        <div className="jny-stage-panel">
+                <div className="jny-step-carousel">
+          <button
+            type="button"
+            className="jny-step-arrow jny-step-prev"
+            aria-label="Fase precedente"
+            onClick={() =>
+              setActiveStage((prev) => (prev - 1 + journeyStages.length) % journeyStages.length)
+            }
+          >
+            &lsaquo;
+          </button>
+
+<div className="jny-stage-panel">
           <div className="jny-stage-copy">
             <span className="jny-stage-badge">{current.badge}</span>
             <h3>{current.title}</h3>
@@ -228,31 +241,56 @@ export default function JourneyPage() {
               ))}
             </ul>
             <div className="jny-stage-actions">
-              <Link className="button dark" href="/demo/">
-                Book a diagnostic call
+              <Link className="button dark" href="https://app.avren.it/login">
+                Prova ora
               </Link>
-              <Link className="button jny-btn-outline" href="/consulting/">
-                View all services
+              <Link className="button jny-btn-outline" href="/pricing/">
+                Vedi i piani
               </Link>
             </div>
           </div>
           <Slot file={current.file} />
         </div>
+
+          <button
+            type="button"
+            className="jny-step-arrow jny-step-next"
+            aria-label="Fase successiva"
+            onClick={() =>
+              setActiveStage((prev) => (prev + 1) % journeyStages.length)
+            }
+          >
+            &rsaquo;
+          </button>
+        </div>
+
+        <div className="jny-step-dots" role="group" aria-label="Stato avanzamento fasi">
+          {journeyStages.map((s, idx) => (
+            <button
+              key={s.id}
+              type="button"
+              aria-label={`Vai alla fase ${s.step}: ${s.tab}`}
+              aria-pressed={activeStage === idx}
+              className={`jny-step-dot ${activeStage === idx ? "is-active" : ""}`}
+              onClick={() => setActiveStage(idx)}
+            />
+          ))}
+        </div>
       </section>
 
       <section className="jny-compare">
-        <p className="jny-eyebrow">THE DIFFERENCE</p>
-        <h2>Built to outperform agencies and rigid ERPs</h2>
+        <p className="jny-eyebrow">La differenza</p>
+        <h2>Pensato per superare software rigidi e consulenze frammentate</h2>
         <p className="jny-compare-sub">
-          Get the immediate utility of modern financial software with the execution power of an embedded technical, financial, and commercial team.
+          Unisci la praticità di una piattaforma gestionale moderna al supporto operativo su tecnologia, finanza e sviluppo commerciale.
         </p>
 
         <div className="jny-table">
           <div className="jny-table-head">
             <span />
-            <h3 className="is-nerva">The Nerva Journey</h3>
-            <h3>Traditional Consulting</h3>
-            <h3>Standalone SaaS / ERP</h3>
+            <h3 className="is-nerva">Percorso Nerva</h3>
+            <h3>Consulenza tradizionale</h3>
+            <h3>Software / ERP standard</h3>
           </div>
           {comparisonRows.map((row) => (
             <div className="jny-table-row" key={row.criterion}>
@@ -266,46 +304,42 @@ export default function JourneyPage() {
       </section>
 
       <section className="p-faq">
-        <p className="p-eyebrow">FREQUENTLY ASKED QUESTIONS</p>
-        <h2>Questions about the Nerva Journey</h2>
+        <p className="p-eyebrow">Domande frequenti</p>
+        <h2>Domande sul percorso Nerva</h2>
         <details open>
-          <summary>Do I have to buy consulting to use Nerva?</summary>
+          <summary>Devo attivare per forza la consulenza per usare Nerva?</summary>
           <p>
-            No. You can use Nerva purely as a standalone SaaS platform starting at €9/month (for companies under €1M in revenue) or €99/month (for SMEs over €1M). Custom engineering, financial advisory, and commercial execution are completely modular and activated only if and when you want hands-on support.
+            No. Puoi usare Nerva anche solo come piattaforma software a partire da €9/mese. Sviluppo AI/software, consulenza finanziaria e supporto commerciale sono modulari e si attivano solo quando ti servono.
           </p>
         </details>
         <details>
-          <summary>Why is the Nerva software priced so competitively compared to legacy ERPs?</summary>
+          <summary>Come si integra la parte software con i moduli su misura?</summary>
           <p>
-            Modern AI-assisted engineering allows us to deliver core treasury, invoicing, and cash-flow software without bloated legacy overhead. Rather than locking you into €350+/month licenses before proving value, we make the platform accessible to every SME and partner with you on high-impact custom projects as you scale.
+            La piattaforma mette subito in ordine tesoreria, fatturazione, scadenze e movimenti; quando vuoi intervenire su automazioni, flussi di cassa o crescita commerciale, il lavoro si appoggia direttamente ai dati già presenti.
           </p>
         </details>
         <details>
-          <summary>What kind of custom projects can you build on top of Nerva?</summary>
+          <summary>Quali attività su misura si possono attivare?</summary>
           <p>
-            Everything across three integrated areas: (1) Digital &amp; AI Infrastructure—custom AI agents, web/mobile apps, CRM implementations, integrations, and technical SEO; (2) Financial Advisory—cash-flow forecasting, liquidity management, budgeting, and cost optimization; (3) Commercial Operations—go-to-market strategy, paid acquisition, B2B partnerships, and expansion/geomarketing analysis.
+            Interventi mirati su infrastruttura digitale e AI (agenti AI, web/app, integrazioni, CRM e SEO tecnica), finanza aziendale (previsioni di cassa, liquidità, budget e controllo costi) e strategia commerciale (acquisizione, partnership B2B, funnel ed espansione).
           </p>
         </details>
         <details>
-          <summary>Can you work with multi-entity or multi-location businesses?</summary>
+          <summary>Funziona anche per aziende con più conti, sedi o società?</summary>
           <p>
-            Yes. Nerva supports multi-company and multi-venue structures with consolidated visibility, custom permissions, and tailored reporting across every entity.
+            Sì. Puoi monitorare più conti, sedi o realtà operative in modo centralizzato e scalare la configurazione man mano che l’attività cresce.
           </p>
         </details>
       </section>
 
-      <section className="p-cta">
+      <section className="jny-final-cta">
         <h2>
-          Ready to streamline operations and <span>scale faster?</span>
+          Libera tempo per la tua impresa{' '}
+          <span className="txt-cobalt">grazie all’AI</span>
         </h2>
-        <p>Start on Nerva today or schedule a session to map your custom roadmap.</p>
-        <div className="p-cta-trust">
-          <span>✓ From €9/month</span>
-          <span>✓ Custom AI, Finance &amp; Growth</span>
-          <span>✓ No lock-in retainers</span>
-        </div>
-        <Link className="button primary" href="/demo/">
-          Get started now
+        <p>Richiedi una prova gratuita senza impegno.</p>
+        <Link className="button dark" href="https://app.avren.it/login">
+          Prova ora
         </Link>
       </section>
     </main>

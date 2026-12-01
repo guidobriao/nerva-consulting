@@ -1,8 +1,39 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useSite } from './SiteProvider';
+
+const LAUNCH_DATE = '2026-01-01T00:00:00Z';
+
+function useTwelveMonthCountdown(startIso) {
+  const [remaining, setRemaining] = useState({
+    days: 30,
+    hours: 12,
+    minutes: 8,
+    seconds: 31
+  });
+
+  useEffect(() => {
+    const startMs = new Date(startIso).getTime();
+    const endMs = startMs + 365 * 24 * 60 * 60 * 1000;
+
+    function tick() {
+      const diff = Math.max(0, endMs - Date.now());
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+      setRemaining({ days, hours, minutes, seconds });
+    }
+
+    tick();
+    const id = setInterval(tick, 1000);
+    return () => clearInterval(id);
+  }, [startIso]);
+
+  return remaining;
+}
 
 function Slot({ file }) {
   return (
@@ -12,54 +43,77 @@ function Slot({ file }) {
   );
 }
 
+function IconSlot({ file }) {
+  return (
+    <div className="t-card-icon-slot prc-feat-icon-slot">
+      <span>public/assets/icons/{file}</span>
+    </div>
+  );
+}
+
 const COPY = {
   it: {
     pill: 'Piattaforma AI per imprese e commercialisti',
     titleLead: 'Prezzi software ',
     titleHighlight: 'gestionale per PMI',
-    sub: 'Soluzioni per aziende e studi di tutte le taglie e settori. Paghi in base alla dimensione aziendale. Nessun costo nascosto.',
-    trust: ['Eccellente Trustpilot', '+5000 aziende clienti', '100% Italiana'],
-    billingNote: 'Prezzi validi per abbonamenti annuali, fatturati annualmente.',
+    subLine1: 'Soluzioni per aziende e studi di tutte le taglie e settori.',
+    subLine2: 'Paghi in base alla dimensione aziendale. Nessun costo nascosto.',
+    billingNote: 'Addebito ricorrente automatico su carta (disdicibile prima del rinnovo).',
+    promo: {
+      badge: 'Offerta di lancio',
+      title: 'Primi 12 mesi su misura per chi parte o scala',
+      desc: 'Rinnovo automatico su carta (mensile oppure annuale scontato). Attiva il piano base e integra consulenza finanziaria, AI/sviluppo o strategia commerciale solo quando ti serve.',
+      monthlyLabel: 'Mensile promo (primi 12 mesi)',
+      annualLabel: 'Annuale promo (fatturato annualmente)',
+      rows: [
+        { name: 'Micro-imprese (sotto 1M€ di fatturato)', monthlyBig: '€9', monthlyRest: '/mese', annual: '€90/anno' },
+        { name: 'PMI in crescita (sopra 1M€ di fatturato)', monthlyBig: '€49', monthlyRest: '/mese', annual: '€490/anno' }
+      ],
+      units: { days: 'Giorni', hours: 'Ore', minutes: 'Min', seconds: 'Sec' },
+      cta: 'Attiva l’offerta ora',
+      href: '/how-it-works/',
+      closeLabel: 'Chiudi offerta'
+    },
     plans: [
       {
         title: 'Aziende neo costituite',
+        desc: 'Per i primi 12 mesi di esercizio dall’avviamento: base operativa semplice per cassa, scadenze e movimenti.',
+        price: '€9',
+        unit: '/mese',
+        annualNote: 'Oppure €90/anno (fatturato annualmente)',
+        cta: 'Prova ora',
+        href: '/how-it-works/'
+      },
+      {
+        title: 'Micro-imprese (sotto 1M€ di fatturato)',
         desc: 'Per chi vuole gestire i flussi di cassa in modo semplice ed efficiente.',
-        prefix: 'A partire da',
-        price: '€69',
+        price: '€19',
         unit: '/mese',
+        annualNote: 'Oppure €190/anno (fatturato annualmente)',
         cta: 'Prova ora',
         href: '/how-it-works/'
       },
       {
-        title: 'PMI sotto 1M€ di fatturato',
+        title: 'PMI in crescita (sopra 1M€ di fatturato)',
         desc: 'Per chi ha maggiori volumi da monitorare e più conti da gestire.',
-        prefix: 'A partire da',
-        price: '€129',
+        price: '€99',
         unit: '/mese',
+        annualNote: 'Oppure €990/anno (fatturato annualmente)',
         cta: 'Prova ora',
-        href: '/how-it-works/'
-      },
-      {
-        title: 'PMI sopra 1M€ di fatturato',
-        desc: 'Un piano personalizzato sulle tue esigenze.',
-        prefix: null,
-        price: 'Su misura',
-        unit: null,
-        cta: 'Parla con noi',
         href: '/how-it-works/'
       }
     ],
     featEyebrow: 'Cosa fa Nerva',
-    featTitleLead: 'Amministrazione, finanza e contabilità in ',
-    featTitleHighlight: 'un unico posto',
+    featTitleLead: 'Amministrazione, finanza e contabilità ',
+    featTitleHighlight: 'in un unico posto',
     featSub: 'Con Nerva puoi avere tutto integrato. Scegli tu quali funzionalità includere nel tuo piano.',
     features: [
-      { code: '01 — Riconciliazione', title: 'Riconciliazione AI', desc: 'Nerva abbina da solo fatture e pagamenti sui tuoi conti, senza lavoro manuale.' },
-      { code: '02 — Tesoreria', title: 'Cashflow e previsioni', desc: 'Saldi, movimenti e previsioni di cassa in tempo reale, su tutti i conti.' },
-      { code: '03 — Categorie', title: 'Categorizzazione automatica', desc: 'Ogni movimento viene classificato in automatico, con regole che imposti una volta sola.' },
-      { code: '04 — Fatturazione', title: 'Fatturazione elettronica', desc: 'Emetti e invii le fatture allo SdI direttamente dalla piattaforma.' },
-      { code: '05 — Scadenzario e F24', title: 'Scadenzario e F24', desc: 'Scadenze, F24 e pagamenti sempre sotto controllo, senza dimenticanze.' },
-      { code: '06 — Banking', title: 'Conto e carte aziendali', desc: 'Conto, carte e spese del team gestiti insieme al resto dell’amministrazione.' }
+      { num: '01', label: 'Riconciliazione', icon: 'pricing-feat-1.svg', title: 'Riconciliazione AI', desc: 'Nerva abbina da solo fatture e pagamenti sui tuoi conti, senza lavoro manuale.' },
+      { num: '02', label: 'Tesoreria', icon: 'pricing-feat-2.svg', title: 'Cashflow e previsioni', desc: 'Saldi, movimenti e previsioni di cassa in tempo reale, su tutti i conti.' },
+      { num: '03', label: 'Categorie', icon: 'pricing-feat-3.svg', title: 'Categorizzazione automatica', desc: 'Ogni movimento viene classificato in automatico, con regole che imposti una volta sola.' },
+      { num: '04', label: 'Fatturazione', icon: 'pricing-feat-4.svg', title: 'Fatturazione elettronica', desc: 'Emetti e invii le fatture allo SdI direttamente dalla piattaforma.' },
+      { num: '05', label: 'Scadenzario e F24', icon: 'pricing-feat-5.svg', title: 'Scadenzario e F24', desc: 'Scadenze, F24 e pagamenti sempre sotto controllo, senza dimenticanze.' },
+      { num: '06', label: 'Banking', icon: 'pricing-feat-6.svg', title: 'Conto e carte aziendali', desc: 'Conto, carte e spese del team gestiti insieme al resto dell’amministrazione.' }
     ],
     featCta: 'Prova ora',
     addonEyebrow: 'Moduli aggiuntivi',
@@ -81,7 +135,6 @@ const COPY = {
       }
     ],
     addLabel: 'Aggiungi',
-    addedLabel: 'Aggiunto ✓',
     accEyebrow: 'Per gli studi',
     accTitle: 'Sei un commercialista?',
     accDesc: 'Hai bisogno di più informazioni? Richiedi dettagli su piano e prezzi del nostro software AI di contabilità per commercialisti qui sotto.',
@@ -92,22 +145,22 @@ const COPY = {
       {
         open: true,
         q: 'Come sono divisi i piani?',
-        a: 'I piani sono in base alla dimensione della tua azienda (fatturato): Micro, PMI e grande impresa. Le funzionalità sono le stesse in tutti; cambiano la capacità (utenti, movimenti, sedi) e il livello di assistenza.'
+        a: 'I piani sono pensati in base alla fase e alla dimensione dell’azienda (fatturato): aziende neo costituite, micro-imprese (sotto 1M€ di fatturato) e PMI in crescita (sopra 1M€ di fatturato).'
       },
       {
         open: false,
         q: 'Cosa cambia tra un piano e l’altro?',
-        a: 'Solo capacità e supporto: numero di utenti, movimenti al mese, sedi ed entità gestite, e il livello di assistenza (da email & chat fino all’account manager dedicato). Tutte le funzionalità di Nerva sono incluse ovunque.'
+        a: 'Cambiano capacità operativa, volumi gestiti, numero di conti/utenti e livello di supporto, mantenendo un’unica piattaforma integrata per amministrazione, finanza e contabilità e la possibilità di attivare moduli o consulenza su misura quando serve.'
       },
       {
         open: false,
         q: 'Come funziona la prova gratuita?',
-        a: 'Provi Nerva senza inserire la carta. Colleghi i conti, importi lo storico e usi la piattaforma: al termine il tuo referente ti propone il piano più adatto alla tua dimensione aziendale.'
+        a: 'Puoi avviare una prova gratuita senza impegno per esplorare la piattaforma e capire come Nerva si adatta ai tuoi flussi, conti e scadenze prima di attivare o scegliere il piano più adatto.'
       },
       {
         open: false,
         q: 'Posso cambiare piano se l’azienda cresce?',
-        a: 'Sì. Quando superi la soglia di fatturato o ti servono più utenti/sedi passi al piano superiore quando vuoi; la differenza viene riproporzionata sul ciclo di fatturazione successivo.'
+        a: 'Sì. Puoi passare al piano superiore quando vuoi; la differenza viene riproporzionata sul ciclo di fatturazione successivo.'
       }
     ],
     finalTitleLead: 'Libera tempo per la tua impresa ',
@@ -116,52 +169,67 @@ const COPY = {
     finalCta: 'Prova ora'
   },
   en: {
-    pill: 'AI Platform for Businesses & Accountants',
+    pill: 'AI platform for businesses and accountants',
     titleLead: 'Management software ',
     titleHighlight: 'pricing for SMEs',
-    sub: 'Solutions for companies and firms of all sizes and industries. Pricing scales with your business size. No hidden fees.',
-    trust: ['Excellent Trustpilot', '+5,000 client companies', '100% European'],
-    billingNote: 'Prices apply to annual subscriptions billed yearly.',
+    subLine1: 'Solutions for businesses and firms of all sizes and industries.',
+    subLine2: 'You pay based on company size. No hidden costs.',
+    billingNote: 'Automatic recurring card billing (cancel anytime before renewal).',
+    promo: {
+      badge: 'Launch offer',
+      title: 'First 12 months built for starting or scaling',
+      desc: 'Automatic card renewal (monthly or discounted annual billed yearly). Start on core SaaS and add financial, AI/software, or commercial consulting whenever needed.',
+      monthlyLabel: 'Monthly promo (first 12 months)',
+      annualLabel: 'Annual promo (billed yearly)',
+      rows: [
+        { name: 'Micro-enterprises (under €1M revenue)', monthlyBig: '€9', monthlyRest: '/month', annual: '€90/year' },
+        { name: 'Growing SMEs (over €1M revenue)', monthlyBig: '€49', monthlyRest: '/month', annual: '€490/year' }
+      ],
+      units: { days: 'Days', hours: 'Hours', minutes: 'Min', seconds: 'Sec' },
+      cta: 'Claim this offer now',
+      href: '/how-it-works/',
+      closeLabel: 'Close offer'
+    },
     plans: [
       {
         title: 'Newly incorporated companies',
-        desc: 'For teams that want to manage cash flows simply and efficiently from day one.',
-        prefix: 'Starting from',
-        price: '€69',
+        desc: 'For the first 12 months of operation from startup: clean operational core for cash, deadlines, and movements.',
+        price: '€9',
         unit: '/month',
+        annualNote: 'Or €90/year (billed yearly)',
         cta: 'Get started',
         href: '/how-it-works/'
       },
       {
-        title: 'SMEs under €1M revenue',
-        desc: 'For businesses with higher transaction volume and multiple accounts to track.',
-        prefix: 'Starting from',
-        price: '€129',
+        title: 'Micro-enterprises (under €1M revenue)',
+        desc: 'For teams looking to manage cash flows simply and efficiently.',
+        price: '€19',
         unit: '/month',
+        annualNote: 'Or €190/year (billed yearly)',
         cta: 'Get started',
         href: '/how-it-works/'
       },
       {
-        title: 'SMEs over €1M revenue',
-        desc: 'A plan tailored to your operational and multi-entity needs.',
-        prefix: null,
-        price: 'Custom',
-        unit: null,
-        cta: 'Talk to us',
+        title: 'Growing SMEs (over €1M revenue)',
+        desc: 'For businesses with higher transaction volume and multiple accounts to manage.',
+        price: '€99',
+        unit: '/month',
+        annualNote: 'Or €990/year (billed yearly)',
+        cta: 'Get started',
         href: '/how-it-works/'
       }
     ],
     featEyebrow: 'What Nerva does',
-    featTitleLead: 'Administration, finance, and accounting in ',
-    featTitleHighlight: 'one place',
+    featTitleLead: 'Administration, finance, and accounting ',
+    featTitleHighlight: 'in one place',
     featSub: 'Keep everything integrated in Nerva and choose the modules that fit your workflow.',
     features: [
-      { code: '01 — Reconciliation', title: 'AI Reconciliation', desc: 'Automatically matches invoices with bank transactions without manual effort.' },
-      { code: '02 — Treasury', title: 'Cash flow & forecasts', desc: 'Real-time balances, transactions, and cash forecasts across every account.' },
-      { code: '03 — Categories', title: 'Automatic categorization', desc: 'Classifies every movement automatically using rules you set once.' },
-      { code: '04 — Invoicing', title: 'Electronic invoicing', desc: 'Issue and send invoices directly from the platform.' },
-      { code: '05 — Deadlines & Tax', title: 'Schedules & tax payments', desc: 'Keep payment dates, tax filings, and outgoing transfers under control.' },
-      { code: '06 — Banking', title: 'Accounts & corporate cards', desc: 'Manage accounts, cards, and team expenses alongside core administration.' }
+      { num: '01', label: 'Reconciliation', icon: 'pricing-feat-1.svg', title: 'AI Reconciliation', desc: 'Automatically matches invoices with bank transactions without manual effort.' },
+      { num: '02', label: 'Treasury', icon: 'pricing-feat-2.svg', title: 'Cash flow & forecasts', desc: 'Real-time balances, transactions, and cash forecasts across every account.' },
+      { num: '03', label: 'Categories', icon: 'pricing-feat-3.svg', title: 'Automatic categorization', desc: 'Classifies every movement automatically using rules you set once.' },
+      { num: '04', label: 'Invoicing', icon: 'pricing-feat-4.svg', title: 'Electronic invoicing', desc: 'Issue and send invoices directly from the platform.' },
+      { num: '05', label: 'Deadlines & Tax', icon: 'pricing-feat-5.svg', title: 'Schedules & tax payments', desc: 'Keep payment dates, tax filings, and outgoing transfers under control.' },
+      { num: '06', label: 'Banking', icon: 'pricing-feat-6.svg', title: 'Accounts & corporate cards', desc: 'Manage accounts, cards, and team expenses alongside core administration.' }
     ],
     featCta: 'Get started',
     addonEyebrow: 'Add-on modules',
@@ -183,7 +251,6 @@ const COPY = {
       }
     ],
     addLabel: 'Add',
-    addedLabel: 'Added ✓',
     accEyebrow: 'For accounting firms',
     accTitle: 'Are you an accountant?',
     accDesc: 'Need more details? Request information on plans and pricing for our AI accounting workspace for firms.',
@@ -193,23 +260,23 @@ const COPY = {
     faqs: [
       {
         open: true,
-        q: 'How are plans structured?',
-        a: 'Plans scale by company size and revenue tier. Core capabilities remain consistent while capacity (users, transactions, entities) and support level adapt to your setup.'
+        q: 'How are the plans divided?',
+        a: 'Plans are structured around company stage and size (revenue): newly incorporated companies, micro-enterprises (under €1M revenue), and growing SMEs (over €1M revenue).'
       },
       {
         open: false,
         q: 'What changes from one plan to another?',
-        a: 'Capacity and support level—such as team seats, monthly movements, entities, and dedicated guidance—while keeping your core financial workspace connected.'
+        a: 'Operational capacity, transaction volumes, accounts/users, and support scope scale with your needs, while keeping administration, finance, and accounting unified in one platform with optional add-ons and consulting.'
       },
       {
         open: false,
         q: 'How does the free trial work?',
-        a: 'Start without entering a card, connect your accounts, explore your data, and review the right tier with your team.'
+        a: 'You can request a free trial with no commitment to see how Nerva fits your workflows, cash flow, and deadlines before choosing or activating a plan.'
       },
       {
         open: false,
-        q: 'Can I upgrade as my company grows?',
-        a: 'Yes. You can move to a higher tier whenever your volume or team expands, with adjustments applied cleanly to your billing cycle.'
+        q: 'Can I switch plans as my company grows?',
+        a: 'Yes. You can move up whenever your company scales, with adjustments prorated on the next billing cycle.'
       }
     ],
     finalTitleLead: 'Free up time for your business ',
@@ -221,49 +288,64 @@ const COPY = {
     pill: 'Plataforma de IA para empresas e contabilistas',
     titleLead: 'Preços de software ',
     titleHighlight: 'de gestão para PME',
-    sub: 'Soluções para empresas e gabinetes de todas as dimensões e setores. Pagamento ajustado à dimensão da empresa, sem custos ocultos.',
-    trust: ['Excelente Trustpilot', '+5.000 empresas clientes', '100% Europeia'],
-    billingNote: 'Preços válidos para subscrições anuais, faturadas anualmente.',
+    subLine1: 'Soluções para empresas e gabinetes de todas as dimensões e setores.',
+    subLine2: 'Paga conforme a dimensão da empresa. Sem custos ocultos.',
+    billingNote: 'Cobrança recorrente automática por cartão (cancelável antes da renovação).',
+    promo: {
+      badge: 'Oferta de lançamento',
+      title: 'Primeiros 12 meses feitos para começar ou escalar',
+      desc: 'Renovação automática por cartão (mensal ou anual com desconto). Comece no SaaS base e adicione consultoria financeira, IA/software ou estratégia comercial quando precisar.',
+      monthlyLabel: 'Mensal promo (primeiros 12 meses)',
+      annualLabel: 'Anual promo (faturado anualmente)',
+      rows: [
+        { name: 'Microempresas (faturação abaixo de 1M€)', monthlyBig: '€9', monthlyRest: '/mês', annual: '€90/ano' },
+        { name: 'PME em crescimento (faturação acima de 1M€)', monthlyBig: '€49', monthlyRest: '/mês', annual: '€490/ano' }
+      ],
+      units: { days: 'Dias', hours: 'Horas', minutes: 'Min', seconds: 'Seg' },
+      cta: 'Ativar oferta agora',
+      href: '/how-it-works/',
+      closeLabel: 'Fechar oferta'
+    },
     plans: [
       {
         title: 'Empresas recém-constituídas',
-        desc: 'Para equipas que querem gerir fluxos de caixa de forma simples e eficiente.',
-        prefix: 'A partir de',
-        price: '€69',
+        desc: 'Nos primeiros 12 meses de atividade desde o arranque: base operacional simples para caixa, prazos e movimentos.',
+        price: '€9',
         unit: '/mês',
+        annualNote: 'Ou €90/ano (faturado anualmente)',
         cta: 'Começar agora',
         href: '/how-it-works/'
       },
       {
-        title: 'PME até 1M€ de faturação',
-        desc: 'Para negócios com maior volume de movimentos e várias contas a acompanhar.',
-        prefix: 'A partir de',
-        price: '€129',
+        title: 'Microempresas (faturação abaixo de 1M€)',
+        desc: 'Para quem quer gerir os fluxos de caixa de forma simples e eficiente.',
+        price: '€19',
         unit: '/mês',
+        annualNote: 'Ou €190/ano (faturado anualmente)',
         cta: 'Começar agora',
         href: '/how-it-works/'
       },
       {
-        title: 'PME acima de 1M€ de faturação',
-        desc: 'Um plano adaptado às suas necessidades operacionais e multi-entidade.',
-        prefix: null,
-        price: 'À medida',
-        unit: null,
-        cta: 'Falar connosco',
+        title: 'PME em crescimento (faturação acima de 1M€)',
+        desc: 'Para quem tem maiores volumes a monitorizar e mais contas para gerir.',
+        price: '€99',
+        unit: '/mês',
+        annualNote: 'Ou €990/ano (faturado anualmente)',
+        cta: 'Começar agora',
         href: '/how-it-works/'
       }
     ],
     featEyebrow: 'O que a Nerva faz',
-    featTitleLead: 'Administração, finanças e contabilidade num ',
-    featTitleHighlight: 'único lugar',
+    featTitleLead: 'Administração, finanças e contabilidade ',
+    featTitleHighlight: 'num único lugar',
     featSub: 'Tenha tudo integrado na Nerva e escolha os módulos certos para a sua operação.',
     features: [
-      { code: '01 — Reconciliação', title: 'Reconciliação com IA', desc: 'Associa automaticamente faturas e movimentos bancários sem trabalho manual.' },
-      { code: '02 — Tesouraria', title: 'Cash flow e previsões', desc: 'Saldos, movimentos e previsões de caixa em tempo real em todas as contas.' },
-      { code: '03 — Categorias', title: 'Categorização automática', desc: 'Classifica cada movimento automaticamente com regras configuradas uma só vez.' },
-      { code: '04 — Faturação', title: 'Faturação eletrónica', desc: 'Emita e envie faturas diretamente a partir da plataforma.' },
-      { code: '05 — Prazos e impostos', title: 'Agenda e pagamentos fiscais', desc: 'Mantenha prazos, obrigações e pagamentos sob controlo sem falhas.' },
-      { code: '06 — Banking', title: 'Contas e cartões empresariais', desc: 'Gerencie contas, cartões e despesas da equipa junto à administração.' }
+      { num: '01', label: 'Reconciliação', icon: 'pricing-feat-1.svg', title: 'Reconciliação com IA', desc: 'Associa automaticamente faturas e movimentos bancários sem trabalho manual.' },
+      { num: '02', label: 'Tesouraria', icon: 'pricing-feat-2.svg', title: 'Cash flow e previsões', desc: 'Saldos, movimentos e previsões de caixa em tempo real em todas as contas.' },
+      { num: '03', label: 'Categorias', icon: 'pricing-feat-3.svg', title: 'Categorização automática', desc: 'Classifica cada movimento automaticamente com regras configuradas uma só vez.' },
+      { num: '04', label: 'Faturação', icon: 'pricing-feat-4.svg', title: 'Faturação eletrónica', desc: 'Emita e envie faturas diretamente a partir da plataforma.' },
+      { num: '05', label: 'Prazos e impostos', icon: 'pricing-feat-5.svg', title: 'Agenda e pagamentos fiscais', desc: 'Mantenha prazos, obrigações e pagamentos sob controlo sem falhas.' },
+      { num: '06', label: 'Banking', icon: 'pricing-feat-6.svg', title: 'Contas e cartões empresariais', desc: 'Gerencie contas, cartões e despesas da equipa junto à administração.' }
     ],
     featCta: 'Começar agora',
     addonEyebrow: 'Módulos adicionais',
@@ -285,7 +367,6 @@ const COPY = {
       }
     ],
     addLabel: 'Adicionar',
-    addedLabel: 'Adicionado ✓',
     accEyebrow: 'Para gabinetes',
     accTitle: 'É contabilista?',
     accDesc: 'Precisa de mais detalhes? Peça informações sobre planos e preços da nossa solução de IA para contabilistas.',
@@ -295,23 +376,23 @@ const COPY = {
     faqs: [
       {
         open: true,
-        q: 'Como são divididos os planos?',
-        a: 'Os planos ajustam-se à dimensão da empresa e ao volume de faturação. As capacidades base mantêm-se consistentes, variando limites operacionais e nível de acompanhamento.'
+        q: 'Como estão divididos os planos?',
+        a: 'Os planos são definidos de acordo com a fase e a dimensão da empresa (faturação): empresas recém-constituídas, microempresas (faturação abaixo de 1M€) e PME em crescimento (faturação acima de 1M€).'
       },
       {
         open: false,
         q: 'O que muda de um plano para outro?',
-        a: 'A capacidade (utilizadores, movimentos, entidades) e o nível de suporte dedicado conforme a complexidade da sua estrutura.'
+        a: 'Mudam a capacidade operacional, os volumes, o número de contas/utilizadores e o nível de apoio, mantendo administração, finanças e contabilidade integrados numa única plataforma, com módulos e consultoria opcionais.'
       },
       {
         open: false,
-        q: 'Como funciona o teste gratuito?',
-        a: 'Experimenta sem introduzir cartão, liga as contas e avalia a plataforma antes de escolher o plano mais adequado.'
+        q: 'Como funciona o período de avaliação gratuito?',
+        a: 'Pode pedir uma demonstração ou avaliação gratuita sem compromisso para ver como a Nerva se adapta aos seus fluxos, contas e prazos antes de avançar.'
       },
       {
         open: false,
         q: 'Posso mudar de plano se a empresa crescer?',
-        a: 'Sim. Pode atualizar o plano sempre que a empresa crescer ou precisar de maior capacidade.'
+        a: 'Sim. Pode mudar de plano sempre que a empresa crescer, com acerto proporcional no ciclo seguinte.'
       }
     ],
     finalTitleLead: 'Liberte tempo para a sua empresa ',
@@ -324,38 +405,124 @@ const COPY = {
 export default function PricingPage() {
   const { lang } = useSite();
   const d = COPY[lang] || COPY.it;
-  const [selectedAddons, setSelectedAddons] = useState({});
+  const cd = useTwelveMonthCountdown(LAUNCH_DATE);
+  const [bannerOpen, setBannerOpen] = useState(false);
 
-  function toggleAddon(id) {
-    setSelectedAddons((prev) => ({ ...prev, [id]: !prev[id] }));
-  }
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setBannerOpen(true);
+    }, 2500);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <main className="prc-page">
-      <section className="prc-top">
+      {bannerOpen && (
+        <div
+          className="prc-popup-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label={d.promo.title}
+          onClick={() => setBannerOpen(false)}
+        >
+          <div
+            className="prc-promo-banner prc-promo-popup"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="prc-popup-close"
+              aria-label={d.promo.closeLabel}
+              onClick={() => setBannerOpen(false)}
+            >
+              ×
+            </button>
+
+            <div className="prc-promo-head">
+              <div>
+                <div className="prc-promo-badge-card">
+                  <span className="prc-promo-badge">{d.promo.badge}</span>
+                </div>
+                <h2>{d.promo.title}</h2>
+                <p>{d.promo.desc}</p>
+              </div>
+              <div className="prc-countdown" role="timer">
+                <div className="prc-cd-box">
+                  <strong>{String(cd.days).padStart(2, '0')}</strong>
+                  <span>{d.promo.units.days}</span>
+                </div>
+                <div className="prc-cd-box">
+                  <strong>{String(cd.hours).padStart(2, '0')}</strong>
+                  <span>{d.promo.units.hours}</span>
+                </div>
+                <div className="prc-cd-box">
+                  <strong>{String(cd.minutes).padStart(2, '0')}</strong>
+                  <span>{d.promo.units.minutes}</span>
+                </div>
+                <div className="prc-cd-box">
+                  <strong>{String(cd.seconds).padStart(2, '0')}</strong>
+                  <span>{d.promo.units.seconds}</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="prc-promo-grid">
+              {d.promo.rows.map((row) => (
+                <div className="prc-promo-card" key={row.name}>
+                  <strong>{row.name}</strong>
+                  <div className="prc-promo-prices">
+                    <div className="prc-promo-monthly-block">
+                      <span className="prc-promo-price-label">{d.promo.monthlyLabel}:</span>
+                      <div className="prc-promo-monthly-line">
+                        <span className="prc-promo-big-price">{row.monthlyBig}</span>
+                        <span className="prc-promo-unit-price">{row.monthlyRest}</span>
+                      </div>
+                    </div>
+                    <div className="prc-promo-annual-block">
+                      <span className="prc-promo-price-label">{d.promo.annualLabel}:</span>
+                      <b>{row.annual}</b>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="prc-popup-actions">
+              <Link
+                className="button dark"
+                href={d.promo.href}
+                onClick={() => setBannerOpen(false)}
+              >
+                {d.promo.cta}
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <section className="prc-top" id="pricing-top">
         <div className="prc-top-inner">
           <span className="prc-pill">{d.pill}</span>
           <h1>
             {d.titleLead}
             <span>{d.titleHighlight}</span>
           </h1>
-          <p className="prc-sub">{d.sub}</p>
-          <div className="prc-trust">
-            {d.trust.map((item) => (
-              <span key={item}>{item}</span>
-            ))}
-          </div>
+          <p className="prc-sub">
+            {d.subLine1}
+            <br />
+            {d.subLine2}
+          </p>
 
           <div className="prc-plans">
-            {d.plans.map((p, idx) => (
-              <article className={`prc-plan ${idx === 1 ? 'is-featured' : ''}`} key={p.title}>
+            {d.plans.map((p) => (
+              <article className="prc-plan" key={p.title}>
                 <h2>{p.title}</h2>
                 <p className="prc-plan-desc">{p.desc}</p>
-                {p.prefix && <span className="prc-prefix">{p.prefix}</span>}
                 <div className="prc-price">
                   <strong>{p.price}</strong>
                   {p.unit && <span>{p.unit}</span>}
                 </div>
+                <p className="prc-plan-annual">{p.annualNote}</p>
                 <Link className="button dark prc-plan-btn" href={p.href}>
                   {p.cta}
                 </Link>
@@ -368,17 +535,23 @@ export default function PricingPage() {
       </section>
 
       <section className="prc-features">
-        <p className="prc-eyebrow">{d.featEyebrow}</p>
-        <h2>
-          {d.featTitleLead}
-          <span>{d.featTitleHighlight}</span>
-        </h2>
-        <p className="prc-sec-sub">{d.featSub}</p>
+        <div className="prc-sec-head">
+          <p className="prc-eyebrow">{d.featEyebrow}</p>
+          <h2>
+            {d.featTitleLead}
+            <span>{d.featTitleHighlight}</span>
+          </h2>
+          <p className="prc-sec-sub">{d.featSub}</p>
+        </div>
 
         <div className="prc-feat-grid">
           {d.features.map((f) => (
-            <article className="prc-feat-card" key={f.code}>
-              <span className="prc-feat-code">{f.code}</span>
+            <article className="prc-feat-card" key={f.num}>
+              <div className="prc-feat-kicker">
+                <span className="prc-feat-num">{f.num}</span>
+                <span className="prc-feat-label">{f.label}</span>
+              </div>
+              <IconSlot file={f.icon} />
               <h3>{f.title}</h3>
               <p>{f.desc}</p>
             </article>
@@ -393,46 +566,45 @@ export default function PricingPage() {
       </section>
 
       <section className="prc-addons">
-        <p className="prc-eyebrow">{d.addonEyebrow}</p>
-        <h2>
-          {d.addonTitleLead}
-          <span>{d.addonTitleHighlight}</span>
-        </h2>
-        <p className="prc-sec-sub">{d.addonSub}</p>
+        <div className="prc-addons-inner">
+          <div className="prc-sec-head">
+            <p className="prc-eyebrow">{d.addonEyebrow}</p>
+            <h2>
+              {d.addonTitleLead}
+              <span>{d.addonTitleHighlight}</span>
+            </h2>
+            <p className="prc-sec-sub">{d.addonSub}</p>
+          </div>
 
-        <div className="prc-addon-grid">
-          {d.addons.map((a) => {
-            const added = Boolean(selectedAddons[a.id]);
-            return (
+          <div className="prc-addon-grid">
+            {d.addons.map((a) => (
               <article className="prc-addon-card" key={a.id}>
                 <h3>{a.title}</h3>
                 <p>{a.desc}</p>
                 <Slot file={a.file} />
                 <div className="prc-addon-footer">
-                  <button
-                    type="button"
-                    className={`prc-add-btn ${added ? 'is-added' : ''}`}
-                    onClick={() => toggleAddon(a.id)}
-                  >
-                    {added ? d.addedLabel : d.addLabel}
-                  </button>
+                  <a className="button prc-add-btn" href="#pricing-top">
+                    {d.addLabel}
+                  </a>
                 </div>
               </article>
-            );
-          })}
+            ))}
+          </div>
         </div>
       </section>
 
       <section className="prc-accountant-banner">
-        <div className="prc-banner-copy">
-          <p className="prc-eyebrow prc-eyebrow-light">{d.accEyebrow}</p>
-          <h2>{d.accTitle}</h2>
-          <p>{d.accDesc}</p>
-          <Link className="button prc-banner-btn" href="/accountants/">
-            {d.accCta}
-          </Link>
+        <div className="prc-accountant-inner">
+          <div className="prc-banner-copy">
+            <p className="prc-eyebrow prc-eyebrow-light">{d.accEyebrow}</p>
+            <h2>{d.accTitle}</h2>
+            <p>{d.accDesc}</p>
+            <Link className="button prc-banner-btn" href="/accountants/#form-commercialisti">
+              {d.accCta}
+            </Link>
+          </div>
+          <Slot file="prezzi-03-commercialista.png" />
         </div>
-        <Slot file="prezzi-03-commercialista.png" />
       </section>
 
       <section className="p-faq">
@@ -452,11 +624,6 @@ export default function PricingPage() {
           <span>{d.finalTitleHighlight}</span>
         </h2>
         <p>{d.finalSub}</p>
-        <div className="prc-trust">
-          {d.trust.map((item) => (
-            <span key={item}>{item}</span>
-          ))}
-        </div>
         <Link className="button dark" href="/how-it-works/">
           {d.finalCta}
         </Link>

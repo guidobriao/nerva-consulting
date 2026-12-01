@@ -2795,13 +2795,13 @@ main[class*="-page"] .button.primary:hover {
 }
 
 .p-shot-icon-purple {
-  background: #6a35e8;
+  background: #0047ab;
   color: #ffffff;
 }
 
 .p-shot-icon-soft {
   background: #f0ebff;
-  color: #5a28d6;
+  color: #0047ab;
   margin-bottom: 14px;
 }
 
@@ -7175,14 +7175,14 @@ main.acc-page {
   .cns-hero-strip, .cns-process-grid { grid-template-columns: 1fr; }
 }
 
-/* === JOURNEY PAGE (/journey/) === */
-.jny-page { color: #111; }
-.jny-eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #5a28d6; margin: 0 0 10px; }
 
-.jny-hero { background: #140b2e; color: #fff; padding: 84px 24px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; max-width: 1200px; margin: 24px auto; border-radius: 28px; }
-.jny-pill { display: inline-block; background: rgba(255,255,255,.12); color: #d8c7ff; font-size: .78rem; font-weight: 700; letter-spacing: .08em; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; }
+.jny-page { color: #0b1f4b; }
+.jny-eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #0047ab; margin: 0 0 10px; }
+
+.jny-hero { background: #0b1f4b; color: #fff; padding: 84px 24px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; max-width: 1200px; margin: 24px auto; border-radius: 28px; }
+.jny-pill { display: inline-block; background: rgba(255,255,255,.12); color: rgba(0, 71, 171, 0.10); font-size: .78rem; font-weight: 700; letter-spacing: .08em; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; }
 .jny-hero h1 { font-family: 'Manrope', sans-serif; font-size: clamp(2.2rem, 4.2vw, 3.5rem); line-height: 1.06; letter-spacing: -.035em; margin: 0 0 18px; }
-.jny-hero h1 span { color: #b695ff; }
+.jny-hero h1 span { color: rgba(0, 71, 171, 0.10); }
 .jny-hero p { color: rgba(255,255,255,.82); font-size: 1.05rem; line-height: 1.6; margin: 0 0 28px; max-width: 580px; }
 .jny-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
 .jny-btn-ghost { background: transparent; border: 1px solid rgba(255,255,255,.28); color: #fff; }
@@ -7193,46 +7193,46 @@ main.acc-page {
 .jny-thesis { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
 .jny-thesis-head { max-width: 760px; margin-bottom: 40px; }
 .jny-thesis-head h2 { font-family: 'Manrope', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 14px; }
-.jny-thesis-head p:last-child { color: #555; font-size: 1.02rem; line-height: 1.6; margin: 0; }
+.jny-thesis-head p:last-child { color: #0b1f4b; font-size: 1.02rem; line-height: 1.6; margin: 0; }
 .jny-pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.jny-pillar-card { background: #fff; border: 1px solid #ece8f6; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
-.jny-pillar-top { display: flex; justify-content: space-between; align-items: center; color: #5a28d6; }
+.jny-pillar-card { background: #fff; border: 1px solid rgba(0, 71, 171, 0.16); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.jny-pillar-top { display: flex; justify-content: space-between; align-items: center; color: #0047ab; }
 .jny-pillar-tag { font-size: .75rem; font-weight: 800; letter-spacing: .08em; }
 .jny-pillar-card h3 { margin: 0; font-size: 1.18rem; line-height: 1.3; }
-.jny-pillar-card p { margin: 0; color: #555; font-size: .95rem; line-height: 1.58; }
+.jny-pillar-card p { margin: 0; color: #0b1f4b; font-size: .95rem; line-height: 1.58; }
 .jny-pillars-cta { margin-top: 28px; }
-.jny-text-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #5a28d6; }
+.jny-text-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #0047ab; }
 
 .jny-roadmap { max-width: 1120px; margin: 0 auto; padding: 72px 24px; border-top: 1px solid #eee; }
 .jny-roadmap-head { max-width: 720px; margin-bottom: 32px; }
 .jny-roadmap-head h2 { font-family: 'Manrope', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 12px; }
-.jny-roadmap-head p:last-child { color: #555; margin: 0; line-height: 1.6; }
+.jny-roadmap-head p:last-child { color: #0b1f4b; margin: 0; line-height: 1.6; }
 .jny-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
-.jny-tab { padding: 12px 20px; border-radius: 999px; border: 1px solid #e2dcf2; background: #fff; font-weight: 700; font-size: .92rem; cursor: pointer; color: #333; transition: all .15s ease; }
-.jny-tab.is-active { background: #5a28d6; color: #fff; border-color: #5a28d6; }
-.jny-stage-panel { background: #f8f6ff; border: 1px solid #ebe5fa; border-radius: 24px; padding: 36px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 36px; align-items: center; }
-.jny-stage-badge { display: inline-block; font-size: .75rem; font-weight: 800; letter-spacing: .08em; color: #5a28d6; background: #ece3ff; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+.jny-tab { padding: 12px 20px; border-radius: 999px; border: 1px solid rgba(0, 71, 171, 0.16); background: #fff; font-weight: 700; font-size: .92rem; cursor: pointer; color: #333; transition: all .15s ease; }
+.jny-tab.is-active { background: #0047ab; color: #fff; border-color: #0047ab; }
+.jny-stage-panel { background: #f6f9fd; border: 1px solid rgba(0, 71, 171, 0.16); border-radius: 24px; padding: 36px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 36px; align-items: center; }
+.jny-stage-badge { display: inline-block; font-size: .75rem; font-weight: 800; letter-spacing: .08em; color: #0047ab; background: rgba(0, 71, 171, 0.10); padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
 .jny-stage-copy h3 { font-family: 'Manrope', sans-serif; font-size: 1.75rem; line-height: 1.15; letter-spacing: -.025em; margin: 0 0 14px; }
-.jny-stage-copy > p { color: #444; line-height: 1.6; margin: 0 0 20px; }
+.jny-stage-copy > p { color: #0b1f4b; line-height: 1.6; margin: 0 0 20px; }
 .jny-deliverables { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 12px; }
-.jny-deliverables li { display: flex; align-items: flex-start; gap: 10px; font-size: .95rem; color: #222; line-height: 1.45; }
-.jny-deliverables li svg { color: #5a28d6; flex-shrink: 0; margin-top: 2px; }
+.jny-deliverables li { display: flex; align-items: flex-start; gap: 10px; font-size: .95rem; color: #0b1f4b; line-height: 1.45; }
+.jny-deliverables li svg { color: #0047ab; flex-shrink: 0; margin-top: 2px; }
 .jny-stage-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.jny-btn-outline { background: #fff; border: 1px solid #d5cbed; color: #111; }
+.jny-btn-outline { background: #fff; border: 1px solid rgba(0, 71, 171, 0.16); color: #0b1f4b; }
 
 .jny-compare { max-width: 1120px; margin: 0 auto; padding: 72px 24px; border-top: 1px solid #eee; }
 .jny-compare h2 { font-family: 'Manrope', sans-serif; font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 12px; }
-.jny-compare-sub { color: #555; max-width: 680px; margin: 0 0 32px; line-height: 1.6; }
-.jny-table { border: 1px solid #e8e4f2; border-radius: 20px; overflow: hidden; background: #fff; }
+.jny-compare-sub { color: #0b1f4b; max-width: 680px; margin: 0 0 32px; line-height: 1.6; }
+.jny-table { border: 1px solid rgba(0, 71, 171, 0.16); border-radius: 20px; overflow: hidden; background: #fff; }
 .jny-table-head, .jny-table-row { display: grid; grid-template-columns: .8fr 1.2fr 1fr 1fr; }
-.jny-table-head { background: #faf9fd; border-bottom: 1px solid #e8e4f2; padding: 18px 20px; align-items: center; }
+.jny-table-head { background: #f6f9fd; border-bottom: 1px solid rgba(0, 71, 171, 0.16); padding: 18px 20px; align-items: center; }
 .jny-table-head h3 { margin: 0; font-size: 1rem; }
-.jny-table-head h3.is-nerva { color: #5a28d6; }
-.jny-table-row { border-bottom: 1px solid #f0edf7; padding: 18px 20px; align-items: center; gap: 14px; }
+.jny-table-head h3.is-nerva { color: #0047ab; }
+.jny-table-row { border-bottom: 1px solid rgba(0, 71, 171, 0.16); padding: 18px 20px; align-items: center; gap: 14px; }
 .jny-table-row:last-child { border-bottom: none; }
-.jny-crit { font-size: .78rem; font-weight: 800; letter-spacing: .06em; color: #666; }
-.jny-cell { font-size: .92rem; color: #444; line-height: 1.5; }
-.jny-cell.is-nerva { font-weight: 600; color: #140b2e; background: #f5f0ff; padding: 10px 14px; border-radius: 12px; }
+.jny-crit { font-size: .78rem; font-weight: 800; letter-spacing: .06em; color: #0b1f4b; }
+.jny-cell { font-size: .92rem; color: #0b1f4b; line-height: 1.5; }
+.jny-cell.is-nerva { font-weight: 600; color: #0b1f4b; background: #f6f9fd; padding: 10px 14px; border-radius: 12px; }
 
 @media (max-width: 900px) {
   .jny-hero, .jny-stage-panel { grid-template-columns: 1fr; }
@@ -8251,5 +8251,1638 @@ main.acc-page {
 
   .prc-accountant-banner {
     padding: 36px 24px;
+  }
+}
+
+/* ===== PRICING (/pricing/): REFINEMENTS HERO, FEATURES, MODULI AGGIUNTIVI & BANNER COMMERCIALISTI ===== */
+.prc-page {
+  overflow-x: clip !important;
+}
+
+.prc-page .prc-top {
+  width: 100% !important;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.12) 0%, rgba(15, 98, 254, 0.06) 100%) !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14) !important;
+}
+
+.prc-page .prc-sec-head {
+  max-width: 780px !important;
+  margin: 0 auto 36px auto !important;
+  text-align: center !important;
+}
+
+.prc-page .prc-sec-head .prc-eyebrow,
+.prc-page .prc-sec-head h2,
+.prc-page .prc-sec-head .prc-sec-sub {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
+
+.prc-page .prc-features h2 span {
+  color: #0047ab !important;
+}
+
+.prc-page .prc-feat-kicker {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-bottom: 4px !important;
+}
+
+.prc-page .prc-feat-num {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-radius: 10px !important;
+  padding: 5px 10px !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  box-shadow: 0 4px 12px rgba(11, 31, 75, 0.06) !important;
+}
+
+.prc-page .prc-feat-label {
+  color: #0047ab !important;
+  font-size: 0.84rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+.prc-page .prc-addon-card {
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.11) 0%, rgba(15, 98, 254, 0.06) 100%) !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  box-shadow: 0 16px 38px rgba(0, 71, 171, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.65) !important;
+}
+
+.prc-page .prc-addon-card .prc-add-btn,
+.prc-page .prc-addon-card a.button.prc-add-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #0b1f4b !important;
+  background-color: #0b1f4b !important;
+  border-color: #0b1f4b !important;
+  color: #ffffff !important;
+  border-radius: 999px !important;
+  padding: 11px 22px !important;
+  font-weight: 700 !important;
+}
+
+.prc-page .prc-addon-card .prc-add-btn:hover,
+.prc-page .prc-addon-card a.button.prc-add-btn:hover {
+  background: #0047ab !important;
+  background-color: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+.prc-page .prc-accountant-banner {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 24px 0 !important;
+  border-radius: 0 !important;
+  padding: 84px max(24px, calc((100vw - 1120px) / 2)) !important;
+  background: linear-gradient(145deg, #0b1f4b 0%, #002b6b 100%) !important;
+  display: block !important;
+  box-sizing: border-box !important;
+}
+
+.prc-page .prc-accountant-inner {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1.15fr !important;
+  gap: 40px !important;
+  align-items: center !important;
+}
+
+.prc-page .prc-accountant-banner .prc-banner-btn,
+.prc-page .prc-accountant-banner a.button.prc-banner-btn {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-accountant-banner .prc-banner-btn:hover,
+.prc-page .prc-accountant-banner a.button.prc-banner-btn:hover {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: #0047ab !important;
+}
+
+@media (max-width: 900px) {
+  .prc-page .prc-accountant-inner {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== PRICING: ICONE NELLE 6 CARD & SFONDO COBALTO SFOCATO-TRASPARENTE + CARD BIANCHE SU MODULI AGGIUNTIVI ===== */
+.prc-page .prc-feat-icon-slot {
+  margin-top: 6px !important;
+  margin-bottom: 4px !important;
+}
+
+.prc-page .prc-addons {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 76px 24px !important;
+  background: linear-gradient(135deg, rgba(0, 71, 171, 0.12) 0%, rgba(15, 98, 254, 0.06) 100%) !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.14) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14) !important;
+  box-sizing: border-box !important;
+}
+
+.prc-page .prc-addons-inner {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+}
+
+.prc-page .prc-addons .prc-addon-card {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  box-shadow: 0 16px 36px rgba(11, 31, 75, 0.07) !important;
+}
+
+.prc-page .prc-accountant-banner {
+  margin-top: 0 !important;
+}
+
+/* ===== PRICING: BANNER PROMO 12 MESI + COUNTDOWN + 3 CARD IDENTICHE SENZA MOVIMENTO HOVER ===== */
+.prc-page .prc-promo-banner {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.24) !important;
+  border-radius: 24px !important;
+  padding: 28px !important;
+  margin-bottom: 32px !important;
+  text-align: left !important;
+  box-shadow: 0 12px 30px rgba(11, 31, 75, 0.06) !important;
+}
+
+.prc-page .prc-promo-head {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  gap: 24px !important;
+  margin-bottom: 20px !important;
+}
+
+.prc-page .prc-promo-badge {
+  display: inline-block !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  color: #0047ab !important;
+  background: rgba(0, 71, 171, 0.09) !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  margin-bottom: 10px !important;
+}
+
+.prc-page .prc-promo-head h2 {
+  margin: 0 0 8px !important;
+  font-size: 1.45rem !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-promo-head p {
+  margin: 0 !important;
+  font-size: 0.94rem !important;
+  color: #0b1f4b !important;
+  opacity: 0.82 !important;
+  max-width: 640px !important;
+}
+
+.prc-page .prc-countdown {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(62px, 1fr)) !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+}
+
+.prc-page .prc-cd-box {
+  background: #0b1f4b !important;
+  color: #ffffff !important;
+  border-radius: 14px !important;
+  padding: 10px 12px !important;
+  text-align: center !important;
+}
+
+.prc-page .prc-cd-box strong {
+  display: block !important;
+  font-size: 1.25rem !important;
+  font-weight: 800 !important;
+  line-height: 1.1 !important;
+  color: #ffffff !important;
+}
+
+.prc-page .prc-cd-box span {
+  display: block !important;
+  font-size: 0.72rem !important;
+  opacity: 0.85 !important;
+  margin-top: 3px !important;
+  color: #ffffff !important;
+}
+
+.prc-page .prc-promo-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 16px !important;
+}
+
+.prc-page .prc-promo-card {
+  background: rgba(0, 71, 171, 0.05) !important;
+  border: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-radius: 18px !important;
+  padding: 18px 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+
+.prc-page .prc-promo-card strong {
+  color: #0b1f4b !important;
+  font-size: 1rem !important;
+}
+
+.prc-page .prc-promo-prices {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 16px !important;
+  font-size: 0.92rem !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-promo-prices b {
+  color: #0047ab !important;
+}
+
+.prc-page .prc-plan,
+.prc-page .prc-plan.is-featured,
+.prc-page .prc-plan:hover,
+.prc-page .prc-plan.is-featured:hover {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  box-shadow: 0 12px 30px rgba(11, 31, 75, 0.06) !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+.prc-page .prc-plan-annual {
+  margin: -12px 0 22px !important;
+  font-size: 0.84rem !important;
+  font-weight: 600 !important;
+  color: #0047ab !important;
+}
+
+@media (max-width: 900px) {
+  .prc-page .prc-promo-head,
+  .prc-page .prc-promo-grid {
+    grid-template-columns: 1fr !important;
+    flex-direction: column !important;
+  }
+}
+
+.prc-page .prc-top {
+  padding-top: 120px !important;
+}
+
+/* ===== PRICING: POPUP BANNER PROMO DOPO 2.5S SU CARD BIANCA + CTA ===== */
+.prc-page .prc-popup-backdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 999 !important;
+  background: rgba(11, 31, 75, 0.45) !important;
+  backdrop-filter: blur(4px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 20px !important;
+}
+
+.prc-page .prc-promo-popup {
+  position: relative !important;
+  width: 100% !important;
+  max-width: 780px !important;
+  margin-bottom: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  box-shadow: 0 24px 60px rgba(11, 31, 75, 0.22) !important;
+  padding-right: 48px !important;
+}
+
+.prc-page .prc-popup-close {
+  position: absolute !important;
+  top: 16px !important;
+  right: 16px !important;
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(11, 31, 75, 0.16) !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  font-size: 1.25rem !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.prc-page .prc-popup-actions {
+  margin-top: 20px !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+}
+
+/* ===== PRICING POPUP: BADGE IN CARD BIANCA + €9 / €49 GRANDI COME NELLE CARD ===== */
+.prc-page .prc-promo-popup .prc-promo-badge-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(11, 31, 75, 0.16) !important;
+  border-radius: 12px !important;
+  padding: 7px 14px !important;
+  margin-bottom: 12px !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-badge {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: #0047ab !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-line {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 4px !important;
+  flex-wrap: wrap !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-big-price {
+  font-family: "Manrope", var(--font-headline), sans-serif !important;
+  font-size: clamp(2rem, 3.6vw, 2.8rem) !important;
+  font-weight: 800 !important;
+  color: #0b1f4b !important;
+  line-height: 1 !important;
+  letter-spacing: -0.03em !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-unit-price {
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  color: #4a5b7c !important;
+}
+
+/* ===== PRICING POPUP: PREZZO MENSILE A CAPO SOTTO L'ETICHETTA ===== */
+.prc-page .prc-promo-popup .prc-promo-prices {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-block,
+.prc-page .prc-promo-popup .prc-promo-annual-block {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-price-label {
+  font-size: 0.88rem !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-line {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 3px !important;
+}
+
+/* ===== FORCE POPUP BADGE CARD BIANCA + €9 / €49 GRANDI A CAPO ===== */
+.prc-page .prc-promo-popup .prc-promo-badge-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  border-radius: 12px !important;
+  padding: 7px 14px !important;
+  margin-bottom: 12px !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-badge-card .prc-promo-badge,
+.prc-page .prc-promo-popup span.prc-promo-badge {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  color: #0047ab !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-prices {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-block,
+.prc-page .prc-promo-popup .prc-promo-annual-block {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-price-label {
+  font-size: 0.88rem !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-line {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 3px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-big-price {
+  font-family: "Manrope", var(--font-headline), sans-serif !important;
+  font-size: clamp(2rem, 3.6vw, 2.8rem) !important;
+  font-weight: 800 !important;
+  color: #0b1f4b !important;
+  line-height: 1 !important;
+  letter-spacing: -0.03em !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-unit-price {
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  color: #4a5b7c !important;
+}
+
+/* ===== PRICING POPUP: BADGE BIANCO + PREZZI MENSILE PROMO A CAPO E GRANDI ===== */
+.prc-page .prc-promo-popup .prc-promo-badge-card {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(11, 31, 75, 0.16) !important;
+  border-radius: 12px !important;
+  padding: 7px 14px !important;
+  margin-bottom: 12px !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-badge-card .prc-promo-badge,
+.prc-page .prc-promo-popup span.prc-promo-badge {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  color: #0047ab !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-prices {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  margin-top: 10px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-block,
+.prc-page .prc-promo-popup .prc-promo-annual-block {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-price-label {
+  display: block !important;
+  font-size: 0.88rem !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-monthly-line {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 4px !important;
+  margin-top: 2px !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-big-price {
+  font-family: 'Manrope', sans-serif !important;
+  font-size: clamp(2rem, 3.6vw, 2.8rem) !important;
+  font-weight: 800 !important;
+  color: #0b1f4b !important;
+  line-height: 1 !important;
+  letter-spacing: -0.03em !important;
+}
+
+.prc-page .prc-promo-popup .prc-promo-unit-price {
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  color: #4a5b7c !important;
+}
+
+/* ===== PRICING: CTA FINALE FULL-BLEED DA PARTE A PARTE SENZA CARD ===== */
+.prc-page .prc-final-cta {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 48px 0 0 !important;
+  padding: 84px max(24px, calc((100vw - 1160px) / 2)) !important;
+  border-radius: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.14) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.14) !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+@media (max-width: 900px) {
+  .prc-page .prc-final-cta {
+    padding: 56px 24px !important;
+  }
+}
+
+/* ===== PRICING: "AMMINISTRAZIONE, FINANZA E CONTABILITÀ" NAVY + "IN UN UNICO POSTO" COBALTO ===== */
+.prc-page .prc-features .prc-sec-head h2 {
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-features .prc-sec-head h2 span {
+  color: #0047ab !important;
+}
+
+/* ===== PRICING: RESET TEXT-FILL E COLORI NETTI SU .prc-features h2 ===== */
+.prc-page .prc-features .prc-sec-head h2,
+.prc-page .prc-features h2 {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #0b1f4b !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page .prc-features .prc-sec-head h2 span,
+.prc-page .prc-features h2 span {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #0047ab !important;
+  color: #0047ab !important;
+}
+
+/* ===== PRICING: FORZA NAVY SU LEAD E COBALTO SU SPAN IN .prc-features ===== */
+.prc-page section.prc-features .prc-sec-head h2 {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #0b1f4b !important;
+  color: #0b1f4b !important;
+}
+
+.prc-page section.prc-features .prc-sec-head h2 span {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #0047ab !important;
+  color: #0047ab !important;
+}
+
+/* ===== JOURNEY (/journey/ & /how-it-works/): SOLO BIANCO, COBALTO (#0047ab) E NAVY (#0b1f4b) ===== */
+.jny-page,
+.hiw-page {
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+.jny-page .jny-eyebrow,
+.jny-page .jny-pillar-top,
+.jny-page .jny-pillar-tag,
+.jny-page .jny-text-link,
+.jny-page .jny-stage-badge,
+.jny-page .jny-deliverables li svg,
+.jny-page .jny-table-head h3.is-nerva,
+.jny-page .jny-hero h1 span,
+.hiw-page .hiw-accent,
+.hiw-page .hiw-prefix,
+.hiw-page .hiw-consent-text a,
+.hiw-page .hiw-icon-slot {
+  color: #0047ab !important;
+}
+
+.jny-page h1,
+.jny-page h2,
+.jny-page h3,
+.jny-page h4,
+.jny-page .jny-hero-metrics strong,
+.jny-page .jny-cell.is-nerva,
+.hiw-page h1,
+.hiw-page h2,
+.hiw-page h3,
+.hiw-page .hiw-field label,
+.hiw-page .hiw-benefit-copy h3 {
+  color: #0b1f4b !important;
+}
+
+.jny-page p,
+.jny-page li,
+.jny-page .jny-hero-metrics span,
+.jny-page .jny-crit,
+.jny-page .jny-cell,
+.hiw-page .hiw-sub,
+.hiw-page .hiw-consent-text,
+.hiw-page .hiw-benefit-copy p {
+  color: #0b1f4b !important;
+}
+
+.jny-page .jny-hero {
+  background: #0b1f4b !important;
+  color: #ffffff !important;
+  border: 1px solid #0b1f4b !important;
+}
+
+.jny-page .jny-hero h1,
+.jny-page .jny-hero p,
+.jny-page .jny-hero-metrics strong,
+.jny-page .jny-hero-metrics span {
+  color: #ffffff !important;
+}
+
+.jny-page .jny-hero h1 span {
+  color: #ffffff !important;
+  text-decoration: underline;
+  text-decoration-color: #0047ab;
+  text-underline-offset: 6px;
+}
+
+.jny-page .jny-pill {
+  background: #0047ab !important;
+  color: #ffffff !important;
+  border: 1px solid #0047ab !important;
+}
+
+.jny-page .jny-btn-ghost {
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid #ffffff !important;
+}
+
+.jny-page .jny-pillar-card,
+.jny-page .jny-table,
+.jny-page .jny-btn-outline,
+.hiw-page .hiw-left,
+.hiw-page .hiw-benefit-card {
+  background: #ffffff !important;
+  border-color: rgba(0, 71, 171, 0.2) !important;
+}
+
+.jny-page .jny-stage-panel,
+.jny-page .jny-table-head,
+.jny-page .jny-cell.is-nerva,
+.hiw-page .hiw-right {
+  background: #f6f9fd !important;
+  border-color: rgba(0, 71, 171, 0.2) !important;
+}
+
+.jny-page .jny-stage-badge {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+}
+
+.jny-page .jny-tab {
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border-color: rgba(0, 71, 171, 0.22) !important;
+}
+
+.jny-page .jny-tab.is-active,
+.hiw-page .hiw-submit {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+.hiw-page .hiw-submit:hover {
+  background: #0b1f4b !important;
+}
+
+/* ===== JOURNEY (/journey/): RIPRISTINO STILE FAQ E CTA FINALE (BIANCO, COBALTO, NAVY) ===== */
+.jny-page .p-faq {
+  max-width: 920px !important;
+  margin: 0 auto !important;
+  padding: 72px 24px 48px !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.16) !important;
+}
+
+.jny-page .p-faq .p-eyebrow {
+  color: #0047ab !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.12em !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  margin: 0 0 8px !important;
+}
+
+.jny-page .p-faq h2 {
+  font-family: var(--font-headline), 'Manrope', sans-serif !important;
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.025em !important;
+  color: #0b1f4b !important;
+  margin: 0 0 24px !important;
+}
+
+.jny-page .p-faq details {
+  padding: 18px 0 !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
+  background: transparent !important;
+}
+
+.jny-page .p-faq summary {
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  font-size: 1.04rem !important;
+  color: #0b1f4b !important;
+  list-style: none !important;
+}
+
+.jny-page .p-faq details p {
+  color: #0b1f4b !important;
+  opacity: 0.85 !important;
+  line-height: 1.6 !important;
+  margin: 12px 0 0 !important;
+  font-size: 0.96rem !important;
+}
+
+.jny-page .jny-final-cta {
+  max-width: 1120px !important;
+  margin: 32px auto 72px !important;
+  padding: 56px 36px !important;
+  border-radius: 28px !important;
+  background: #f6f9fd !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  text-align: center !important;
+}
+
+.jny-page .jny-final-cta h2 {
+  font-family: var(--font-headline), 'Manrope', sans-serif !important;
+  font-size: clamp(2rem, 3.8vw, 2.9rem) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.03em !important;
+  color: #0b1f4b !important;
+  margin: 0 0 12px !important;
+}
+
+.jny-page .jny-final-cta h2 span {
+  color: #0047ab !important;
+}
+
+.jny-page .jny-final-cta p {
+  color: #0b1f4b !important;
+  opacity: 0.82 !important;
+  font-size: 1rem !important;
+  margin: 0 auto 24px !important;
+  max-width: 620px !important;
+}
+
+.jny-page .jny-final-cta .button,
+.jny-page .jny-final-cta .button.dark {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+.jny-page .jny-final-cta .button:hover,
+.jny-page .jny-final-cta .button.dark:hover {
+  background: #0b1f4b !important;
+  border-color: #0b1f4b !important;
+  color: #ffffff !important;
+}
+
+/* ===== JOURNEY (/journey/): CTA FINALE FULL-BLEED + BOTTONE NAVY ===== */
+.jny-page .jny-final-cta {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 48px 0 0 !important;
+  padding: 84px max(24px, calc((100vw - 1160px) / 2)) !important;
+  border-radius: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
+  background: #f6f9fd !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+.jny-page .jny-final-cta .button,
+.jny-page .jny-final-cta .button.dark,
+.jny-page .jny-final-cta a.button {
+  background: #0b1f4b !important;
+  border-color: #0b1f4b !important;
+  color: #ffffff !important;
+}
+
+.jny-page .jny-final-cta .button:hover,
+.jny-page .jny-final-cta .button.dark:hover,
+.jny-page .jny-final-cta a.button:hover {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 900px) {
+  .jny-page .jny-final-cta {
+    padding: 56px 24px !important;
+  }
+}
+
+/* ===== JOURNEY (/journey/): HERO NAVY FULL-BLEED + HIGHLIGHT AZZURRO + BOTTONI BIANCO & NAVY ===== */
+.jny-page .jny-hero {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 120px max(24px, calc((100vw - 1160px) / 2)) 84px !important;
+  border-radius: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-top: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+  background: #0b1f4b !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.jny-page .jny-hero h1 {
+  color: #ffffff !important;
+}
+
+.jny-page .jny-hero h1 span {
+  color: #60a5fa !important;
+  text-decoration: none !important;
+  text-underline-offset: 0 !important;
+}
+
+.jny-page .jny-hero-actions .button:first-child,
+.jny-page .jny-hero-actions a.button:first-child {
+  background: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+.jny-page .jny-hero-actions .button:first-child:hover,
+.jny-page .jny-hero-actions a.button:first-child:hover {
+  background: #f2f6ff !important;
+  border-color: #f2f6ff !important;
+  color: #0b1f4b !important;
+}
+
+.jny-page .jny-hero-actions .button:nth-child(2),
+.jny-page .jny-hero-actions a.button:nth-child(2),
+.jny-page .jny-hero-actions .jny-btn-ghost {
+  background: #0b1f4b !important;
+  border: 1px solid rgba(255, 255, 255, 0.36) !important;
+  color: #ffffff !important;
+}
+
+.jny-page .jny-hero-actions .button:nth-child(2):hover,
+.jny-page .jny-hero-actions a.button:nth-child(2):hover,
+.jny-page .jny-hero-actions .jny-btn-ghost:hover {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 900px) {
+  .jny-page .jny-hero {
+    padding: 104px 24px 56px !important;
+  }
+}
+
+/* ===== JOURNEY (/journey/): ETICHETTE IN CARD BIANCA COBALTO NON-MAIUSC + 3 LINEE SEPARATE SUI BLOCCHI ===== */
+.jny-page .jny-pill,
+.jny-page .jny-eyebrow,
+.jny-page .p-faq .p-eyebrow,
+.jny-page [class*="eyebrow"],
+.jny-page [class*="pill"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  border-radius: 12px !important;
+  padding: 6px 14px !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08) !important;
+}
+
+.jny-page .jny-hero-metrics {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 28px !important;
+  border-top: 0 !important;
+  padding-top: 0 !important;
+  margin-top: 28px !important;
+}
+
+.jny-page .jny-hero-metrics > div {
+  position: relative !important;
+  padding-top: 14px !important;
+}
+
+.jny-page .jny-hero-metrics > div::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 1px !important;
+  background: rgba(255, 255, 255, 0.28) !important;
+}
+
+@media (max-width: 900px) {
+  .jny-page .jny-hero-metrics {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+}
+
+
+
+
+
+/* ===== JOURNEY (/journey/): RIMOZIONE CARD INTORNO A AMBITO 01..03 E AL LINK SOTTO ===== */
+.jny-page .jny-pillars-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 32px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+.jny-page .jny-pillar-card {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.jny-page .jny-pillar-top {
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 10px !important;
+  color: #0047ab !important;
+}
+
+.jny-page .jny-pillar-tag {
+  display: inline-block !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  color: #0047ab !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+}
+
+.jny-page .jny-text-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  color: #0047ab !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+.jny-page .jny-text-link:hover {
+  text-decoration: underline !important;
+}
+
+@media (max-width: 900px) {
+  .jny-page .jny-pillars-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+}
+
+/* ===== JOURNEY (/journey/): RIMOZIONE DEFINITIVA PILLOLE/CARD SU AMBITO 01..03 E LINK SOTTO ===== */
+.jny-page .jny-pillars-grid,
+.jny-page .jny-pillar-card,
+.jny-page .jny-pillar-top,
+.jny-page .jny-pillar-top > *,
+.jny-page .jny-pillar-tag,
+.jny-page .jny-pillar-card [class*="pill"],
+.jny-page .jny-pillar-card [class*="tag"],
+.jny-page .jny-pillar-card [class*="badge"],
+.jny-page .jny-pillar-card [class*="eyebrow"],
+.jny-page .jny-text-link,
+.jny-page a.jny-text-link {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.jny-page .jny-pillar-top {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-bottom: 4px !important;
+}
+
+.jny-page .jny-text-link,
+.jny-page a.jny-text-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin-top: 24px !important;
+  color: #0047ab !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+.jny-page .jny-text-link:hover,
+.jny-page a.jny-text-link:hover {
+  text-decoration: underline !important;
+}
+
+/* ===== JOURNEY (/journey/): RIMOZIONE RIQUADRO ANCHE SUL CONTENITORE PADRE DEL LINK ===== */
+.jny-page .jny-pillars-cta,
+.jny-page .jny-pillars-footer,
+.jny-page .jny-pillars-actions,
+.jny-page .jny-method > div:last-child,
+.jny-page section:has(.jny-text-link) > div:last-child,
+.jny-page .jny-text-link,
+.jny-page .jny-text-link * {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+/* ===== JOURNEY (/journey/): ESATTAMENTE 3 CARD, UNA PER CIASCUN BLOCCO AMBITO 01..03 ===== */
+.jny-page .jny-pillars-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+.jny-page .jny-pillar-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-radius: 20px !important;
+  padding: 28px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  box-shadow: 0 10px 28px rgba(11, 31, 75, 0.05) !important;
+}
+
+.jny-page .jny-pillar-card > *,
+.jny-page .jny-pillar-top,
+.jny-page .jny-pillar-top > *,
+.jny-page .jny-pillar-tag {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.jny-page .jny-pillar-top {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  color: #0047ab !important;
+}
+
+.jny-page .jny-pillar-tag {
+  color: #0047ab !important;
+  font-size: 0.78rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.06em !important;
+}
+
+@media (max-width: 900px) {
+  .jny-page .jny-pillars-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== JOURNEY (/journey/): SEZIONE "COME FUNZIONA IL PERCORSO NERVA" STILE /consulting ===== */
+.jny-page .jny-roadmap {
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 72px 24px !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.14) !important;
+}
+
+.jny-page .jny-roadmap-head {
+  max-width: 780px !important;
+  margin: 0 auto 36px auto !important;
+  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.jny-page .jny-roadmap-head .jny-eyebrow {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-bottom: 16px !important;
+}
+
+.jny-page .jny-roadmap-head h2 {
+  text-align: center !important;
+  margin: 0 auto 14px auto !important;
+  color: #0b1f4b !important;
+}
+
+.jny-page .jny-roadmap-head p:last-child {
+  text-align: center !important;
+  margin: 0 auto !important;
+  max-width: 640px !important;
+  color: #0b1f4b !important;
+  opacity: 0.78 !important;
+}
+
+.jny-page .jny-tabs {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  margin: 0 auto 28px auto !important;
+  width: 100% !important;
+}
+
+.jny-page .jny-tab {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  width: 100% !important;
+  padding: 14px 18px !important;
+  border-radius: 16px !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  font-size: 0.92rem !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.04) !important;
+}
+
+.jny-page .jny-tab .jny-tab-num {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  border-radius: 999px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 0.78rem !important;
+  font-weight: 800 !important;
+  background: rgba(0, 71, 171, 0.1) !important;
+  color: #0047ab !important;
+}
+
+.jny-page .jny-tab.is-active {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+  box-shadow: 0 12px 26px rgba(0, 71, 171, 0.22) !important;
+}
+
+.jny-page .jny-tab.is-active .jny-tab-num {
+  background: #ffffff !important;
+  color: #0047ab !important;
+}
+
+.jny-page .jny-stage-panel {
+  max-width: 960px !important;
+  margin: 0 auto !important;
+  background: linear-gradient(145deg, #ffffff 0%, #f3f7fd 100%) !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-radius: 24px !important;
+  padding: 36px !important;
+  box-shadow: 0 16px 38px rgba(11, 31, 75, 0.05) !important;
+}
+
+@media (max-width: 960px) {
+  .jny-page .jny-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .jny-page .jny-tabs {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== JOURNEY (/journey/): FRECCE LATERALI E PALLINI DI AVANZAMENTO ===== */
+.jny-page .jny-step-carousel {
+  display: grid !important;
+  grid-template-columns: 44px minmax(0, 1fr) 44px !important;
+  align-items: center !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+.jny-page .jny-step-arrow {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 1.4rem !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  box-shadow: 0 6px 18px rgba(11, 31, 75, 0.06) !important;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
+
+.jny-page .jny-step-arrow:hover {
+  background: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+.jny-page .jny-step-dots {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin-top: 22px !important;
+  width: 100% !important;
+}
+
+.jny-page .jny-step-dot {
+  width: 9px !important;
+  height: 9px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: rgba(11, 31, 75, 0.25) !important;
+  cursor: pointer !important;
+  transition: width 0.22s ease, background-color 0.22s ease !important;
+}
+
+.jny-page .jny-step-dot.is-active {
+  width: 24px !important;
+  background: #0b1f4b !important;
+}
+
+@media (max-width: 768px) {
+  .jny-page .jny-step-carousel {
+    grid-template-columns: 36px minmax(0, 1fr) 36px !important;
+    gap: 8px !important;
+  }
+
+  .jny-page .jny-step-arrow {
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 1.2rem !important;
+  }
+}
+
+/* ===== BOTTONI: "PROVA ORA" NAVY + "VEDI I PIANI" BIANCO ===== */
+a[href="https://app.avren.it/login"].button,
+a[href="https://app.avren.it/login"].btn,
+.jny-page a[href="https://app.avren.it/login"],
+.hiw-page a[href="https://app.avren.it/login"] {
+  background: #0b1f4b !important;
+  background-color: #0b1f4b !important;
+  border-color: #0b1f4b !important;
+  color: #ffffff !important;
+}
+
+a[href="https://app.avren.it/login"].button:hover,
+a[href="https://app.avren.it/login"].btn:hover,
+.jny-page a[href="https://app.avren.it/login"]:hover,
+.hiw-page a[href="https://app.avren.it/login"]:hover {
+  background: #0047ab !important;
+  background-color: #0047ab !important;
+  border-color: #0047ab !important;
+  color: #ffffff !important;
+}
+
+a[href*="/pricing"].button,
+a[href*="/pricing"].btn,
+.jny-page a[href*="/pricing"],
+.hiw-page a[href*="/pricing"] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+a[href*="/pricing"].button:hover,
+a[href*="/pricing"].btn:hover,
+.jny-page a[href*="/pricing"]:hover,
+.hiw-page a[href*="/pricing"]:hover {
+  background: #f2f6ff !important;
+  background-color: #f2f6ff !important;
+  border-color: #ffffff !important;
+  color: #0b1f4b !important;
+}
+
+/* ===== JOURNEY (/journey/): CENTRATURA METODO & DIFFERENZA + COLORI ETICHETTE ===== */
+.jny-page .jny-method-head,
+.jny-page .jny-method-head > *,
+.jny-page .jny-method > .jny-eyebrow,
+.jny-page .jny-method > h2,
+.jny-page .jny-method > p,
+.jny-page .jny-compare-head,
+.jny-page .jny-compare-head > *,
+.jny-page .jny-compare > .jny-eyebrow,
+.jny-page .jny-compare > h2,
+.jny-page .jny-compare > .jny-compare-sub,
+.jny-page .jny-compare > p {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.jny-page .jny-method-head,
+.jny-page .jny-compare-head {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  max-width: 780px !important;
+  margin-bottom: 36px !important;
+}
+
+.jny-page .jny-method-head p,
+.jny-page .jny-compare-sub,
+.jny-page .jny-compare > p {
+  max-width: 680px !important;
+}
+
+/* "Percorso Nerva" in navy */
+.jny-page .jny-table-head h3.is-nerva {
+  color: #0b1f4b !important;
+}
+
+/* "Costo d’ingresso e tempi", "Dati e contesto", "Personalizzazione", "Copertura operativa" in cobalto */
+.jny-page .jny-crit,
+.jny-page .jny-table-row > div:first-child,
+.jny-page .jny-row > div:first-child,
+.jny-page .jny-compare [class*="crit"],
+.jny-page .jny-compare [class*="label"] {
+  color: #0047ab !important;
+}
+
+/* ===== JOURNEY (/journey/): CENTRATURA ORIZZONTALE "IL NOSTRO METODO" E "LA DIFFERENZA" ===== */
+.jny-page .jny-method,
+.jny-page .jny-method-head,
+.jny-page .jny-method-head > *,
+.jny-page .jny-method > .jny-eyebrow,
+.jny-page .jny-method > h2,
+.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p),
+.jny-page .jny-compare,
+.jny-page .jny-compare-head,
+.jny-page .jny-compare-head > *,
+.jny-page .jny-compare > .jny-eyebrow,
+.jny-page .jny-compare > h2,
+.jny-page .jny-compare > .jny-compare-sub,
+.jny-page .jny-compare > p:not(.jny-table *) {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.jny-page .jny-method,
+.jny-page .jny-method-head,
+.jny-page .jny-compare-head {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p),
+.jny-page .jny-method-head p,
+.jny-page .jny-compare-sub,
+.jny-page .jny-compare > p:not(.jny-table *) {
+  max-width: 720px !important;
+}
+
+/* ===== JOURNEY (/journey/): ALLINEAMENTO CENTRALE BLOCCO "IL NOSTRO METODO" ===== */
+.jny-page .jny-method-head,
+.jny-page .jny-method > .jny-eyebrow,
+.jny-page .jny-method > h2,
+.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
+  text-align: center !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.jny-page .jny-method-head h2,
+.jny-page .jny-method-head p,
+.jny-page .jny-method > h2,
+.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  max-width: 720px !important;
+}
+
+/* ===== JOURNEY (/journey/): CENTRATURA ORIZZONTALE BLOCCO "IL NOSTRO METODO" ===== */
+.jny-page .jny-method-head,
+.jny-page .jny-method > .jny-eyebrow,
+.jny-page .jny-method > h2,
+.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
+  text-align: center !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.jny-page .jny-method-head h2,
+.jny-page .jny-method-head p,
+.jny-page .jny-method > h2,
+.jny-page .jny-method > p:not(.jny-text-link):not(.jny-pillar-card p) {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  max-width: 720px !important;
+}
+
+/* ===== FORCE CENTRATURA "IL NOSTRO METODO" SU /journey ===== */
+main.jny-page .jny-method,
+main.jny-page .jny-method > div:first-child,
+main.jny-page .jny-method-head,
+main.jny-page [class*="method-head"],
+main.jny-page [class*="method"] > header {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  width: 100% !important;
+  max-width: 820px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+main.jny-page .jny-method h2,
+main.jny-page .jny-method-head h2,
+main.jny-page [class*="method"] h2,
+main.jny-page .jny-method > div:first-child > p,
+main.jny-page .jny-method-head > p,
+main.jny-page [class*="method-head"] > p {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  max-width: 720px !important;
+}
+
+/* ===== CENTRATURA REALE BLOCCO "IL NOSTRO METODO" (.jny-thesis / .jny-thesis-head) ===== */
+.jny-page .jny-thesis-head {
+  max-width: 780px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-bottom: 40px !important;
+  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.jny-page .jny-thesis-head > *,
+.jny-page .jny-thesis-head .jny-eyebrow,
+.jny-page .jny-thesis-head h2,
+.jny-page .jny-thesis-head p {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.jny-page .jny-thesis-head p:last-child {
+  max-width: 720px !important;
+}
+
+/* ===== JOURNEY (/journey/): TABELLA ALLINEATA A SINISTRA + "PERCORSO NERVA" IN COBALTO ===== */
+.jny-page .jny-table,
+.jny-page .jny-table-head,
+.jny-page .jny-table-row,
+.jny-page .jny-table-head > *,
+.jny-page .jny-table-row > * {
+  text-align: left !important;
+  justify-items: start !important;
+}
+
+.jny-page .jny-table-head h3.is-nerva {
+  color: #0047ab !important;
+}
+
+/* ===== FIX INTESTAZIONE TABELLA /journey (: 4 COLONNE AFFIANCATE + "PERCORSO NERVA" COBALTO) ===== */
+.jny-page .jny-table {
+  display: block !important;
+  width: 100% !important;
+  overflow: hidden !important;
+}
+
+.jny-page .jny-table-head,
+.jny-page .jny-table-row {
+  display: grid !important;
+  grid-template-columns: minmax(170px, 0.9fr) repeat(3, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  align-items: center !important;
+  text-align: left !important;
+}
+
+.jny-page .jny-table-head > *,
+.jny-page .jny-table-row > * {
+  min-width: 0 !important;
+  width: auto !important;
+  margin: 0 !important;
+  text-align: left !important;
+  justify-self: start !important;
+}
+
+.jny-page .jny-table-head h3 {
+  margin: 0 !important;
+  font-weight: 700 !important;
+}
+
+.jny-page .jny-table-head h3.is-nerva {
+  color: #0047ab !important;
+}
+
+@media (max-width: 900px) {
+  .jny-page .jny-table-head,
+  .jny-page .jny-table-row {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
   }
 }
