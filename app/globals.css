@@ -10715,8 +10715,8 @@ main.acc-page {
   color: #ffffff;
   padding: 84px 24px;
   box-sizing: border-box;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 0 !important;
+  border-bottom: 0 !important;
 }
 
 .car-page .car-life-inner {
@@ -10854,8 +10854,8 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
   -webkit-backdrop-filter: blur(20px) saturate(135%) !important;
   color: #0b1f4b !important;
   padding: 84px 24px !important;
-  border-top: 1px solid rgba(0, 71, 171, 0.18) !important;
-  border-bottom: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
 }
 
 .car-page .car-life-inner {
@@ -11012,8 +11012,8 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
   -webkit-backdrop-filter: blur(18px) saturate(130%) !important;
   color: #0b1f4b !important;
   padding: 84px 24px !important;
-  border-top: 1px solid rgba(0, 71, 171, 0.16) !important;
-  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
 }
 
 .car-page .car-life-inner .car-life-pill {
@@ -11055,16 +11055,10 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
 
 
 
-/* ===== CAREERS: LINEA DI SEPARAZIONE CONTENUTA (MAX 1120PX) TRA "DENTRO NERVA" E "BENEFIT AZIENDALI" ===== */
-.car-page .car-life-band {
-  border-bottom: 0 !important;
-}
 
-.car-page .car-benefits {
-  border-top: 0 !important;
-}
-
+/* ===== CAREERS: LINEA DI SEPARAZIONE CONTENUTA (MAX 1120PX) ===== */
 .car-page .car-section-divider {
+  display: block !important;
   width: calc(100% - 48px) !important;
   max-width: 1120px !important;
   height: 1px !important;

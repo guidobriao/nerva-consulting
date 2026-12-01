@@ -324,7 +324,7 @@ export default function CareersPage() {
           </Link>
         </div>
       </section>
-      
+
       <div className="car-section-divider" aria-hidden="true" />
       <section className="car-benefits">
         <p className="car-eyebrow">Benefit aziendali</p>
@@ -369,6 +369,8 @@ export default function CareersPage() {
         </div>
       </section>
 
+      
+      <div className="car-section-divider" aria-hidden="true" />
       <section className="car-life-band">
         <div className="car-life-inner">
           <span className="car-life-pill">Dentro Nerva</span>
