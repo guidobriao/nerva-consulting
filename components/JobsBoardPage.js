@@ -3,76 +3,597 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Logo } from './Header';
+import { useSite } from './SiteProvider';
 
-const sharedRoleDetails = {
-  badges: ['FULL TIME', 'FULLY REMOTE'],
-  compensation: '€32,000 – €42,000 gross annual salary, based on experience',
-  companyDescription:
-    'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
-  whoWeAreLookingFor:
-    'We are looking for someone with strong analytical and organizational skills, able to bridge business, clients and the technical team in building AI and software products. The role works closely with management, contributing to operational project management, requirements definition and delivery coordination.',
-  requirements: [
-    "Bachelor's degree in Engineering, Economics, Communication or related fields",
-    '1–3 years of experience in Business Analysis, Business Development, Project Management, Communication or consulting',
-    'Excellent organizational and problem-solving skills',
-    'Excellent written and verbal communication skills',
-    'Good command of English',
-    'Interest in AI, software and digital transformation',
-    'Strong proficiency in Excel / Google Sheets',
-    'Ability to analyze processes and translate business needs into functional requirements',
-    'Autonomy in managing priorities and strong results orientation'
+const BASE_COMPANY_INFO = {
+  en: {
+    companyDescription:
+      'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
+    niceToHave: [
+      'Knowledge of SQL and/or Python',
+      'Experience with project management tools (Jira, Notion, Asana or similar)',
+      'Experience in startups, software houses or consulting firms',
+      'Familiarity with generative AI tools and automations',
+      'Interest in Data & AI applied to business'
+    ],
+    whatWeOffer: [
+      'Opportunity to work on real AI projects with real clients',
+      'Dynamic, high-responsibility environment',
+      'Direct collaboration with management and the technical team',
+      'Strong autonomy and professional growth opportunities',
+      'Hybrid / remote work'
+    ]
+  },
+  it: {
+    companyDescription:
+      'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
+    niceToHave: [
+      'Conoscenza di SQL e/o Python',
+      'Esperienza con strumenti di project management (Jira, Notion, Asana o simili)',
+      'Esperienza in startup, software house o società di consulenza',
+      'Familiarità con strumenti di AI generativa e automazioni',
+      'Interesse per Data & AI applicati al business'
+    ],
+    whatWeOffer: [
+      'Opportunità di lavorare su progetti AI reali con clienti reali',
+      'Ambiente dinamico e ad alta responsabilità',
+      'Collaborazione diretta con management e team tecnico',
+      'Forte autonomia e concrete opportunità di crescita professionale',
+      'Modalità hybrid / remote'
+    ]
+  },
+  pt: {
+    companyDescription:
+      'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
+    niceToHave: [
+      'Conhecimentos de SQL e/ou Python',
+      'Experiência com ferramentas de gestão de projetos (Jira, Notion, Asana ou semelhantes)',
+      'Experiência em startups, software houses ou consultoras',
+      'Familiaridade com ferramentas de IA generativa e automações',
+      'Interesse por Data & IA aplicados aos negócios'
+    ],
+    whatWeOffer: [
+      'Oportunidade de trabalhar em projetos reais de IA com clientes reais',
+      'Ambiente dinâmico e de elevada responsabilidade',
+      'Colaboração direta com a gestão e a equipa técnica',
+      'Forte autonomia e oportunidades de crescimento profissional',
+      'Trabalho hybrid / remote'
+    ]
+  }
+};
+
+const ROLES_DATA = {
+  en: [
+    {
+      id: 'business-developer',
+      title: 'Business Developer',
+      badges: ['Hybrid / remote'],
+      compensation: 'Uncapped performance bonus',
+      whoWeAreLookingFor:
+        'B2B Business Developer driving pipeline and closing deals; 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+      requirements: [
+        "Bachelor's degree in Business, Economics, Engineering, Communication or related fields",
+        '1–3 years of experience in Business Development, B2B Sales, Account Management or consulting',
+        'Strong prospecting, negotiation and relationship-building skills with decision-makers',
+        'Consultative mindset focused on real business value and closing',
+        'Good command of English and fluent Italian',
+        'Interest in AI, fintech, software and digital transformation',
+        'Strong proficiency in Excel / Google Sheets and CRM tools',
+        'High ownership, accountability and results orientation'
+      ],
+      responsibilities: [
+        'Identifying, qualifying and opening new B2B opportunities across target SMEs and partners',
+        'Running discovery calls, product walkthroughs and commercial negotiations through closing',
+        'Tracking pipeline metrics, conversion rates and forecasts accurately in CRM and spreadsheets',
+        'Collaborating with product, marketing and leadership on positioning and market feedback',
+        'Building long-term relationships with strategic accounts and referral partners'
+      ]
+    },
+    {
+      id: 'software-engineer-intern',
+      title: 'Software Engineer Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Curricular or extracurricular internship',
+      whoWeAreLookingFor:
+        'We are looking for a curious, hands-on Software Engineer Intern eager to build real software and AI-powered workflows alongside engineering, data and product in a fast-moving environment.',
+      requirements: [
+        "Bachelor's or Master's degree (or final year) in Computer Science, Software Engineering, Data Science or related STEM fields",
+        'Solid programming fundamentals and familiarity with Python, TypeScript or modern web/backend stack',
+        'Comfort with Git, basic testing, debugging and structured problem-solving',
+        'Interest in AI applications, automations, data pipelines and product engineering',
+        'Good command of English and strong communication skills',
+        'High ownership, curiosity and drive to ship and iterate quickly'
+      ],
+      responsibilities: [
+        'Supporting design, implementation and iteration of software features, integrations and AI workflows',
+        'Writing clean, testable code and participating in code reviews and technical documentation',
+        'Collaborating daily with product, data and engineering teammates to turn real user needs into working solutions',
+        'Running experiments, evaluations, bug fixes and performance/reliability improvements',
+        'Helping build internal tools, automations and data/workflow pipelines'
+      ]
+    },
+    {
+      id: 'project-manager-intern',
+      title: 'Project Manager Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Curricular or extracurricular internship',
+      whoWeAreLookingFor:
+        'We are looking for a structured, detail-oriented Project Manager Intern able to support cross-functional delivery across product, engineering, operations and client onboarding in a fast-moving environment.',
+      requirements: [
+        "Bachelor's or Master's degree (or final year) in Engineering, Management, Economics or related fields",
+        'Strong organizational skills, attention to detail and structured problem-solving',
+        'Clear written and verbal communication skills',
+        'Good command of English',
+        'Interest in AI products, software delivery and operational workflows',
+        'Good proficiency in Excel / Google Sheets and task/project tracking tools',
+        'Proactive attitude and ability to coordinate across multiple stakeholders'
+      ],
+      responsibilities: [
+        'Supporting project planning, milestone tracking, dependencies and status reporting',
+        'Formalizing functional notes, meeting takeaways, action items and operational documentation',
+        'Coordinating day-to-day alignment between product, engineering, commercial and client teams',
+        'Helping monitor delivery timelines, risks and blockers and proposing practical fixes',
+        'Supporting data and workflow tracking in Google Sheets / Excel and project boards'
+      ]
+    },
+    {
+      id: 'business-communication-intern',
+      title: 'Business & Communication Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Curricular or extracurricular internship',
+      whoWeAreLookingFor:
+        'We are looking for a creative and analytical Business & Communication Intern who bridges business value, brand storytelling and structured communication across campaigns, content, decks and client materials.',
+      requirements: [
+        "Bachelor's or Master's degree (or final year) in Communication, Marketing, Economics, Humanities or related fields",
+        'Strong writing, editing and synthesis skills with high attention to clarity and tone',
+        'Interest in fintech, AI, B2B growth and modern digital communication',
+        'Good proficiency in Google Sheets / Excel, presentation tools and content workflows',
+        'Good command of English',
+        'Curiosity, adaptability and initiative in testing ideas and iterating quickly'
+      ],
+      responsibilities: [
+        'Drafting and refining commercial copy, value propositions, decks, reports and campaign assets',
+        'Supporting content planning, audience research and multi-channel communication initiatives',
+        'Collaborating with commercial, product and leadership teams to turn complex workflows into clear stories',
+        'Tracking content and campaign performance metrics and organizing editorial/commercial materials',
+        'Assisting with partner outreach materials, event preparation and internal communications'
+      ]
+    }
   ],
-  responsibilities: [
-    'Gathering and formalizing business requirements with clients and stakeholders',
-    'Writing functional, operational and communication documentation',
-    'Operational coordination between clients, communication and the development team',
-    'Project planning, monitoring and progress tracking',
-    'Support in defining estimates, quotes and project roadmaps',
-    'Analysis of business processes and identification of automation and AI opportunities',
-    'Preparing presentations, reports and client materials',
-    'Data analysis using Excel, Google Sheets and, when needed, SQL',
-    'Managing relationships with strategic clients and supporting delivery activities'
+
+  it: [
+    {
+      id: 'business-developer',
+      title: 'Business Developer',
+      badges: ['Hybrid / remote'],
+      compensation: 'Uncapped performance bonus',
+      whoWeAreLookingFor:
+        'Business Developer B2B per pipeline e chiusura deal; 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+      requirements: [
+        'Laurea in Economia, Management, Ingegneria, Comunicazione o ambiti affini',
+        '1–3 anni di esperienza in Business Development, vendita B2B, Account Management o consulenza',
+        'Ottime capacità di prospecting, negoziazione e relazione con i decisori',
+        'Approccio consulenziale orientato al valore concreto e alla chiusura del deal',
+        'Buona padronanza dell’inglese e fluente italiano',
+        'Interesse per AI, fintech, software e trasformazione digitale',
+        'Ottima padronanza di Excel / Google Sheets e strumenti CRM',
+        'Forte ownership, accountability e orientamento ai risultati'
+      ],
+      responsibilities: [
+        'Individuazione, qualificazione e apertura di nuove opportunità B2B su PMI e partner',
+        'Gestione di call conoscitive, presentazioni e trattative commerciali fino alla chiusura',
+        'Monitoraggio puntuale di pipeline, tassi di conversione e previsioni su CRM e fogli di calcolo',
+        'Collaborazione con prodotto, marketing e management su posizionamento e feedback di mercato',
+        'Sviluppo di relazioni durature con clienti strategici e partner commerciali'
+      ]
+    },
+    {
+      id: 'software-engineer-intern',
+      title: 'Software Engineer Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Tirocinio curriculare o extracurriculare',
+      whoWeAreLookingFor:
+        'Cerchiamo un Software Engineer Intern curioso e concreto, con voglia di scrivere codice reale e costruire funzionalità e workflow AI insieme ai team engineering, data e prodotto in un contesto ad alta velocità.',
+      requirements: [
+        'Laurea triennale, magistrale o ultimo anno in Informatica, Ingegneria Informatica, Data Science o discipline STEM affini',
+        'Solide basi di programmazione e familiarità con Python, TypeScript o stack web/backend moderni',
+        'Dimestichezza con Git, test, debugging e problem solving strutturato',
+        'Interesse per applicazioni AI, automazioni, data pipeline e ingegneria di prodotto',
+        'Buona padronanza dell’inglese e chiarezza comunicativa',
+        'Forte ownership, curiosità e voglia di rilasciare e iterare velocemente'
+      ],
+      responsibilities: [
+        'Supporto a progettazione, sviluppo e iterazione di funzionalità software, integrazioni e workflow AI',
+        'Scrittura di codice pulito e testabile, code review e documentazione tecnica',
+        'Collaborazione quotidiana con prodotto, data e engineering per trasformare esigenze reali in soluzioni operative',
+        'Supporto a sperimentazioni, evals, risoluzione bug e miglioramenti di qualità e prestazioni',
+        'Realizzazione di strumenti interni, automazioni e flussi dati/operativi'
+      ]
+    },
+    {
+      id: 'project-manager-intern',
+      title: 'Project Manager Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Tirocinio curriculare o extracurriculare',
+      whoWeAreLookingFor:
+        'Cerchiamo un Project Manager Intern ordinato, concreto e attento ai dettagli, capace di affiancare il coordinamento operativo tra prodotto, sviluppo, operations e onboarding in un contesto ad alta velocità.',
+      requirements: [
+        'Laurea triennale, magistrale o ultimo anno in Ingegneria Gestionale, Economia, Ingegneria o affini',
+        'Spiccate doti organizzative, precisione e metodo di problem solving',
+        'Chiarezza nella comunicazione scritta e verbale',
+        'Buona padronanza dell’inglese',
+        'Interesse per prodotti AI, sviluppo software e processi operativi',
+        'Buona dimestichezza con Excel / Google Sheets e strumenti di project tracking',
+        'Proattività e capacità di coordinare attività tra più interlocutori'
+      ],
+      responsibilities: [
+        'Supporto alla pianificazione di progetti, avanzamento milestone, dipendenze e stato lavori',
+        'Redazione di note operative, sintesi di riunioni, next step e documentazione di processo',
+        'Coordinamento quotidiano tra team di prodotto, sviluppo, commerciale e clienti',
+        'Monitoraggio di tempi, criticità e colli di bottiglia con proposte pratiche di sblocco',
+        'Aggiornamento di report, tracciamenti su Google Sheets / Excel e board di progetto'
+      ]
+    },
+    {
+      id: 'business-communication-intern',
+      title: 'Business & Communication Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Tirocinio curriculare o extracurriculare',
+      whoWeAreLookingFor:
+        'Cerchiamo un Business & Communication Intern con sensibilità commerciale e forte cura per la scrittura, capace di collegare valore di business, comunicazione e materiali per clienti e campagne.',
+      requirements: [
+        'Laurea triennale, magistrale o ultimo anno in Comunicazione, Marketing, Economia, Scienze Umane o affini',
+        'Ottima capacidade di scrittura, sintesi e cura del tono di voce',
+        'Interesse per fintech, AI, crescita B2B e comunicazione digitale',
+        'Buona conoscenza di Google Sheets / Excel, strumenti di presentazione e flussi editoriali',
+        'Buona padronanza dell’inglese',
+        'Curiosità, spirito d’iniziativa e voglia di testare e migliorare velocemente'
+      ],
+      responsibilities: [
+        'Redazione e revisione di copy commerciali, presentazioni, report e materiali di supporto alle vendite',
+        'Supporto alla pianificazione editoriale, analisi target e attività di comunicação multicanale',
+        'Collaborazione con commerciale, prodotto e management per rendere chiari processi e funzionalità',
+        'Tracciamento dei principali riscontri su contenuti e campagne e riordino degli asset',
+        'Supporto a materiali per partner, eventi e iniziative di comunicazione interna'
+      ]
+    }
   ],
-  niceToHave: [
-    'Knowledge of SQL and/or Python',
-    'Experience with project management tools (Jira, Notion, Asana or similar)',
-    'Experience in startups, software houses or consulting firms',
-    'Familiarity with generative AI tools and automations',
-    'Interest in Data & AI applied to business'
-  ],
-  whatWeOffer: [
-    'Opportunity to work on real AI projects with real clients',
-    'Dynamic, high-responsibility environment',
-    'Direct collaboration with management and the technical team',
-    'Strong autonomy and professional growth opportunities',
-    'Fully remote work'
+
+  pt: [
+    {
+      id: 'business-developer',
+      title: 'Business Developer',
+      badges: ['Hybrid / remote'],
+      compensation: 'Uncapped performance bonus',
+      whoWeAreLookingFor:
+        'Business Developer B2B para pipeline e fecho; 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+      requirements: [
+        'Licenciatura em Gestão, Economia, Engenharia, Comunicação ou áreas afins',
+        '1–3 anos de experiência em Business Development, vendas B2B, Account Management ou consultoria',
+        'Fortes capacidades de prospeção, negociação e construção de relações com decisores',
+        'Abordagem consultiva orientada ao valor real e ao fecho de negócios',
+        'Bom domínio de inglês e fluente em italiano',
+        'Interesse por IA, fintech, software e transformação digital',
+        'Forte domínio de Excel / Google Sheets e ferramentas de CRM',
+        'Elevada ownership, accountability e foco em resultados'
+      ],
+      responsibilities: [
+        'Identificação, qualificação e abertura de novas oportunidades B2B junto de PME e parceiros',
+        'Condução de chamadas de descoberta, apresentações e negociações comerciais até ao fecho',
+        'Acompanhamento rigoroso de métricas de pipeline, conversão e previsões em CRM e folhas de cálculo',
+        'Colaboração com produto, marketing e gestão no posicionamento e feedback do mercado',
+        'Desenvolvimento de relações contínuas com contas estratégicas e parceiros comerciais'
+      ]
+    },
+    {
+      id: 'software-engineer-intern',
+      title: 'Software Engineer Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Estágio curricular ou extracurricular',
+      whoWeAreLookingFor:
+        'Procuramos um Software Engineer Intern curioso e prático, com vontade de escrever código real e construir funcionalidades e fluxos de IA com as equipas de engenharia, dados e produto num ritmo dinâmico.',
+      requirements: [
+        'Licenciatura, mestrado ou último ano em Engenharia Informática, Ciência de Computadores, Data Science ou áreas STEM afins',
+        'Bases sólidas de programação e familiaridade com Python, TypeScript ou stacks web/backend modernos',
+        'À vontade com Git, testes, debugging e resolução estruturada de problemas',
+        'Interesse por aplicações de IA, automações, data pipelines e engenharia de produto',
+        'Bom domínio de inglês e clareza na comunicação',
+        'Elevada ownership, curiosidade e vontade de entregar e iterar depressa'
+      ],
+      responsibilities: [
+        'Apoio ao desenho, desenvolvimento e iteração de funcionalidades de software, integrações e fluxos de IA',
+        'Escrita de código limpo e testável, code reviews e documentação técnica',
+        'Colaboração diária com produto, dados e engenharia para transformar necessidades reais em soluções práticas',
+        'Apoio a experiências, evals, correção de bugs e melhorias de qualidade e desempenho',
+        'Criação de ferramentas internas, automações e pipelines de dados/processos'
+      ]
+    },
+    {
+      id: 'project-manager-intern',
+      title: 'Project Manager Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Estágio curricular ou extracurricular',
+      whoWeAreLookingFor:
+        'Procuramos um Project Manager Intern organizado, prático e atento ao detalhe, capaz de apoiar a coordenação operacional entre produto, engenharia, operações e onboarding num ritmo dinâmico.',
+      requirements: [
+        'Licenciatura, mestrado ou último ano em Engenharia de Gestão, Economia, Engenharia ou áreas afins',
+        'Elevada capacidade de organização, rigor e resolução estruturada de problemas',
+        'Clareza na comunicação escrita e oral',
+        'Bom domínio de inglês',
+        'Interesse por produtos de IA, entrega de software e fluxos operacionais',
+        'Bom domínio de Excel / Google Sheets e ferramentas de acompanhamento de projetos',
+        'Proatividade e facilidade em coordenar equipas e prioridades'
+      ],
+      responsibilities: [
+        'Apoio ao planeamento de projetos, acompanhamento de marcos, dependências e estado das entregas',
+        'Formalização de notas operacionais, conclusões de reuniões, próximos passos e documentação',
+        'Coordenação diária entre equipas de produto, engenharia, comercial e clientes',
+        'Acompanhamento de prazos, riscos e bloqueios com propostas concretas de resolução',
+        'Atualização de reportes, registos em Google Sheets / Excel e quadros de projeto'
+      ]
+    },
+    {
+      id: 'business-communication-intern',
+      title: 'Business & Communication Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Estágio curricular ou extracurricular',
+      whoWeAreLookingFor:
+        'Procuramos um Business & Communication Intern com visão comercial e forte rigor na escrita, capaz de ligar proposta de valor, comunicação e materiais de apoio a clientes e campanhas.',
+      requirements: [
+        'Licenciatura, mestrado ou último ano em Comunicação, Marketing, Economia, Ciências Sociais ou áreas afins',
+        'Excelente capacidade de escrita, síntese e adaptação de tom',
+        'Interesse por fintech, IA, crescimento B2B e comunicação digital',
+        'Bom conhecimento de Google Sheets / Excel, ferramentas de apresentação e fluxos de conteúdo',
+        'Bom domínio de inglês',
+        'Curiosidade, iniciativa e vontade de testar e melhorar continuamente'
+      ],
+      responsibilities: [
+        'Redação e revisão de textos comerciais, apresentações, relatórios e materiais de apoio comercial',
+        'Apoio ao planeamento editorial, pesquisa de público e iniciativas de comunicação multicanal',
+        'Colaboração com equipas comercial, de produto e gestão para explicar fluxos e soluções de forma clara',
+        'Acompanhamento de indicadores de conteúdos e campanhas e organização de materiais',
+        'Apoio a materiais para parceiros, eventos e comunicação interna'
+      ]
+    }
   ]
 };
 
-const openPositions = [
-  {
-    id: 'business-developer',
-    title: 'Business Developer',
-    ...sharedRoleDetails
+const COPY = {
+  en: {
+    backToCareers: 'Back to Careers',
+    backToPositions: 'Back to Open Positions',
+    allPositions: '< ALL POSITIONS',
+    pill: 'Careers',
+    heroTitleBefore: 'Build the future of business finance ',
+    heroTitleAccent: 'with us',
+    sectionKicker: 'Open positions',
+    learnMore: 'LEARN MORE →',
+    tabOverview: 'Role Details',
+    tabApplication: 'Apply Now',
+    companyDescriptionHeading: 'Company description',
+    whoWeAreLookingForHeading: "Who we're looking for",
+    requirementsHeading: 'Requirements',
+    responsibilitiesHeading: 'Responsibilities',
+    niceToHaveHeading: 'Nice to have',
+    whatWeOfferHeading: 'What we offer',
+    applyForPosition: 'Apply for this position',
+    submittedTitle: 'Application submitted!',
+    submittedBodyBefore: 'Thank you ',
+    submittedBodyMiddle: ', we received your application for ',
+    submittedBodyEnd: '.',
+    backToOpenPositionsBtn: 'Back to Open Positions',
+    firstNameLabel: 'First name',
+    lastNameLabel: 'Last name',
+    emailLabel: 'Email',
+    cvLabel: 'Resume / CV',
+    uploadFileBtn: '📎 Upload File',
+    dragDropPlaceholder: 'or drag and drop here',
+    whyNervaLabel: 'Why would you like to join Nerva?',
+    typeHerePlaceholder: 'Type here...',
+    emailPlaceholder: 'hello@example.com...',
+    submitBtn: 'Submit Application ✈',
+    spontaneousTitle: 'Spontaneous Application',
+    spontaneousBadge: 'Hybrid / remote',
+    spontaneousOverviewHeading: 'Why send a spontaneous application?',
+    spontaneousOverviewLead:
+      'If you do not see an exact match among our current open roles but you care deeply about fintech, AI and high-ownership execution, we still want to hear from you.',
+    spontaneousValuesHeading: 'What we value',
+    spontaneousValues: [
+      { label: 'Ambition', text: 'We set high standards and push to build something meaningful.' },
+      { label: 'Pragmatism', text: 'We focus on practical execution, clear priorities and measurable outcomes.' },
+      { label: 'Efficiency', text: 'We keep processes light, direct and respectful of everyone’s time.' },
+      { label: 'Integrity', text: 'We communicate openly, own our decisions and act with honesty.' }
+    ],
+    spontaneousPrivacyNote:
+      'By submitting your application, you confirm that you have read Nerva’s candidate privacy notice.',
+    spontaneousApplyCta: 'Start spontaneous application',
+    autofillTitle: '✦ Autofill from resume',
+    autofillDesc: 'Upload your resume here to attach your CV file right away.',
+    autofillBtn: 'Upload file',
+    departmentLabel: 'Which area or team can you add the most value to?',
+    departmentPlaceholder: 'Select an area...',
+    departments: [
+      'Business & Sales',
+      'Product & Project Management',
+      'Communication & Marketing',
+      'Engineering & AI',
+      'Operations & Finance'
+    ],
+    workPreferenceLabel: 'Preferred working mode',
+    workPreferencePlaceholder: 'Hybrid / remote'
   },
-  {
-    id: 'project-manager-intern',
-    title: 'Project Manager Intern',
-    ...sharedRoleDetails
+
+  it: {
+    backToCareers: 'Torna a Lavora con noi',
+    backToPositions: 'Torna alle posizioni aperte',
+    allPositions: '< TUTTE LE POSIZIONI',
+    pill: 'Lavora con noi',
+    heroTitleBefore: 'Costruisci il futuro della finanza aziendale ',
+    heroTitleAccent: 'insieme a noi',
+    sectionKicker: 'Posizioni aperte',
+    learnMore: 'SCOPRI DI PIÙ →',
+    tabOverview: 'Dettagli del ruolo',
+    tabApplication: 'Candidati ora',
+    companyDescriptionHeading: "Descrizione dell'azienda",
+    whoWeAreLookingForHeading: 'Chi stiamo cercando',
+    requirementsHeading: 'Requisiti',
+    responsibilitiesHeading: 'Responsabilità',
+    niceToHaveHeading: 'Nice to have',
+    whatWeOfferHeading: 'Cosa offriamo',
+    applyForPosition: 'Candidati per questa posizione',
+    submittedTitle: 'Candidatura inviata!',
+    submittedBodyBefore: 'Grazie ',
+    submittedBodyMiddle: ', abbiamo ricevuto la tua candidatura per ',
+    submittedBodyEnd: '.',
+    backToOpenPositionsBtn: 'Torna alle posizioni aperte',
+    firstNameLabel: 'Nome',
+    lastNameLabel: 'Cognome',
+    emailLabel: 'Email',
+    cvLabel: 'Curriculum / CV',
+    uploadFileBtn: '📎 Carica file',
+    dragDropPlaceholder: 'oppure trascina qui il file',
+    whyNervaLabel: 'Perché vorresti entrare in Nerva?',
+    typeHerePlaceholder: 'Scrivi qui...',
+    emailPlaceholder: 'nome@esempio.it...',
+    submitBtn: 'Invia candidatura ✈',
+    spontaneousTitle: 'Candidatura spontanea',
+    spontaneousBadge: 'Hybrid / remote',
+    spontaneousOverviewHeading: 'Perché inviare una candidatura spontanea?',
+    spontaneousOverviewLead:
+      'Se tra le posizioni attualmente aperte non c’è ancora il ruolo esatto per te, ma ti appassionano fintech, AI e concretezza operativa, raccontaci chi sei.',
+    spontaneousValuesHeading: 'Cosa valorizziamo',
+    spontaneousValues: [
+      { label: 'Ambizione', text: 'Puntiamo in alto per costruire un prodotto e un’azienda con impatto reale.' },
+      { label: 'Pragmatismo', text: 'Andiamo al sodo con priorità chiare, fatti e risultati misurabili.' },
+      { label: 'Efficienza', text: 'Riduciamo burocrazia e passaggi superflui per concentrarci sul valore.' },
+      { label: 'Integrità', text: 'Lavoriamo con trasparenza, responsabilità e confronto diretto.' }
+    ],
+    spontaneousPrivacyNote:
+      'Inviando la candidatura dichiari di aver preso visione dell’informativa privacy per i candidati di Nerva.',
+    spontaneousApplyCta: 'Compila la candidatura spontanea',
+    autofillTitle: '✦ Compila allegando il CV',
+    autofillDesc: 'Carica qui il tuo curriculum per allegarlo subito alla candidatura.',
+    autofillBtn: 'Carica file',
+    departmentLabel: 'In quale ambito ritieni di poter portare più valore?',
+    departmentPlaceholder: 'Seleziona un ambito...',
+    departments: [
+      'Business & Sales',
+      'Product & Project Management',
+      'Comunicazione & Marketing',
+      'Engineering & AI',
+      'Operations & Finance'
+    ],
+    workPreferenceLabel: 'Disponibilità / modalità preferita',
+    workPreferencePlaceholder: 'Hybrid / remote'
   },
-  {
-    id: 'business-communication-intern',
-    title: 'Business & Communication Intern',
-    ...sharedRoleDetails
+
+  pt: {
+    backToCareers: 'Voltar a Carreiras',
+    backToPositions: 'Voltar às vagas abertas',
+    allPositions: '< TODAS AS VAGAS',
+    pill: 'Carreiras',
+    heroTitleBefore: 'Constrói o futuro das finanças empresariais ',
+    heroTitleAccent: 'connosco',
+    sectionKicker: 'Vagas abertas',
+    learnMore: 'SABER MAIS →',
+    tabOverview: 'Detalhes da função',
+    tabApplication: 'Candidatar-me agora',
+    companyDescriptionHeading: 'Descrição da empresa',
+    whoWeAreLookingForHeading: 'Quem procuramos',
+    requirementsHeading: 'Requisitos',
+    responsibilitiesHeading: 'Responsabilidades',
+    niceToHaveHeading: 'Valorizado',
+    whatWeOfferHeading: 'O que oferecemos',
+    applyForPosition: 'Candidatar-me a esta vaga',
+    submittedTitle: 'Candidatura enviada!',
+    submittedBodyBefore: 'Obrigado ',
+    submittedBodyMiddle: ', recebemos a tua candidatura para ',
+    submittedBodyEnd: '.',
+    backToOpenPositionsBtn: 'Voltar às vagas abertas',
+    firstNameLabel: 'Nome próprio',
+    lastNameLabel: 'Apelido',
+    emailLabel: 'Email',
+    cvLabel: 'Currículo / CV',
+    uploadFileBtn: '📎 Carregar ficheiro',
+    dragDropPlaceholder: 'ou arrasta o ficheiro para aqui',
+    whyNervaLabel: 'Porque gostarias de entrar na Nerva?',
+    typeHerePlaceholder: 'Escreve aqui...',
+    emailPlaceholder: 'nome@exemplo.pt...',
+    submitBtn: 'Enviar candidatura ✈',
+    spontaneousTitle: 'Candidatura espontânea',
+    spontaneousBadge: 'Hybrid / remote',
+    spontaneousOverviewHeading: 'Por que enviar uma candidatura espontânea?',
+    spontaneousOverviewLead:
+      'Se ainda não vês uma vaga exata para o teu perfil entre as posições abertas, mas tens entusiasmo por fintech, IA e execução prática, fala connosco.',
+    spontaneousValuesHeading: 'O que valorizamos',
+    spontaneousValues: [
+      { label: 'Ambição', text: 'Definimos metas exigentes para construir algo com impacto real.' },
+      { label: 'Pragmatismo', text: 'Focamo-nos em execução concreta, prioridades claras e resultados.' },
+      { label: 'Eficiência', text: 'Mantemos processos leves, diretos e respeitadores do tempo de todos.' },
+      { label: 'Integridade', text: 'Trabalhamos com transparência, responsabilidade e franqueza.' }
+    ],
+    spontaneousPrivacyNote:
+      'Ao submeter a candidatura, confirmas que tomaste conhecimento da política de privacidade para candidatos da Nerva.',
+    spontaneousApplyCta: 'Preencher candidatura espontânea',
+    autofillTitle: '✦ Anexar currículo',
+    autofillDesc: 'Carrega aqui o teu CV para o anexares de imediato à candidatura.',
+    autofillBtn: 'Carregar ficheiro',
+    departmentLabel: 'Em que área ou equipa podes acrescentar mais valor?',
+    departmentPlaceholder: 'Seleciona uma área...',
+    departments: [
+      'Business & Sales',
+      'Product & Project Management',
+      'Comunicação & Marketing',
+      'Engineering & AI',
+      'Operations & Finance'
+    ],
+    workPreferenceLabel: 'Preferência de regime',
+    workPreferencePlaceholder: 'Hybrid / remote'
   }
-];
+};
+
+function getRolesForLang(lang) {
+  const activeLang = COPY[lang] ? lang : 'en';
+  const companyInfo = BASE_COMPANY_INFO[activeLang];
+  return ROLES_DATA[activeLang].map((role) => ({
+    ...role,
+    companyDescription: companyInfo.companyDescription,
+    niceToHave: companyInfo.niceToHave,
+    whatWeOffer: companyInfo.whatWeOffer
+  }));
+}
+
+function resolveMatchedRole(rawRole, rolesList) {
+  const normalized = (rawRole || '').trim().toLowerCase();
+  if (!normalized) return null;
+
+  const byId = rolesList.find((r) => r.id.toLowerCase() === normalized);
+  if (byId) return byId;
+
+  const byTitle = rolesList.find((r) => r.title.toLowerCase() === normalized);
+  if (byTitle) return byTitle;
+
+  const matchedIndex = ['en', 'it', 'pt'].reduce((foundIdx, code) => {
+    if (foundIdx >= 0) return foundIdx;
+    const idx = ROLES_DATA[code].findIndex(
+      (r) => r.id.toLowerCase() === normalized || r.title.toLowerCase() === normalized
+    );
+    return idx;
+  }, -1);
+
+  return matchedIndex >= 0 ? rolesList[matchedIndex] : null;
+}
 
 export function OpenPositionsPage() {
+  const { lang } = useSite();
+  const d = COPY[lang] || COPY.en;
+  const openPositions = getRolesForLang(lang);
+
   return (
     <main className="jb-page">
       <div className="jb-container">
         <div className="jb-top-nav">
-          <Link href="/careers/" className="jb-back" aria-label="Torna a Lavora con noi">←</Link>
+          <Link href="/careers/" className="jb-back" aria-label={d.backToCareers}>←</Link>
           <div className="jb-logo">
             <Logo />
           </div>
@@ -80,19 +601,19 @@ export function OpenPositionsPage() {
         </div>
 
         <div className="jb-hero-block">
-          <span className="jb-careers-pill">CAREERS</span>
+          <span className="jb-careers-pill">{d.pill}</span>
           <h1 className="jb-hero-title">
-            Build the future of business finance <span>with us</span>
+            {d.heroTitleBefore}<span>{d.heroTitleAccent}</span>
           </h1>
         </div>
 
-        <p className="jb-section-kicker">OPEN POSITIONS</p>
+        <p className="jb-section-kicker">{d.sectionKicker}</p>
 
         <div className="jb-olivia-list">
           {openPositions.map((job) => (
             <Link
               key={job.id}
-              href={`/spontaneous-application/?role=${encodeURIComponent(job.title)}`}
+              href={`/spontaneous-application/?role=${encodeURIComponent(job.id)}`}
               className="jb-olivia-card"
             >
               <div className="jb-olivia-card-top">
@@ -101,7 +622,7 @@ export function OpenPositionsPage() {
                     <span className="jb-badge" key={b}>{b}</span>
                   ))}
                 </div>
-                <span className="jb-learn-more">LEARN MORE →</span>
+                <span className="jb-learn-more">{d.learnMore}</span>
               </div>
               <h2>{job.title}</h2>
               <p className="jb-olivia-comp">{job.compensation}</p>
@@ -114,9 +635,15 @@ export function OpenPositionsPage() {
 }
 
 export function SpontaneousApplicationPage({ searchParams = {} }) {
-  const matchedJob =
-    openPositions.find((p) => p.title.toLowerCase() === (searchParams.role || '').toLowerCase()) ||
-    openPositions[0];
+  const { lang } = useSite();
+  const d = COPY[lang] || COPY.en;
+  const openPositions = getRolesForLang(lang);
+
+  const isSpontaneousMode =
+    searchParams.mode === 'spontaneous' || !(searchParams.role || '').trim();
+  const matchedRole = isSpontaneousMode
+    ? null
+    : resolveMatchedRole(searchParams.role, openPositions);
 
   const [tab, setTab] = useState('overview');
   const [submitted, setSubmitted] = useState(false);
@@ -125,7 +652,9 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
     cognome: '',
     email: '',
     cvName: '',
-    whyNerva: ''
+    whyNerva: '',
+    department: '',
+    workMode: d.workPreferencePlaceholder
   });
 
   function handleSubmit(e) {
@@ -134,12 +663,16 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
     setSubmitted(true);
   }
 
+  const pageHeading = matchedRole ? matchedRole.title : d.spontaneousTitle;
+  const pageBadges = matchedRole ? matchedRole.badges : [d.spontaneousBadge];
+  const pageCompensation = matchedRole ? matchedRole.compensation : '';
+
   return (
     <main className="jb-page">
       <div className="jb-container">
         <div className="jb-detail-top">
           <Link href="/open-positions/" className="jb-all-positions">
-            &lt; ALL POSITIONS
+            {d.allPositions}
           </Link>
           <div className="jb-logo">
             <Logo />
@@ -148,13 +681,13 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
         </div>
 
         <div className="jb-badges">
-          {matchedJob.badges.map((b) => (
+          {pageBadges.map((b) => (
             <span className="jb-badge" key={b}>{b}</span>
           ))}
         </div>
 
-        <h1 className="jb-detail-title">{matchedJob.title}</h1>
-        <p className="jb-detail-comp">{matchedJob.compensation}</p>
+        <h1 className="jb-detail-title">{pageHeading}</h1>
+        {pageCompensation && <p className="jb-detail-comp">{pageCompensation}</p>}
 
         <div className="jb-tabs" role="tablist">
           <button
@@ -164,7 +697,7 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
             className={`jb-tab ${tab === 'overview' ? 'is-active' : ''}`}
             onClick={() => setTab('overview')}
           >
-            Role Details
+            {d.tabOverview}
           </button>
           <button
             type="button"
@@ -173,108 +706,171 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
             className={`jb-tab ${tab === 'application' ? 'is-active' : ''}`}
             onClick={() => setTab('application')}
           >
-            Apply Now
+            {d.tabApplication}
           </button>
         </div>
 
         {tab === 'overview' ? (
-          <div className="jb-detail-body">
-            <h3>Company description</h3>
-            <p>{matchedJob.companyDescription}</p>
+          matchedRole ? (
+            <div className="jb-detail-body">
+              <h3>{d.companyDescriptionHeading}</h3>
+              <p>{matchedRole.companyDescription}</p>
 
-            <h3>Who we&apos;re looking for</h3>
-            <p>{matchedJob.whoWeAreLookingFor}</p>
+              <h3>{d.whoWeAreLookingForHeading}</h3>
+              <p>{matchedRole.whoWeAreLookingFor}</p>
 
-            <h3>Requirements</h3>
-            <ul>
-              {matchedJob.requirements.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+              <h3>{d.requirementsHeading}</h3>
+              <ul>
+                {matchedRole.requirements.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
 
-            <h3>Responsibilities</h3>
-            <ul>
-              {matchedJob.responsibilities.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+              <h3>{d.responsibilitiesHeading}</h3>
+              <ul>
+                {matchedRole.responsibilities.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
 
-            <h3>Nice to have</h3>
-            <ul>
-              {matchedJob.niceToHave.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+              <h3>{d.niceToHaveHeading}</h3>
+              <ul>
+                {matchedRole.niceToHave.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
 
-            <h3>What we offer</h3>
-            <ul>
-              {matchedJob.whatWeOffer.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+              <h3>{d.whatWeOfferHeading}</h3>
+              <ul>
+                {matchedRole.whatWeOffer.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
 
-            <button
-              type="button"
-              className="jb-apply-btn"
-              onClick={() => {
-                setTab('application');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-            >
-              Apply for this position
-            </button>
-          </div>
+              <button
+                type="button"
+                className="jb-apply-btn"
+                onClick={() => {
+                  setTab('application');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+              >
+                {d.applyForPosition}
+              </button>
+            </div>
+          ) : (
+            <div className="jb-detail-body">
+              <h3>{d.companyDescriptionHeading}</h3>
+              <p>{BASE_COMPANY_INFO[lang]?.companyDescription || BASE_COMPANY_INFO.en.companyDescription}</p>
+
+              <h3>{d.spontaneousOverviewHeading}</h3>
+              <p>{d.spontaneousOverviewLead}</p>
+
+              <h3>{d.spontaneousValuesHeading}</h3>
+              <ul>
+                {d.spontaneousValues.map((val) => (
+                  <li key={val.label}>
+                    <strong>{val.label}:</strong> {val.text}
+                  </li>
+                ))}
+              </ul>
+
+              <h3>{d.whatWeOfferHeading}</h3>
+              <ul>
+                {(BASE_COMPANY_INFO[lang]?.whatWeOffer || BASE_COMPANY_INFO.en.whatWeOffer).map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+
+              <p>{d.spontaneousPrivacyNote}</p>
+
+              <button
+                type="button"
+                className="jb-apply-btn"
+                onClick={() => {
+                  setTab('application');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+              >
+                {d.spontaneousApplyCta}
+              </button>
+            </div>
+          )
         ) : submitted ? (
           <div className="jb-submitted-card">
-            <h3>Application submitted!</h3>
+            <h3>{d.submittedTitle}</h3>
             <p>
-              Thank you <strong>{form.nome} {form.cognome}</strong>, we received your application for{' '}
-              <strong>{matchedJob.title}</strong>.
+              {d.submittedBodyBefore}
+              <strong>{form.nome} {form.cognome}</strong>
+              {d.submittedBodyMiddle}
+              <strong>{pageHeading}</strong>
+              {d.submittedBodyEnd}
             </p>
             <Link href="/open-positions/" className="jb-apply-btn jb-apply-btn-inline">
-              Back to Open Positions
+              {d.backToOpenPositionsBtn}
             </Link>
           </div>
         ) : (
           <form className="jb-form" onSubmit={handleSubmit}>
+            {!matchedRole && (
+              <div className="jb-autofill-box">
+                <div>
+                  <strong>{d.autofillTitle}</strong>
+                  <p>{d.autofillDesc}</p>
+                </div>
+                <label className="jb-upload-pill">
+                  {d.autofillBtn}
+                  <input
+                    type="file"
+                    accept=".pdf,.doc,.docx"
+                    hidden
+                    onChange={(e) => {
+                      const file = e.target.files?.[0];
+                      if (file) setForm({ ...form, cvName: file.name });
+                    }}
+                  />
+                </label>
+              </div>
+            )}
+
             <label className="jb-field">
-              <span>First name<em className="jb-req">*</em></span>
+              <span>{d.firstNameLabel}<em className="jb-req">*</em></span>
               <input
                 type="text"
                 required
-                placeholder="Type here..."
+                placeholder={d.typeHerePlaceholder}
                 value={form.nome}
                 onChange={(e) => setForm({ ...form, nome: e.target.value })}
               />
             </label>
 
             <label className="jb-field">
-              <span>Last name<em className="jb-req">*</em></span>
+              <span>{d.lastNameLabel}<em className="jb-req">*</em></span>
               <input
                 type="text"
                 required
-                placeholder="Type here..."
+                placeholder={d.typeHerePlaceholder}
                 value={form.cognome}
                 onChange={(e) => setForm({ ...form, cognome: e.target.value })}
               />
             </label>
 
             <label className="jb-field">
-              <span>Email<em className="jb-req">*</em></span>
+              <span>{d.emailLabel}<em className="jb-req">*</em></span>
               <input
                 type="email"
                 required
-                placeholder="hello@example.com..."
+                placeholder={d.emailPlaceholder}
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
               />
             </label>
 
             <div className="jb-field">
-              <span>Resume / CV<em className="jb-req">*</em></span>
+              <span>{d.cvLabel}<em className="jb-req">*</em></span>
               <label className="jb-dropzone">
-                <span className="jb-upload-pill">📎 Upload File</span>
-                <span>{form.cvName || 'or drag and drop here'}</span>
+                <span className="jb-upload-pill">{d.uploadFileBtn}</span>
+                <span>{form.cvName || d.dragDropPlaceholder}</span>
                 <input
                   type="file"
                   accept=".pdf,.doc,.docx"
@@ -287,12 +883,39 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
               </label>
             </div>
 
+            {!matchedRole && (
+              <>
+                <label className="jb-field">
+                  <span>{d.departmentLabel}<em className="jb-req">*</em></span>
+                  <select
+                    required
+                    value={form.department}
+                    onChange={(e) => setForm({ ...form, department: e.target.value })}
+                  >
+                    <option value="">{d.departmentPlaceholder}</option>
+                    {d.departments.map((dept) => (
+                      <option key={dept} value={dept}>{dept}</option>
+                    ))}
+                  </select>
+                </label>
+
+                <label className="jb-field">
+                  <span>{d.workPreferenceLabel}</span>
+                  <input
+                    type="text"
+                    value={form.workMode}
+                    onChange={(e) => setForm({ ...form, workMode: e.target.value })}
+                  />
+                </label>
+              </>
+            )}
+
             <label className="jb-field">
-              <span>Why would you like to join Nerva?<em className="jb-req">*</em></span>
+              <span>{d.whyNervaLabel}<em className="jb-req">*</em></span>
               <textarea
                 required
                 rows={4}
-                placeholder="Type here..."
+                placeholder={d.typeHerePlaceholder}
                 value={form.whyNerva}
                 onChange={(e) => setForm({ ...form, whyNerva: e.target.value })}
               />
@@ -300,7 +923,7 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
 
             <div className="jb-form-footer">
               <button type="submit" className="jb-apply-btn">
-                Submit Application ✈
+                {d.submitBtn}
               </button>
             </div>
           </form>

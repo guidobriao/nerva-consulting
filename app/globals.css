@@ -393,7 +393,7 @@ button, input, select, textarea { font: inherit; }
 /* ============ CAREERS & ABOUT (car- abt-) ============ */
 .car-hero { padding: 64px 24px 48px; text-align: center; }
 .car-hero-inner { max-width: 920px; margin: 0 auto; }
-.car-pill, .abt-pill, .tls-pill, .blg-pill, .jb-careers-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; margin-bottom: 16px; background: rgba(0, 71, 171, 0.08); color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2); }
+.car-pill, .abt-pill, .tls-pill, .blg-pill, .jb-careers-pill { display: inline-block; background: #ffffff; color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2); padding: 6px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none; margin-bottom: 18px; box-shadow: 0 6px 18px rgba(11, 31, 75, 0.05); }
 .car-hero h1 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); line-height: 1.08; margin: 0 0 16px; }
 .car-hero p { font-size: 1.06rem; color: var(--muted); max-width: 680px; margin: 0 auto 24px; line-height: 1.6; }
 .car-hero-photo { margin-top: 32px; }
@@ -594,13 +594,13 @@ input:focus, select:focus, textarea:focus { outline: 2px solid rgba(0, 71, 171, 
 .jb-logo { display: flex; justify-content: center; }
 .jb-hero-block { text-align: center; margin-bottom: 52px; }
 .jb-hero-title { font-size: clamp(2.1rem, 4.4vw, 3.4rem); line-height: 1.12; margin: 0; }
-.jb-section-kicker { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; color: var(--cobalt); margin: 0 0 18px; }
+.jb-section-kicker { display: inline-block; background: #ffffff; color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2); padding: 6px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; letter-spacing: 0.02em; text-transform: none; margin: 0 0 18px; box-shadow: 0 6px 18px rgba(11, 31, 75, 0.05); }
 .jb-olivia-list { display: grid; gap: 18px; }
 .jb-olivia-card { display: block; padding: 28px 32px; border-radius: 1.5rem; text-decoration: none; background: #ffffff; border: 1px solid var(--cobalt-border); box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05); transition: transform 0.15s ease; }
 .jb-olivia-card:hover { transform: translateY(-2px); border-color: var(--cobalt); background: rgba(0, 71, 171, 0.03); }
 .jb-olivia-card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
 .jb-badges { display: flex; gap: 8px; flex-wrap: wrap; }
-.jb-badge { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; padding: 5px 10px; border-radius: 999px; background: rgba(0, 71, 171, 0.08); color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2); }
+.jb-badge { display: inline-flex; align-items: center; background: #ffffff; color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.01em; text-transform: none; padding: 6px 12px; border-radius: 999px; box-shadow: 0 4px 12px rgba(11, 31, 75, 0.04); }
 .jb-learn-more { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; color: var(--cobalt); }
 .jb-olivia-card h2 { margin: 0 0 8px; font-size: 1.5rem; font-weight: 700; }
 .jb-olivia-comp { margin: 0; font-size: 0.92rem; color: var(--muted); }
