@@ -10815,20 +10815,259 @@ main.acc-page {
   }
 }
 
-/* ===== FIX FINALE CAREERS: "OLTRE" NAVY, "IL LAVORO" COBALTO & "✓ PER TUTTO IL TEAM" NAVY ===== */
-html body main.car-page section.car-benefits h2,
-html body main.car-page section.car-benefits h2 span.car-title-navy {
+
+/* ===== CAREERS BENEFITS: "OLTRE" NAVY, "IL LAVORO" COBALTO, "✓ PER TUTTO IL TEAM" NAVY ===== */
+.car-page .car-benefits h2 .car-title-navy {
   color: #0b1f4b !important;
 }
 
-html body main.car-page section.car-benefits h2 span.car-title-cobalt {
+.car-page .car-benefits h2 .car-title-cobalt {
   color: #0047ab !important;
 }
 
+.car-page .car-benefits .car-benefit-tag.car-tag-navy {
+  background-color: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid #0b1f4b !important;
+}
+
+/* ===== CARDINA "✓ PER TUTTO IL TEAM" NAVY ===== */
 html body main.car-page section.car-benefits span.car-benefit-tag,
 html body main.car-page section.car-benefits article.car-benefit-welfare span.car-benefit-tag,
 html body main.car-page section.car-benefits article.car-benefit-dark span.car-benefit-tag {
-  background-color: #ffffff !important;
+  background: #0b1f4b !important;
+  background-color: #0b1f4b !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+}
+
+/* ===== CAREERS: SEZIONE "DENTRO NERVA" COBALTO SFOCATO-TRASPARENTE, HEADER CENTRATO, PILLOLA BIANCA & FOTO 1 ALLINEATA DA LIFE-2 A LIFE-4 ===== */
+.car-page .car-life-band {
+  width: 100% !important;
+  background: linear-gradient(
+    145deg,
+    rgba(0, 71, 171, 0.16) 0%,
+    rgba(0, 71, 171, 0.10) 55%,
+    rgba(22, 88, 196, 0.14) 100%
+  ) !important;
+  backdrop-filter: blur(20px) saturate(135%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(135%) !important;
   color: #0b1f4b !important;
-  border: 1px solid rgba(11, 31, 75, 0.2) !important;
+  padding: 84px 24px !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.18) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.18) !important;
+}
+
+.car-page .car-life-inner {
+  max-width: 1140px !important;
+  margin: 0 auto !important;
+}
+
+.car-page .car-life-inner .car-life-pill,
+.car-page .car-life-inner h2,
+.car-page .car-life-inner .car-life-sub {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.car-page .car-life-inner .car-life-pill {
+  display: table !important;
+  width: fit-content !important;
+  background: #ffffff !important;
+  color: #0b1f4b !important;
+  border: 1px solid rgba(0, 71, 171, 0.2) !important;
+  box-shadow: 0 8px 22px rgba(11, 31, 75, 0.08) !important;
+  padding: 7px 16px !important;
+  border-radius: 999px !important;
+  margin-bottom: 16px !important;
+}
+
+.car-page .car-life-inner h2 {
+  color: #0b1f4b !important;
+}
+
+.car-page .car-life-inner .car-life-white {
+  color: #0b1f4b !important;
+}
+
+.car-page .car-life-inner .car-life-sky {
+  color: #0047ab !important;
+}
+
+.car-page .car-life-inner .car-life-sub {
+  color: #36496e !important;
+  max-width: 700px !important;
+  margin-bottom: 40px !important;
+}
+
+.car-page .car-life-collage {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.85fr) !important;
+  gap: 18px !important;
+  align-items: stretch !important;
+}
+
+.car-page .car-life-main {
+  display: flex !important;
+  height: 100% !important;
+}
+
+.car-page .car-life-side-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(2, 200px) !important;
+  gap: 18px !important;
+}
+
+.car-page .car-life-thumb {
+  height: 200px !important;
+}
+
+.car-page .car-life-main .car-life-slot.img-slot,
+.car-page .car-life-main .car-life-slot.abt-team-img,
+.car-page .car-life-main .img-slot {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  max-height: none !important;
+  border-radius: 20px !important;
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  color: #0b1f4b !important;
+  object-fit: cover !important;
+}
+
+.car-page .car-life-thumb .car-life-slot.img-slot,
+.car-page .car-life-thumb .car-life-slot.abt-team-img,
+.car-page .car-life-thumb .img-slot {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  border-radius: 18px !important;
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  color: #0b1f4b !important;
+  font-size: 0.72rem !important;
+  object-fit: cover !important;
+}
+
+@media (max-width: 900px) {
+  .car-page .car-life-collage {
+    grid-template-columns: 1fr !important;
+  }
+
+  .car-page .car-life-main .car-life-slot.img-slot,
+  .car-page .car-life-main .car-life-slot.abt-team-img,
+  .car-page .car-life-main .img-slot {
+    min-height: 300px !important;
+    height: 300px !important;
+  }
+
+  .car-page .car-life-side-grid {
+    grid-template-rows: none !important;
+  }
+
+  .car-page .car-life-thumb {
+    height: 190px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .car-page .car-life-side-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== CAREERS: "DENTRO NERVA" COBALTO, BARRA TRA PROCESSO E BENEFIT, FAQ DOPO CTA & BOTTONI NAVY/BIANCO ===== */
+.car-page .car-life-inner .car-life-pill {
+  color: #0047ab !important;
+}
+
+
+
+
+
+.car-page .car-cta .car-cta-actions a.button.car-cta-btn-navy,
+.car-page .car-cta .car-cta-actions a.button.car-cta-btn-navy:hover {
+  background: #0b1f4b !important;
+  background-color: #0b1f4b !important;
+  border: 1px solid #0b1f4b !important;
+  color: #ffffff !important;
+}
+
+.car-page .car-cta .car-cta-actions a.button.car-cta-btn-white,
+.car-page .car-cta .car-cta-actions a.button.car-cta-btn-white:hover {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid rgba(11, 31, 75, 0.22) !important;
+  color: #0b1f4b !important;
+}
+
+/* ===== CAREERS: SEZIONE "DENTRO NERVA" BIANCA + LINEA DI SEPARAZIONE CON "BENEFIT AZIENDALI" ===== */
+.car-page .car-life-band {
+  width: 100% !important;
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(18px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(130%) !important;
+  color: #0b1f4b !important;
+  padding: 84px 24px !important;
+  border-top: 1px solid rgba(0, 71, 171, 0.16) !important;
+  border-bottom: 1px solid rgba(0, 71, 171, 0.16) !important;
+}
+
+.car-page .car-life-inner .car-life-pill {
+  background: #ffffff !important;
+  color: #0047ab !important;
+  border: 1px solid rgba(0, 71, 171, 0.22) !important;
+  box-shadow: 0 8px 22px rgba(11, 31, 75, 0.08) !important;
+}
+
+.car-page .car-life-inner h2,
+.car-page .car-life-inner .car-life-white {
+  color: #0b1f4b !important;
+}
+
+.car-page .car-life-inner .car-life-sky {
+  color: #0047ab !important;
+}
+
+.car-page .car-life-inner .car-life-sub {
+  color: #42526e !important;
+}
+
+.car-page .car-life-main .car-life-slot.img-slot,
+.car-page .car-life-main .car-life-slot.abt-team-img,
+.car-page .car-life-main .img-slot,
+.car-page .car-life-thumb .car-life-slot.img-slot,
+.car-page .car-life-thumb .car-life-slot.abt-team-img,
+.car-page .car-life-thumb .img-slot {
+  background: #f4f7fc !important;
+  border: 1px solid rgba(0, 71, 171, 0.18) !important;
+  color: #0b1f4b !important;
+}
+
+
+
+
+
+
+
+
+
+/* ===== CAREERS: LINEA DI SEPARAZIONE CONTENUTA (MAX 1120PX) TRA "DENTRO NERVA" E "BENEFIT AZIENDALI" ===== */
+.car-page .car-life-band {
+  border-bottom: 0 !important;
+}
+
+.car-page .car-benefits {
+  border-top: 0 !important;
+}
+
+.car-page .car-section-divider {
+  width: calc(100% - 48px) !important;
+  max-width: 1120px !important;
+  height: 1px !important;
+  background: rgba(0, 71, 171, 0.16) !important;
+  margin: 0 auto !important;
 }

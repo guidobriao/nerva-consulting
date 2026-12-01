@@ -170,7 +170,7 @@ export default function CareersPage() {
             Unisciti a Nerva per contribuire alla digitalizzazione di migliaia di imprese e commercialisti, grazie alla tecnologia.
           </p>
           <div className="car-hero-actions">
-            <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
+            <Link className="button car-cta-btn-navy" href="/open-positions/" style={{ backgroundColor: "#0b1f4b", borderColor: "#0b1f4b", color: "#ffffff" }}>Scopri le posizioni aperte</Link>
           </div>
           <div className="car-hero-photo">
             <Slot file="careers-01-team.png" />
@@ -324,13 +324,11 @@ export default function CareersPage() {
           </Link>
         </div>
       </section>
-
+      
+      <div className="car-section-divider" aria-hidden="true" />
       <section className="car-benefits">
         <p className="car-eyebrow">Benefit aziendali</p>
-        <h2>
-          <span className="car-navy">Oltre il </span>
-          <span className="car-cobalt">lavoro</span>
-        </h2>
+        <h2><span className="car-title-navy" style={{ color: "#0b1f4b" }}>Oltre</span> <span className="car-title-cobalt" style={{ color: "#0047ab" }}>il lavoro</span></h2>
         <p className="car-benefits-sub">
           Come impresa offriamo una serie di benefit che permettano a tutti i dipendenti di conciliare lavoro e vita personale.
         </p>
@@ -342,7 +340,7 @@ export default function CareersPage() {
             <p>
               Un budget annuale da usare come preferisci per formazione, viaggi o intrattenimento, sì anche per Amazon, Netflix e Spotify.
             </p>
-            <span className="car-benefit-tag">✓ Per tutto il team</span>
+            <span className="car-benefit-tag car-tag-navy" style={{ backgroundColor: "#0b1f4b", color: "#ffffff", borderColor: "rgba(255, 255, 255, 0.28)" }}>✓ Per tutto il team</span>
           </article>
 
           <div className="car-benefits-right">
@@ -404,6 +402,25 @@ export default function CareersPage() {
         </div>
       </section>
 
+      <section className="car-cta" id="posizioni-aperte">
+        <div className="car-cta-inner">
+          <h2>
+            <span className="car-navy">Scegli un lavoro dove </span>
+            <span className="car-cobalt">crescere, imparare, avere impatto</span>
+          </h2>
+          <p>
+            Un posto dove succedono cose nuove ogni giorno, un ambiente dove poter essere te stesso e crescere professionalmente.
+          </p>
+          <div className="car-cta-actions">
+            <Link className="button car-cta-btn-navy" href="/open-positions/" style={{ backgroundColor: "#0b1f4b", borderColor: "#0b1f4b", color: "#ffffff" }}>Scopri le posizioni aperte</Link>
+            <Link className="button car-cta-btn-white" href="/spontaneous-application/" style={{ backgroundColor: "#ffffff", borderColor: "rgba(11, 31, 75, 0.22)", color: "#0b1f4b" }}>Candidatura spontanea</Link>
+          </div>
+          <p className="car-privacy-note">
+            Candidandoti dichiari di aver preso visione dell&apos;informativa privacy per i candidati.
+          </p>
+        </div>
+      </section>
+
       <section className="p-faq">
         <p className="p-eyebrow">Domande frequenti</p>
         <h2>Hai delle domande?</h2>
@@ -431,25 +448,6 @@ export default function CareersPage() {
             Va a obiettivi ed è uncapped: più superi il target, più guadagni.
           </p>
         </details>
-      </section>
-
-      <section className="car-cta" id="posizioni-aperte">
-        <div className="car-cta-inner">
-          <h2>
-            <span className="car-navy">Scegli un lavoro dove </span>
-            <span className="car-cobalt">crescere, imparare, avere impatto</span>
-          </h2>
-          <p>
-            Un posto dove succedono cose nuove ogni giorno, un ambiente dove poter essere te stesso e crescere professionalmente.
-          </p>
-          <div className="car-cta-actions">
-            <Link className="button dark" href="/open-positions/">Scopri le posizioni aperte</Link>
-            <Link className="button car-btn-outline" href="/spontaneous-application/">Candidatura spontanea</Link>
-          </div>
-          <p className="car-privacy-note">
-            Candidandoti dichiari di aver preso visione dell&apos;informativa privacy per i candidati.
-          </p>
-        </div>
       </section>
     </main>
   );
