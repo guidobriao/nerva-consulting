@@ -39,7 +39,7 @@ const BASE_COMPANY_INFO = {
       'Ambiente dinamico e ad alta responsabilità',
       'Collaborazione diretta con management e team tecnico',
       'Forte autonomia e concrete opportunità di crescita professionale',
-      'Modalità hybrid / remote'
+      'Modalità ibrida / da remoto'
     ]
   },
   pt: {
@@ -57,7 +57,7 @@ const BASE_COMPANY_INFO = {
       'Ambiente dinâmico e de elevada responsabilidade',
       'Colaboração direta com a gestão e a equipa técnica',
       'Forte autonomia e oportunidades de crescimento profissional',
-      'Trabalho hybrid / remote'
+      'Trabalho híbrido / remoto'
     ]
   }
 };
@@ -165,10 +165,10 @@ const ROLES_DATA = {
     {
       id: 'business-developer',
       title: 'Business Developer',
-      badges: ['Hybrid / remote'],
-      compensation: 'Uncapped performance bonus',
+      badges: ['Ibrido / remoto'],
+      compensation: 'Bonus di performance senza tetto',
       whoWeAreLookingFor:
-        'Business Developer B2B per pipeline e chiusura deal; 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+        'Business Developer B2B per costruire pipeline e chiudere deal; 10% di provvigione sul valore dei contratti di partecipazione riconducibili alla tua attività e realmente incassati, al netto di IVA, rimborsi e cancellazioni.',
       requirements: [
         'Laurea in Economia, Management, Ingegneria, Comunicazione o ambiti affini',
         '1–3 anni di esperienza in Business Development, vendita B2B, Account Management o consulenza',
@@ -190,7 +190,7 @@ const ROLES_DATA = {
     {
       id: 'software-engineer-intern',
       title: 'Software Engineer Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Ibrido / remoto'],
       compensation: 'Tirocinio curriculare o extracurriculare',
       whoWeAreLookingFor:
         'Cerchiamo un Software Engineer Intern curioso e concreto, con voglia di scrivere codice reale e costruire funzionalità e workflow AI insieme ai team engineering, data e prodotto in un contesto ad alta velocità.',
@@ -213,7 +213,7 @@ const ROLES_DATA = {
     {
       id: 'project-manager-intern',
       title: 'Project Manager Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Ibrido / remoto'],
       compensation: 'Tirocinio curriculare o extracurriculare',
       whoWeAreLookingFor:
         'Cerchiamo un Project Manager Intern ordinato, concreto e attento ai dettagli, capace di affiancare il coordinamento operativo tra prodotto, sviluppo, operations e onboarding in un contesto ad alta velocità.',
@@ -237,7 +237,7 @@ const ROLES_DATA = {
     {
       id: 'business-communication-intern',
       title: 'Business & Communication Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Ibrido / remoto'],
       compensation: 'Tirocinio curriculare o extracurriculare',
       whoWeAreLookingFor:
         'Cerchiamo un Business & Communication Intern con sensibilità commerciale e forte cura per la scrittura, capace di collegare valore di business, comunicazione e materiali per clienti e campagne.',
@@ -263,10 +263,10 @@ const ROLES_DATA = {
     {
       id: 'business-developer',
       title: 'Business Developer',
-      badges: ['Hybrid / remote'],
-      compensation: 'Uncapped performance bonus',
+      badges: ['Híbrido / remoto'],
+      compensation: 'Bónus de desempenho sem limite',
       whoWeAreLookingFor:
-        'Business Developer B2B para pipeline e fecho; 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+        'Business Developer B2B para construir pipeline e fechar negócios; 10% de comissão sobre o valor dos contratos de participação atribuíveis à sua atividade e efetivamente cobrados, líquidos de IVA, reembolsos e cancelamentos.',
       requirements: [
         'Licenciatura em Gestão, Economia, Engenharia, Comunicação ou áreas afins',
         '1–3 anos de experiência em Business Development, vendas B2B, Account Management ou consultoria',
@@ -288,7 +288,7 @@ const ROLES_DATA = {
     {
       id: 'software-engineer-intern',
       title: 'Software Engineer Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Híbrido / remoto'],
       compensation: 'Estágio curricular ou extracurricular',
       whoWeAreLookingFor:
         'Procuramos um Software Engineer Intern curioso e prático, com vontade de escrever código real e construir funcionalidades e fluxos de IA com as equipas de engenharia, dados e produto num ritmo dinâmico.',
@@ -311,7 +311,7 @@ const ROLES_DATA = {
     {
       id: 'project-manager-intern',
       title: 'Project Manager Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Híbrido / remoto'],
       compensation: 'Estágio curricular ou extracurricular',
       whoWeAreLookingFor:
         'Procuramos um Project Manager Intern organizado, prático e atento ao detalhe, capaz de apoiar a coordenação operacional entre produto, engenharia, operações e onboarding num ritmo dinâmico.',
@@ -335,7 +335,7 @@ const ROLES_DATA = {
     {
       id: 'business-communication-intern',
       title: 'Business & Communication Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Híbrido / remoto'],
       compensation: 'Estágio curricular ou extracurricular',
       whoWeAreLookingFor:
         'Procuramos um Business & Communication Intern com visão comercial e forte rigor na escrita, capaz de ligar proposta de valor, comunicação e materiais de apoio a clientes e campanhas.',
@@ -457,7 +457,7 @@ const COPY = {
     emailPlaceholder: 'nome@esempio.it...',
     submitBtn: 'Invia candidatura ✈',
     spontaneousTitle: 'Candidatura spontanea',
-    spontaneousBadge: 'Hybrid / remote',
+    spontaneousBadge: 'Ibrido / remoto',
     spontaneousOverviewHeading: 'Perché inviare una candidatura spontanea?',
     spontaneousOverviewLead:
       'Se tra le posizioni attualmente aperte non c’è ancora il ruolo esatto per te, ma ti appassionano fintech, AI e concretezza operativa, raccontaci chi sei.',
@@ -484,7 +484,7 @@ const COPY = {
       'Operations & Finance'
     ],
     workPreferenceLabel: 'Disponibilità / modalità preferita',
-    workPreferencePlaceholder: 'Hybrid / remote'
+    workPreferencePlaceholder: 'Ibrido / remoto'
   },
 
   pt: {
@@ -521,7 +521,7 @@ const COPY = {
     emailPlaceholder: 'nome@exemplo.pt...',
     submitBtn: 'Enviar candidatura ✈',
     spontaneousTitle: 'Candidatura espontânea',
-    spontaneousBadge: 'Hybrid / remote',
+    spontaneousBadge: 'Híbrido / remoto',
     spontaneousOverviewHeading: 'Por que enviar uma candidatura espontânea?',
     spontaneousOverviewLead:
       'Se ainda não vês uma vaga exata para o teu perfil entre as posições abertas, mas tens entusiasmo por fintech, IA e execução prática, fala connosco.',
@@ -548,7 +548,7 @@ const COPY = {
       'Operations & Finance'
     ],
     workPreferenceLabel: 'Preferência de regime',
-    workPreferencePlaceholder: 'Hybrid / remote'
+    workPreferencePlaceholder: 'Híbrido / remoto'
   }
 };
 

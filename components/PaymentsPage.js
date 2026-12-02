@@ -260,7 +260,7 @@ const COPY = {
     heroDesc:
       'Pague fornecedores, impostos e transferências em lote diretamente na Nerva, sem mudar de banco e sem comissões adicionais.',
     ctaPrimary: 'Experimentar agora',
-    howItWorks: 'How it works',
+    howItWorks: 'Como funciona',
     platformPill: 'A plataforma',
     platformLead: 'Que tipos de pagamentos pode fazer ',
     platformHighlight: 'com a Nerva',

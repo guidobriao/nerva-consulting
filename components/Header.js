@@ -7,25 +7,6 @@ import { Suspense } from 'react';
 import { usePathname } from 'next/navigation';
 import { ALL_PAGES, LANGUAGES, useSite } from './SiteProvider';
 
-export const routes = {
-  Tesoreria: '/treasury/',
-  Fatturazione: '/invoicing/',
-  Conti: '/accounts/',
-  Carte: '/cards/',
-  Pagamenti: '/payments/',
-  Commercialisti: '/accountants/',
-  Prezzi: '/pricing/',
-  'Chi siamo': '/about-us/',
-  Risorse: '/tools/',
-  'Lavora con noi': '/careers/',
-  Consulting: '/consulting/',
-  Journey: '/journey/',
-};
-
-export function pathFor(label) {
-  return routes[label] || '#';
-}
-
 export function Logo({ light = false }) {
   return (
     <img

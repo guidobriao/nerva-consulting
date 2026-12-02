@@ -1,13 +1,12 @@
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
-import { isPageEnabled } from '@/config/pages';
+import { PAGE_BY_PATH, isPageEnabled } from '@/config/pages';
 import TreasuryPage from '@/components/TreasuryPage';
 import PaymentsPage from '@/components/PaymentsPage';
 import AccountsPage from '@/components/AccountsPage';
 import InvoicingPage from '@/components/InvoicingPage';
 import CardsPage from '@/components/CardsPage';
 import CompanySetupPage from '@/components/CompanySetupPage';
-import PerlaPage from '@/components/PerlaPage';
 import GuidoPage from '@/components/GuidoPage';
 import AccountantsPage from '@/components/AccountantsPage';
 import PricingPage from '@/components/PricingPage';
@@ -19,59 +18,54 @@ import JourneyPage from '@/components/JourneyPage';
 import ConsultingPage from '@/components/ConsultingPage';
 import HowItWorksPage from '@/components/HowItWorksPage';
 import { OpenPositionsPage, SpontaneousApplicationPage } from '@/components/JobsBoardPage';
-import { EditorialPage, Demo } from './ui';
+import { EditorialPage } from './ui';
 import { editorial } from '@/lib/data';
 
-const PATH_TO_KEY = {
-  '/treasury/': 'treasury',
-  '/payments/': 'payments',
-  '/accounts/': 'accounts',
-  '/invoicing/': 'invoicing',
-  '/cards/': 'cards',
-  '/company-setup/': 'company-setup',
-  '/guido/': 'guido',
-  '/accountants/': 'accountants',
-  '/consulting/': 'consulting',
-  '/pricing/': 'pricing',
-  '/about-us/': 'about-us',
-  '/careers/': 'careers',
-  '/blog/': 'blog',
-  '/tools/': 'tools',
+// key (see config/pages.js) -> page component. Keeps routing and the page
+// registry in sync: adding a page is one entry there plus one line here.
+const PAGE_COMPONENTS = {
+  treasury: TreasuryPage,
+  payments: PaymentsPage,
+  accounts: AccountsPage,
+  invoicing: InvoicingPage,
+  cards: CardsPage,
+  'company-setup': CompanySetupPage,
+  guido: GuidoPage,
+  accountants: AccountantsPage,
+  pricing: PricingPage,
+  'about-us': AboutUsPage,
+  careers: CareersPage,
+  blog: BlogPage,
+  tools: ToolsPage,
+  journey: JourneyPage,
+  consulting: ConsultingPage,
+  'how-it-works': HowItWorksPage,
+  'open-positions': OpenPositionsPage,
+  'spontaneous-application': SpontaneousApplicationPage,
 };
+
+// Pages that need the raw query string at render time.
+const PAGES_READING_SEARCH_PARAMS = new Set(['spontaneous-application']);
 
 async function SlugResolver({ params, searchParams }) {
   const { slug } = await params;
-  const resolvedSearchParams = (await searchParams) || {};
   const path = `/${slug}/`;
+  const page = PAGE_BY_PATH.get(path);
 
-  const pageKey = PATH_TO_KEY[path];
-  if (pageKey && !isPageEnabled(pageKey)) {
-    notFound();
+  if (page) {
+    if (!isPageEnabled(page.key)) notFound();
+
+    const Component = PAGE_COMPONENTS[page.key];
+    if (Component) {
+      if (PAGES_READING_SEARCH_PARAMS.has(page.key)) {
+        const resolvedSearchParams = (await searchParams) || {};
+        return <Component searchParams={resolvedSearchParams} />;
+      }
+      return <Component />;
+    }
   }
 
-  if (path === '/treasury/') return <TreasuryPage />;
-  if (path === '/payments/') return <PaymentsPage />;
-  if (path === '/accounts/') return <AccountsPage />;
-  if (path === '/invoicing/') return <InvoicingPage />;
-  if (path === '/cards/') return <CardsPage />;
-  if (path === '/company-setup/') return <CompanySetupPage />;
-  if (path === '/perla/') return <PerlaPage />;
-  if (path === '/guido/') return <GuidoPage />;
-  if (path === '/accountants/') return <AccountantsPage />;
-  if (path === '/pricing/') return <PricingPage />;
-  if (path === '/about-us/') return <AboutUsPage />;
-  if (path === '/careers/') return <CareersPage />;
-  if (path === '/blog/') return <BlogPage />;
-  if (path === '/tools/') return <ToolsPage />;
-  if (path === '/journey/') return <JourneyPage />;
-  if (path === '/consulting/') return <ConsultingPage />;
-  if (path === '/how-it-works/') return <HowItWorksPage />;
-  if (path === '/open-positions/') return <OpenPositionsPage />;
-  if (path === '/spontaneous-application/') {
-    return <SpontaneousApplicationPage searchParams={resolvedSearchParams} />;
-  }
   if (editorial[path]) return <EditorialPage data={editorial[path]} career={false} />;
-  if (path === '/demo/') return <Demo />;
   notFound();
 }
 

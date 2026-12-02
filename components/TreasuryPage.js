@@ -21,6 +21,7 @@ function IconSlot({ file }) {
 
 const COPY = {
   it: {
+    heroPill: "Software tesoreria aziendale",
     heroLead: "Fai tutti i pagamenti aziendali ",
     heroHighlight: "in un unico posto",
     heroDesc:
@@ -166,6 +167,7 @@ const COPY = {
     ctaDesc: "Richiedi una prova gratuita senza impegno.",
   },
   en: {
+    heroPill: "Business treasury software",
     heroLead: "Manage money in and out ",
     heroHighlight: "in one place",
     heroDesc:
@@ -311,6 +313,7 @@ const COPY = {
     ctaDesc: "Request a free trial with no commitment.",
   },
   pt: {
+    heroPill: "Software de tesouraria empresarial",
     heroLead: "Faça a gestão de entradas e saídas ",
     heroHighlight: "num único lugar",
     heroDesc:
@@ -484,7 +487,7 @@ export default function TreasuryPage() {
         <div className="t-hero-copy">
           <div className="t-why-pill t-pill-with-icon">
             <span className="pill-icon-slot">public/assets/icons/hero-treasury.svg</span>
-            <span>Software tesoreria aziendale</span>
+            <span>{d.heroPill}</span>
           </div>
           <h1>
             {d.heroLead}

@@ -1,8 +1,10 @@
+import { cookies } from 'next/headers';
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import './globals.css';
 import { SiteProvider } from '@/components/SiteProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { DEFAULT_LANG, LANG_COOKIE, isSupportedLang } from '@/lib/locale';
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -21,11 +23,17 @@ export const metadata = {
   description: 'Turn cash into decisions.'
 };
 
-export default function RootLayout({ children }) {
+// La lingua arriva dal cookie, quindi l'intero albero va renderizzato a richiesta.
+export const instant = false;
+
+export default async function RootLayout({ children }) {
+  const cookieLang = (await cookies()).get(LANG_COOKIE)?.value;
+  const lang = isSupportedLang(cookieLang) ? cookieLang : DEFAULT_LANG;
+
   return (
-    <html lang="en" className={`${plusJakarta.variable} ${inter.variable}`}>
+    <html lang={lang} className={`${plusJakarta.variable} ${inter.variable}`}>
       <body>
-        <SiteProvider>
+        <SiteProvider initialLang={lang}>
           <Header />
           {children}
           <Footer />

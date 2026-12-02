@@ -5,11 +5,11 @@ import { Logo } from './Header';
 import { ALL_PAGES, useSite } from './SiteProvider';
 
 const LEGAL_ITEMS = [
-  'Privacy',
-  'Note legali',
-  'Termini & condizioni',
-  'Cookies',
-  'Integrazioni API',
+  { key: 'privacy', href: '/privacy-policy/', labels: { en: 'Privacy', it: 'Privacy', pt: 'Privacidade' } },
+  { key: 'legal-notes', href: '#', labels: { en: 'Legal notes', it: 'Note legali', pt: 'Notas legais' } },
+  { key: 'terms', href: '#', labels: { en: 'Terms & conditions', it: 'Termini & condizioni', pt: 'Termos e condições' } },
+  { key: 'cookies', href: '#', labels: { en: 'Cookies', it: 'Cookies', pt: 'Cookies' } },
+  { key: 'api-integrations', href: '#', labels: { en: 'API integrations', it: 'Integrazioni API', pt: 'Integrações API' } },
 ];
 
 const FOOTER_HEADINGS = {
@@ -35,8 +35,8 @@ const FOOTER_HEADINGS = {
 
 export default function Footer() {
   const { lang } = useSite();
-  const h = FOOTER_HEADINGS[lang] || FOOTER_HEADINGS.it;
-  const labelFor = (p) => p.labels[lang] || p.labels.it;
+  const h = FOOTER_HEADINGS[lang] || FOOTER_HEADINGS.en;
+  const labelFor = (p) => p.labels[lang] || p.labels.en;
 
   const platformPages = ALL_PAGES.filter((p) => p.group === 'features' && p.visible);
   const companyPages = ALL_PAGES.filter(
@@ -99,9 +99,9 @@ export default function Footer() {
 
           <div className="footer-col">
             <h4>{h.legal}</h4>
-            {LEGAL_ITEMS.map((label) => (
-              <a href="#" key={label}>
-                {label}
+            {LEGAL_ITEMS.map((item) => (
+              <a href={item.href} key={item.key}>
+                {labelFor(item)}
               </a>
             ))}
           </div>

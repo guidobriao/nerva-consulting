@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useSite } from './SiteProvider';
 
 const CONTENT = {
@@ -169,7 +170,7 @@ export default function HowItWorksPage() {
                 <input id="hiw-privacy" type="checkbox" required />
                 <label htmlFor="hiw-privacy" className="hiw-consent-text">
                   {d.privacyPrefix}
-                  <a href="#">{d.privacyLink}</a>
+                  <Link href="/privacy-policy/">{d.privacyLink}</Link>
                   {d.privacySuffix}
                 </label>
               </div>

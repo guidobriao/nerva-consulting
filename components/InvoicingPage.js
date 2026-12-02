@@ -138,7 +138,7 @@ const COPY = {
         },
       ],
     ],
-    audiencePill: 'Who we serve',
+    audiencePill: 'A chi ci rivolgiamo',
     audienceTitle: 'Una tesoreria per ogni realtà',
     audienceCards: [
       {
@@ -160,8 +160,8 @@ const COPY = {
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Frequently asked questions',
-    faqTitle: 'Have questions?',
+    faqEyebrow: 'Domande frequenti',
+    faqTitle: 'Hai delle domande?',
     faqs: [
       {
         open: true,
@@ -191,7 +191,7 @@ const COPY = {
     ],
     ctaLead: 'Libera tempo per la tua impresa ',
     ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Request a free trial with no commitment.',
+    ctaDesc: 'Richiedi una prova gratuita, senza impegno.',
   },
   en: {
     pillIcon: 'hero-invoicing.svg',
@@ -201,7 +201,7 @@ const COPY = {
     heroDesc:
       'Everything you need for invoicing is available directly in Nerva: issuing, tax portal sync, automatic reconciliation, and payment reminders.',
     ctaPrimary: 'Get started',
-    howItWorks: 'Come funziona',
+    howItWorks: 'How it works',
     whyPill: 'Why Nerva',
     whyLead: 'Why choose Nerva for ',
     whyHighlight: 'business invoicing',
@@ -361,7 +361,7 @@ const COPY = {
       },
     ],
     ctaLead: 'Free up time for your business ',
-    ctaHighlight: 'grazie all\x27AI',
+    ctaHighlight: 'with AI',
     ctaDesc: 'Request a free trial with no commitment.',
   },
   pt: {
@@ -371,9 +371,9 @@ const COPY = {
     heroHighlight: 'num único lugar',
     heroDesc:
       'Tudo o que precisa para a faturação está disponível diretamente na Nerva: emissão, dados fiscais, reconciliação automática e lembretes.',
-    ctaPrimary: 'Get started',
-    howItWorks: 'Come funziona',
-    whyPill: 'Why Nerva',
+    ctaPrimary: 'Começar agora',
+    howItWorks: 'Como funciona',
+    whyPill: 'Porquê a Nerva',
     whyLead: 'Porquê escolher a Nerva para a ',
     whyHighlight: 'faturação empresarial',
     whyCards: [
@@ -480,7 +480,7 @@ const COPY = {
         },
       ],
     ],
-    audiencePill: 'Who we serve',
+    audiencePill: 'A quem nos dirigimos',
     audienceTitle: 'Uma faturação para cada realidade',
     audienceCards: [
       {
@@ -492,18 +492,18 @@ const COPY = {
       {
         icon: 'invoicing-target-2.svg',
         title: 'PME',
-        desc: 'Tieni sotto controllo i numeri chiave e pianifica la crescita della tua azienda.',
+        desc: 'Acompanhe os números-chave e planeie o crescimento da sua empresa.',
         href: '/how-it-works/',
       },
       {
         icon: 'invoicing-target-3.svg',
         title: 'Contabilistas',
-        desc: 'Ottimizza i tempi e migliora efficienza e redditività del tuo studio.',
+        desc: 'Otimize o tempo e melhore a eficiência e a rentabilidade do seu gabinete.',
         href: '/accountants/',
       },
     ],
-    faqEyebrow: 'Frequently asked questions',
-    faqTitle: 'Have questions?',
+    faqEyebrow: 'Perguntas frequentes',
+    faqTitle: 'Tem perguntas?',
     faqs: [
       {
         open: true,
@@ -531,9 +531,9 @@ const COPY = {
         a: 'Sim. O arquivo em conformidade está incluído, com acesso seguro e pronto para o contabilista.',
       },
     ],
-    ctaLead: 'Libera tempo per la tua impresa ',
-    ctaHighlight: 'grazie all\x27AI',
-    ctaDesc: 'Request a free trial with no commitment.',
+    ctaLead: 'Liberte tempo para a sua empresa ',
+    ctaHighlight: 'com IA',
+    ctaDesc: 'Peça um teste gratuito, sem compromisso.',
   },
 };
 

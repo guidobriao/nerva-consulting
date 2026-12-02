@@ -630,7 +630,7 @@ const CONSULTING_COPY = {
         ctaLabel: 'Falar com a equipa de Digital, IA & Software',
         code: 'ÁREA 01',
         tab: '01 · Digital, IA & Software',
-        badge: 'AI Systems, Software & Search',
+        badge: 'Sistemas de IA, Software & Pesquisa',
         title: 'Infraestrutura Digital, IA & Software à Medida',
         lead: 'Concebe­mos, desenvolvemos e gerimos a base técnica da sua empresa—combinando plataformas web orientadas à conversão, autoridade de pesquisa, software empresarial e sistemas de IA em produção.',
         file: 'consulting-01-digital-ai.png',
