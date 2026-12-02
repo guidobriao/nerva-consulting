@@ -14,7 +14,7 @@ const BASE_PATH = process.env.NODE_ENV === "production" ? "/nerva-consulting" : 
 export function Logo({ light = false }) {
   const logoSrc = light
     ? `${BASE_PATH}/assets/logo/logo-light.jpeg`
-    : `${BASE_PATH}/assets/logo/logo-dark.png`;
+    : `${BASE_PATH}/assets/logo/logo-dark.jpeg`;
   return (
     <img
       className="brand-logo"
@@ -66,8 +66,10 @@ function HeaderInner() {
   };
 
   const labelFor = (p) => p.labels[lang] || p.labels.en;
-  const visibleFeatures = ALL_PAGES.filter((p) => p.group === 'features' && p.visible);
-  const topAfterFeatures = ALL_PAGES.filter((p) => !p.group && p.key !== 'tools' && p.visible);
+  const visibleFeatures = ALL_PAGES.filter((p) => p.nav !== false && p.group === 'features' && p.visible);
+  const topAfterFeatures = ALL_PAGES.filter(
+    (p) => p.nav !== false && !p.group && p.key !== 'tools' && p.visible
+  );
   const toolsPage = ALL_PAGES.find((p) => p.key === 'tools' && p.visible);
 
   return (

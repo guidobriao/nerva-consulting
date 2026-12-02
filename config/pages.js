@@ -1,3 +1,18 @@
+// Which pages exist in the current build.
+//
+// "restricted" (the default) builds, links and serves only the pages flagged
+// `true` in PAGE_CONFIG — this is what production serves on GitHub Pages.
+// "full" unlocks every page plus the full home page, and is what `next dev`
+// picks up from the committed `.env.development` file.
+//
+// The value is read by the server components and by the client bundle (header
+// and footer visibility), so it must stay a NEXT_PUBLIC_ variable.
+const SITE_MODE =
+  process.env.NEXT_PUBLIC_SITE_MODE === 'full' ? 'full' : 'restricted';
+
+export const isFullSite = SITE_MODE === 'full';
+
+// Pages enabled outside full mode. Flip a key to `true` to ship it to production.
 export const PAGE_CONFIG = {
   home: false,
   treasury: false,
@@ -14,31 +29,17 @@ export const PAGE_CONFIG = {
   careers: false,
   blog: false,
   tools: false,
-};
-
-const ENV_OVERRIDE_MAP = {
-  home: process.env.NEXT_PUBLIC_PAGE_HOME,
-  treasury: process.env.NEXT_PUBLIC_PAGE_TESORERIA,
-  payments: process.env.NEXT_PUBLIC_PAGE_PAGAMENTI,
-  accounts: process.env.NEXT_PUBLIC_PAGE_CONTI,
-  invoicing: process.env.NEXT_PUBLIC_PAGE_FATTURAZIONE,
-  cards: process.env.NEXT_PUBLIC_PAGE_CARTE,
-  'company-setup': process.env.NEXT_PUBLIC_PAGE_APERTURA_AZIENDA,
-  guido: process.env.NEXT_PUBLIC_PAGE_AGENTE_AI,
-  accountants: process.env.NEXT_PUBLIC_PAGE_COMMERCIALISTI,
-  consulting: process.env.NEXT_PUBLIC_PAGE_CONSULTING,
-  pricing: process.env.NEXT_PUBLIC_PAGE_PREZZI,
-  'about-us': process.env.NEXT_PUBLIC_PAGE_CHI_SIAMO,
-  careers: process.env.NEXT_PUBLIC_PAGE_LAVORA_CON_NOI,
-  blog: process.env.NEXT_PUBLIC_PAGE_BLOG,
-  tools: process.env.NEXT_PUBLIC_PAGE_RISORSE,
+  // Utility routes reached from other pages, not from the header/footer. They
+  // stay available in restricted builds so those links keep working.
+  journey: true,
+  'how-it-works': true,
+  'open-positions': true,
+  'spontaneous-application': true,
 };
 
 export function isPageEnabled(key) {
-  const envVal = ENV_OVERRIDE_MAP[key];
-  if (envVal === 'FALSE' || envVal === 'false') return false;
-  if (envVal === 'TRUE' || envVal === 'true') return true;
-  return PAGE_CONFIG[key] !== false;
+  if (isFullSite) return true;
+  return PAGE_CONFIG[key] === true;
 }
 
 const RAW_NAV_PAGES = [
@@ -56,6 +57,12 @@ const RAW_NAV_PAGES = [
   { key: 'careers', path: '/careers/', labels: { en: 'Careers', it: 'Lavora con noi', pt: 'Carreiras' } },
   { key: 'blog', path: '/blog/', labels: { en: 'Blog', it: 'Blog', pt: 'Blog' } },
   { key: 'tools', path: '/tools/', labels: { en: 'Tools', it: 'Risorse', pt: 'Recursos' } },
+
+  // Reachable pages that are not part of the header/footer navigation.
+  { key: 'journey', path: '/journey/', nav: false, labels: { en: 'Journey', it: 'Percorso', pt: 'Jornada' } },
+  { key: 'how-it-works', path: '/how-it-works/', nav: false, labels: { en: 'How it works', it: 'Come funziona', pt: 'Como funciona' } },
+  { key: 'open-positions', path: '/open-positions/', nav: false, labels: { en: 'Open positions', it: 'Posizioni aperte', pt: 'Vagas abertas' } },
+  { key: 'spontaneous-application', path: '/spontaneous-application/', nav: false, labels: { en: 'Spontaneous application', it: 'Candidatura spontanea', pt: 'Candidatura espontânea' } },
 ];
 
 export const NAV_PAGES = RAW_NAV_PAGES.map((p) => ({
@@ -65,4 +72,10 @@ export const NAV_PAGES = RAW_NAV_PAGES.map((p) => ({
 
 export const PAGE_BY_PATH = new Map(
   NAV_PAGES.map((p) => [p.path, p])
+);
+
+// Routes the static export generates. Only enabled pages are emitted, so a
+// disabled URL never ships as a 200 soft-404 — GitHub Pages serves its own 404.
+export const PAGE_SLUGS = NAV_PAGES.filter((p) => p.visible).map((p) =>
+  p.path.slice(1, -1)
 );

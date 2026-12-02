@@ -64,31 +64,49 @@ ogni percorso alla sua chiave di configurazione, così la visibilità può esser
 
 ## Visibilità delle pagine
 
-`config/pages.js` espone `PAGE_CONFIG` (default versionato su Git) e `isPageEnabled(key)`.
-Ogni chiave può essere sovrascritta da una variabile d'ambiente `NEXT_PUBLIC_PAGE_*`; i valori
-`FALSE`/`false` disattivano la pagina, `TRUE`/`true` la forzano attiva. Una pagina disattivata
-sparisce da header e footer e restituisce 404 sull'URL diretto.
+`config/pages.js` è l'unica fonte di verità per sapere quali pagine esistono in una build.
+Il comportamento dipende da un solo flag, `NEXT_PUBLIC_SITE_MODE`:
 
-| Chiave | Variabile |
+| Modalità | Come si attiva | Cosa serve |
+| --- | --- | --- |
+| `restricted` (default) | nessuna variabile: è il fallback di `config/pages.js` | solo le chiavi a `true` in `PAGE_CONFIG`, cioè `/consulting/` e `/about-us/` |
+| `full` | `NEXT_PUBLIC_SITE_MODE=full` | tutte le pagine del registry e la home completa su `/` |
+
+Il flag è unica sorgente sia per il server (`app/page.js`, `app/[slug]/page.js`) sia per il
+bundle client (voci in header e footer), quindi non va tenuto allineato a mano.
+
+- **Sviluppo locale:** lo imposta il file versionato `.env.development`, caricato solo da
+  `next dev`. Non serve toccare niente per avere tutte le pagine attive.
+- **Produzione:** il workflow `.github/workflows/deploy.yml` non definisce la variabile, quindi
+  la build su `main` usa sempre `restricted`. È il punto in cui fissare il comportamento.
+
+`generateStaticParams` di `app/[slug]/page.js` deriva gli slug dal registry (`PAGE_SLUGS`),
+quindi aggiungere una pagina significa aggiungere una sola voce a `config/pages.js` più il
+componente corrispondente in `app/[slug]/page.js`: l'export statico resta allineato.
+
+Un URL disattivato non viene proprio generato: l'export statico contiene solo le pagine
+abilitate, quindi GitHub Pages risponde con il suo 404 invece di servire una pagina vuota.
+Le voci con `nav: false` (journey, how-it-works, open-positions, spontaneous-application) sono
+raggiungibili ma non compaiono in header e footer, e restano attive anche in `restricted`
+perché sono linkate dalle pagine pubbliche.
+
+### Tool in "Coming soon"
+
+Le calcolatrici fiscali di `/tools/` non sono ancora online: la pagina le mostra solo se
+`NEXT_PUBLIC_TOOLS_COMING_SOON=true`. Il flag vive in `config/tools.js` (`showComingSoonTools`)
+e segue lo stesso schema di `NEXT_PUBLIC_SITE_MODE`: valore letto a livello di modulo, così è
+identico nel render del server e nel bundle client.
+
+| Valore | Effetto su `/tools/` |
 | --- | --- |
-| `treasury` | `NEXT_PUBLIC_PAGE_TESORERIA` |
-| `payments` | `NEXT_PUBLIC_PAGE_PAGAMENTI` |
-| `accounts` | `NEXT_PUBLIC_PAGE_CONTI` |
-| `invoicing` | `NEXT_PUBLIC_PAGE_FATTURAZIONE` |
-| `cards` | `NEXT_PUBLIC_PAGE_CARTE` |
-| `company-setup` | `NEXT_PUBLIC_PAGE_APERTURA_AZIENDA` |
-| `guido` | `NEXT_PUBLIC_PAGE_AGENTE_AI` |
-| `accountants` | `NEXT_PUBLIC_PAGE_COMMERCIALISTI` |
-| `consulting` | `NEXT_PUBLIC_PAGE_CONSULTING` |
-| `pricing` | `NEXT_PUBLIC_PAGE_PREZZI` |
-| `about-us` | `NEXT_PUBLIC_PAGE_CHI_SIAMO` |
-| `careers` | `NEXT_PUBLIC_PAGE_LAVORA_CON_NOI` |
-| `blog` | `NEXT_PUBLIC_PAGE_BLOG` |
-| `tools` | `NEXT_PUBLIC_PAGE_RISORSE` |
-| `journey` | `NEXT_PUBLIC_PAGE_JOURNEY` |
-| `how-it-works` | `NEXT_PUBLIC_PAGE_HOW_IT_WORKS` |
-| `open-positions` | `NEXT_PUBLIC_PAGE_OPEN_POSITIONS` |
-| `spontaneous-application` | `NEXT_PUBLIC_PAGE_SPONTANEOUS_APPLICATION` |
+| assente o diverso da `true` (default) | mostra solo le card disponibili (oggi il post su alpha-assay) |
+| `true` | aggiunge in cima le cinque card marcate "Coming soon", senza CTA attiva |
+
+- **Sviluppo locale:** `.env.development` lo imposta a `true`, quindi in `next dev` le cinque
+  card si vedono.
+- **Produzione:** `deploy.yml` non definisce la variabile, quindi la build pubblicata nasconde
+  le card "Coming soon" senza modifiche al codice. Va impostata nei secrets del workflow solo
+  quando gli strumenti saranno effettivamente usabili.
 
 ## Lingue
 

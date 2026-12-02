@@ -38,13 +38,13 @@ export default function Footer() {
   const h = FOOTER_HEADINGS[lang] || FOOTER_HEADINGS.en;
   const labelFor = (p) => p.labels[lang] || p.labels.en;
 
-  const platformPages = ALL_PAGES.filter((p) => p.group === 'features' && p.visible);
+  const platformPages = ALL_PAGES.filter((p) => p.nav !== false && p.group === 'features' && p.visible);
   const companyPages = ALL_PAGES.filter(
-    (p) => (p.key === 'about-us' || p.key === 'careers') && p.visible
+    (p) => p.nav !== false && (p.key === 'about-us' || p.key === 'careers') && p.visible
   );
   const resourceOrder = ["journey", "pricing", "blog", "tools"];
   const resourcePages = ALL_PAGES
-    .filter((p) => resourceOrder.includes(p.key) && p.visible)
+    .filter((p) => p.nav !== false && resourceOrder.includes(p.key) && p.visible)
     .sort((a, b) => resourceOrder.indexOf(a.key) - resourceOrder.indexOf(b.key));
 
   return (

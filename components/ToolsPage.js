@@ -1,7 +1,14 @@
 'use client';
 
-import { useState } from 'react';
-import Link from 'next/link';
+import { showComingSoonTools } from '@/config/tools';
+
+function IconSlot({ file }) {
+  return (
+    <span className="tls-icon-slot" aria-hidden="true">
+      <span>public/assets/icons/{file}</span>
+    </span>
+  );
+}
 
 function Slot({ file }) {
   return (
@@ -17,51 +24,68 @@ const fiscalTools = [
     title: 'Calcolatore Iva trimestrale',
     desc: 'Calcola la liquidazione IVA del trimestre, l’importo da versare con F24 e la scadenza.',
     file: 'tools-01-iva-trimestrale.png',
-    tone: 'soft',
-    href: '/demo/'
+    tone: 'soft'
   },
   {
     id: 'ravvedimento-operoso',
     title: 'Calcolatore ravvedimento operoso',
     desc: 'Calcola la sanzione ridotta e gli interessi per il ritardo, con i codici tributo per l’F24.',
     file: 'tools-02-ravvedimento-operoso.png',
-    tone: 'violet',
-    href: '/demo/'
+    tone: 'violet'
   },
   {
     id: 'scadenzario-fiscale',
     title: 'Scadenzario fiscale interattivo',
     desc: 'Calcola la liquidazione IVA del trimestre, l’importo da versare con F24 e la scadenza.',
     file: 'tools-03-scadenzario-fiscale.png',
-    tone: 'blue',
-    href: '/demo/'
+    tone: 'blue'
   },
   {
     id: 'interessi-moratori',
     title: 'Calcolatore interessi moratori',
     desc: 'Calcola la sanzione ridotta e gli interessi per il ritardo, con i codici tributo per l’F24.',
     file: 'tools-04-interessi-moratori.png',
-    tone: 'violet',
-    href: '/demo/'
+    tone: 'violet'
   },
   {
     id: 'simulatore-ires-irap-2026',
     title: 'Simulatore Ires e Irap 2026',
     desc: 'Calcola la liquidazione IVA del trimestre, l’importo da versare con F24 e la scadenza.',
     file: 'tools-05-simulatore-ires-irap.png',
-    tone: 'soft',
-    href: '/demo/'
+    tone: 'soft'
   }
 ];
 
+// Card del tool open source di replica dei paper quantitativi: è l'unica card
+// senza "Coming soon", quindi viene mostrata per prima.
+const xPost = {
+  id: 'alpha-assay-x-post',
+  title: 'Alpha-assay, la replica dei paper quant è open source',
+  headline: "L'AI può automatizzare la replica di paper quant? 🧪",
+  desc: 'Un tool open source nato da un’idea di Ken Griffin: riproduce i risultati di un paper quantitativo, verifica data leakage e robustezza, esegue validazioni out-of-sample e genera repliche ed estensioni.',
+  file: 'tools-06-alpha-assay-x-post.png',
+  tone: 'blue',
+  href: 'https://github.com/guidobriao/alpha-assay'
+};
+
+const xPostBullets = [
+  'Riproduce i risultati del paper',
+  'Controlla data leakage e robustezza',
+  'Esegue validazione out-of-sample',
+  'Genera repliche ed estensioni'
+];
+
 export default function ToolsPage() {
-  const [selectedTool, setSelectedTool] = useState(null);
+  const visibleFiscalTools = showComingSoonTools ? fiscalTools : [];
 
   return (
     <main className="tls-page">
       <section className="tls-hero">
         <div className="tls-hero-inner">
-          <span className="tls-pill">Strumenti fiscali</span>
+          <div className="tls-hero-badge">
+            <IconSlot file="hero-tools.svg" />
+            <span className="tls-pill">Strumenti fiscali</span>
+          </div>
           <h1>
             Strumenti gratuiti per la gestione <span>fiscale e finanziaria</span>
           </h1>
@@ -73,59 +97,48 @@ export default function ToolsPage() {
 
       <section className="tls-grid-section">
         <div className="tls-grid">
-          {fiscalTools.map((tool) => (
-            <article className="tls-card" key={tool.id}>
+          <article className="tls-card tls-card-x" key={xPost.id}>
+            <div className={`tls-card-media tls-tone-${xPost.tone}`}>
+              <Slot file={xPost.file} />
+            </div>
+            <div className="tls-card-body">
+              <h2>{xPost.headline}</h2>
+              <p>{xPost.title}</p>
+              <ul className="tls-x-list">
+                {xPostBullets.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              <p>{xPost.desc}</p>
+              <div className="tls-card-footer">
+                <a
+                  className="tls-try-link"
+                  href={xPost.href}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          {visibleFiscalTools.map((tool) => (
+            <article className="tls-card tls-card-soon" key={tool.id}>
               <div className={`tls-card-media tls-tone-${tool.tone}`}>
                 <Slot file={tool.file} />
+                <span className="tls-soon-badge">Coming soon</span>
               </div>
               <div className="tls-card-body">
                 <h2>{tool.title}</h2>
                 <p>{tool.desc}</p>
                 <div className="tls-card-footer">
-                  <button
-                    type="button"
-                    className="tls-try-link"
-                    onClick={() => setSelectedTool(tool)}
-                  >
-                    Provalo →
-                  </button>
+                  <span className="tls-soon-note">In arrivo</span>
                 </div>
               </div>
             </article>
           ))}
         </div>
-
-        {selectedTool && (
-          <div className="tls-preview-modal" role="dialog" aria-label={selectedTool.title}>
-            <div className="tls-preview-box">
-              <div className="tls-preview-top">
-                <span className="tls-pill">Strumento gratuito Nerva</span>
-                <button
-                  type="button"
-                  className="tls-close-btn"
-                  aria-label="Chiudi anteprima"
-                  onClick={() => setSelectedTool(null)}
-                >
-                  ✕
-                </button>
-              </div>
-              <h3>{selectedTool.title}</h3>
-              <p>{selectedTool.desc}</p>
-              <div className="tls-preview-actions">
-                <Link href={selectedTool.href} className="button dark">
-                  Apri in Nerva
-                </Link>
-                <button
-                  type="button"
-                  className="button"
-                  onClick={() => setSelectedTool(null)}
-                >
-                  Chiudi
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
       </section>
     </main>
   );
