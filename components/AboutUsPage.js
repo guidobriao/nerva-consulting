@@ -4,6 +4,8 @@ import Link from 'next/link';
 import React from 'react';
 import { useSite } from './SiteProvider';
 
+const basePrefix = process.env.NODE_ENV === "production" ? "/nerva-consulting" : "";
+
 function Slot({ file, className = '', alt = '' }) {
   const [failed, setFailed] = React.useState(false);
   if (failed) {
@@ -15,7 +17,7 @@ function Slot({ file, className = '', alt = '' }) {
   }
   return (
     <img
-      src={`/assets/images/${file}`}
+      src={`${basePrefix}/assets/images/${file}`}
       alt={alt || file}
       className={`abt-team-img ${className}`.trim()}
       onError={() => setFailed(true)}
