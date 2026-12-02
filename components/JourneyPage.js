@@ -19,7 +19,7 @@ const COPY = {
     heroTitleLead: 'Start with €9/mo software.',
     heroTitleHighlight: 'Scale with tailored execution.',
     heroDesc:
-      'Most companies are forced to choose between rigid off-the-shelf SaaS and overpriced consulting retainers. The Nerva Journey gives you an instant operational backbone first—then layers custom AI, financial strategy, and commercial execution directly onto your live data.',
+      'Most companies are forced to choose between rigid off-the-shelf SaaS and overpriced consulting retainers. The Nerva Journey gives you an instant operational backbone first-then layers custom AI, financial strategy, and commercial execution directly onto your live data.',
     heroPrimaryCta: 'Get started',
     heroSecondaryCta: 'Explore the 4 stages',
     heroMetrics: [
@@ -55,7 +55,7 @@ const COPY = {
     roadmapEyebrow: 'Step-by-step progression',
     roadmapTitle: 'How the Nerva Journey works',
     roadmapDesc:
-      'Move at your own pace—use Nerva purely as a self-serve platform, or activate custom engineering and advisory at any stage.',
+      'Move at your own pace-use Nerva purely as a self-serve platform, or activate custom engineering and advisory at any stage.',
     prevAria: 'Previous stage',
     nextAria: 'Next stage',
     dotsAria: 'Stage progress',
@@ -68,7 +68,7 @@ const COPY = {
         step: '01',
         tab: 'Core Platform',
         badge: 'Starting from €9/month',
-        title: 'Centralize operations in minutes—not months',
+        title: 'Centralize operations in minutes-not months',
         desc: 'Start with Nerva’s core treasury, invoicing, and cash-flow platform at a fraction of traditional ERP costs (€9/mo for micro-enterprises under €1M, €99/mo for SMEs over €1M). Connect your accounts, automate reconciliation, and establish a single source of truth immediately.',
         deliverables: [
           'Live multi-bank treasury, invoicing, and deadline tracking out of the box',
@@ -97,7 +97,7 @@ const COPY = {
         tab: 'Custom Execution',
         badge: 'Bespoke engineering & advisory',
         title: 'Build only the custom systems and strategy you actually need',
-        desc: 'When standard software reaches its limit, our team steps in to build and execute on top of Nerva—combining custom software/AI development, hands-on financial optimization, and full-funnel commercial operations under one roof.',
+        desc: 'When standard software reaches its limit, our team steps in to build and execute on top of Nerva-combining custom software/AI development, hands-on financial optimization, and full-funnel commercial operations under one roof.',
         deliverables: [
           'Custom AI agents, internal web/mobile apps, ERP/CRM integrations, and technical SEO',
           'Liquidity management, cost optimization, budgeting, and free cash flow forecasting',
@@ -143,14 +143,14 @@ const COPY = {
       {
         criterion: 'Customization',
         nerva: 'Modular AI agents, integrations, CRM, and workflows tailored to your exact bottleneck',
-        consulting: 'Everything built from scratch—slow to ship and expensive to maintain',
+        consulting: 'Everything built from scratch-slow to ship and expensive to maintain',
         saas: 'One-size-fits-all; forces your team to adapt to software limitations'
       },
       {
         criterion: 'Execution scope',
         nerva: 'Unified Software + Finance + Go-to-Market execution from one partner',
         consulting: 'Siloed vendors (dev shop vs. CFO advisor vs. marketing agency)',
-        saas: 'Software license only—zero operational or strategic execution'
+        saas: 'Software license only-zero operational or strategic execution'
       }
     ],
     faqEyebrow: 'Frequently asked questions',
@@ -169,7 +169,7 @@ const COPY = {
       {
         open: false,
         q: 'What kind of custom projects can you build on top of Nerva?',
-        a: 'Everything across three integrated areas: (1) Digital & AI Infrastructure—custom AI agents, web/mobile apps, CRM implementations, integrations, and technical SEO; (2) Financial Advisory—cash-flow forecasting, liquidity management, budgeting, and cost optimization; (3) Commercial Operations—go-to-market strategy, paid acquisition, B2B partnerships, and expansion/geomarketing analysis.'
+        a: 'Everything across three integrated areas: (1) Digital & AI Infrastructure-custom AI agents, web/mobile apps, CRM implementations, integrations, and technical SEO; (2) Financial Advisory-cash-flow forecasting, liquidity management, budgeting, and cost optimization; (3) Commercial Operations-go-to-market strategy, paid acquisition, B2B partnerships, and expansion/geomarketing analysis.'
       },
       {
         open: false,

@@ -76,7 +76,7 @@ const CONSULTING_COPY = {
         tab: '01 · Digital, AI & Software',
         badge: 'AI Systems, Software & Search',
         title: 'Digital Infrastructure, AI & Bespoke Software',
-        lead: 'We design, build, and manage the technical backbone your company runs on—combining conversion-engineered web platforms, search authority, enterprise software, and production AI systems.',
+        lead: 'We design, build, and manage the technical backbone your company runs on-combining conversion-engineered web platforms, search authority, enterprise software, and production AI systems.',
         file: 'consulting-01-digital-ai.png',
         pillars: [
           {
@@ -186,7 +186,7 @@ const CONSULTING_COPY = {
           {
             heading: 'CRM Sales Operations & KPI Governance',
             summary:
-              'Ensure no inbound opportunity stalls—combining automated CRM workflows, rapid human follow-up, and weekly executive reporting.',
+              'Ensure no inbound opportunity stalls-combining automated CRM workflows, rapid human follow-up, and weekly executive reporting.',
             points: [
               'CRM architecture & automation: business-hours vs. after-hours routing, commercial email sequences, documentation checklists, and 7-day automated follow-ups',
               'Hands-on sales enablement: phone and email lead qualification within 24 hours and end-to-end support through closing',
@@ -259,7 +259,7 @@ const CONSULTING_COPY = {
         {
           num: '03',
           title: 'Hands-On Build & Execution',
-          desc: 'Our engineers, financial advisors, and commercial operators implement the systems alongside your team—not from the sidelines.'
+          desc: 'Our engineers, financial advisors, and commercial operators implement the systems alongside your team-not from the sidelines.'
         },
         {
           num: '04',
@@ -290,7 +290,7 @@ const CONSULTING_COPY = {
         {
           open: false,
           q: 'What types of companies do you work with?',
-          a: 'We work with ambitious micro-enterprises, growing SMEs, and multi-location businesses across sectors—helping founders and management teams modernize operations, protect margins, and scale into new markets.'
+          a: 'We work with ambitious micro-enterprises, growing SMEs, and multi-location businesses across sectors-helping founders and management teams modernize operations, protect margins, and scale into new markets.'
         }
       ]
     },
@@ -354,7 +354,7 @@ const CONSULTING_COPY = {
         tab: '01 · Digital, AI & Software',
         badge: 'AI Systems, Software & Search',
         title: 'Infrastruttura Digitale, AI & Software su Misura',
-        lead: 'Progettiamo, sviluppiamo e gestiamo la spina dorsale tecnica della tua azienda—combinando piattaforme web progettate per convertire, autorevolezza sui motori di ricerca, software enterprise e sistemi AI in produzione.',
+        lead: 'Progettiamo, sviluppiamo e gestiamo la spina dorsale tecnica della tua azienda-combinando piattaforme web progettate per convertire, autorevolezza sui motori di ricerca, software enterprise e sistemi AI in produzione.',
         file: 'consulting-01-digital-ai.png',
         pillars: [
           {
@@ -464,7 +464,7 @@ const CONSULTING_COPY = {
           {
             heading: 'Sales Operations CRM & Governance KPI',
             summary:
-              'Evita che le opportunità in ingresso si fermino—combinando workflow CRM automatizzati, follow-up umano rapido e reporting settimanale.',
+              'Evita che le opportunità in ingresso si fermino-combinando workflow CRM automatizzati, follow-up umano rapido e reporting settimanale.',
             points: [
               'Architettura e automazione CRM: instradamento in orario e fuori orario, sequenze email commerciali, checklist documentali e follow-up automatici a 7 giorni',
               'Sales enablement operativo: qualificazione telefonica ed email dei lead entro 24 ore e supporto end-to-end fino alla chiusura',
@@ -537,7 +537,7 @@ const CONSULTING_COPY = {
         {
           num: '03',
           title: 'Sviluppo Operativo & Esecuzione',
-          desc: 'I nostri ingegneri, consulenti finanziari e operatori commerciali implementano i sistemi insieme al tuo team—non a distanza.'
+          desc: 'I nostri ingegneri, consulenti finanziari e operatori commerciali implementano i sistemi insieme al tuo team-non a distanza.'
         },
         {
           num: '04',
@@ -568,7 +568,7 @@ const CONSULTING_COPY = {
         {
           open: false,
           q: 'Con quali tipologie di aziende lavorate?',
-          a: 'Collaboriamo con microimprese ambiziose, PMI in crescita e realtà multi-sede in diversi settori—aiutando founder e management a modernizzare i processi, proteggere i margini e scalare su nuovi mercati.'
+          a: 'Collaboriamo con microimprese ambiziose, PMI in crescita e realtà multi-sede in diversi settori-aiutando founder e management a modernizzare i processi, proteggere i margini e scalare su nuovi mercati.'
         }
       ]
     },
@@ -632,7 +632,7 @@ const CONSULTING_COPY = {
         tab: '01 · Digital, IA & Software',
         badge: 'Sistemas de IA, Software & Pesquisa',
         title: 'Infraestrutura Digital, IA & Software à Medida',
-        lead: 'Concebe­mos, desenvolvemos e gerimos a base técnica da sua empresa—combinando plataformas web orientadas à conversão, autoridade de pesquisa, software empresarial e sistemas de IA em produção.',
+        lead: 'Concebe­mos, desenvolvemos e gerimos a base técnica da sua empresa-combinando plataformas web orientadas à conversão, autoridade de pesquisa, software empresarial e sistemas de IA em produção.',
         file: 'consulting-01-digital-ai.png',
         pillars: [
           {
@@ -742,7 +742,7 @@ const CONSULTING_COPY = {
           {
             heading: 'Sales Operations de CRM & Governação de KPIs',
             summary:
-              'Evite que oportunidades de entrada estagnem—combinando fluxos automatizados no CRM, acompanhamento humano rápido e reporte semanal.',
+              'Evite que oportunidades de entrada estagnem-combinando fluxos automatizados no CRM, acompanhamento humano rápido e reporte semanal.',
             points: [
               'Arquitetura e automação de CRM: encaminhamento em horário laboral e fora de horas, sequências de email comerciais, checklists documentais e follow-up automático em 7 dias',
               'Sales enablement operacional: qualificação de leads por telefone e email em 24 horas e acompanhamento ponta a ponta até ao fecho',
@@ -815,7 +815,7 @@ const CONSULTING_COPY = {
         {
           num: '03',
           title: 'Construção & Execução no Terreno',
-          desc: 'Os nossos engenheiros, consultores financeiros e operadores comerciais implementam os sistemas com a sua equipa—não à distância.'
+          desc: 'Os nossos engenheiros, consultores financeiros e operadores comerciais implementam os sistemas com a sua equipa-não à distância.'
         },
         {
           num: '04',
@@ -846,7 +846,7 @@ const CONSULTING_COPY = {
         {
           open: false,
           q: 'Com que tipos de empresas trabalham?',
-          a: 'Trabalhamos com microempresas ambiciosas, PME em crescimento e negócios multi-localização de vários setores—ajudando fundadores e equipas de gestão a modernizar operações, proteger margens e escalar para novos mercados.'
+          a: 'Trabalhamos com microempresas ambiciosas, PME em crescimento e negócios multi-localização de vários setores-ajudando fundadores e equipas de gestão a modernizar operações, proteger margens e escalar para novos mercados.'
         }
       ]
     },

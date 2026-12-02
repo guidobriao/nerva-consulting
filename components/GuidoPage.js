@@ -318,7 +318,7 @@ const COPY = {
       {
         open: false,
         q: 'Are answers always accurate?',
-        a: 'Answers are generated automatically and may contain errors—verify them before making decisions.',
+        a: 'Answers are generated automatically and may contain errors-verify them before making decisions.',
       },
       {
         open: false,

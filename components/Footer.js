@@ -116,7 +116,7 @@ export default function Footer() {
       </div>
 
       <div className="section-shell footer-v2-bottom">
-        <span>© 2026 GABRIELE GUIDOTTI — {lang === "en" ? "VAT ID:" : lang === "pt" ? "NIF:" : "P.IVA:"} 02587380508 — {lang === "en" ? "Tax code:" : lang === "pt" ? "Código fiscal:" : "C.F.:"} GDTGRL01L02G702S</span>
+        <span>© 2026 GABRIELE GUIDOTTI - {lang === "en" ? "VAT ID:" : lang === "pt" ? "NIF:" : "P.IVA:"} 02587380508 - {lang === "en" ? "Tax code:" : lang === "pt" ? "Código fiscal:" : "C.F.:"} GDTGRL01L02G702S</span>
       </div>
     </footer>
   );

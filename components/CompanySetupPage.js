@@ -195,7 +195,7 @@ const COPY = {
       {
         icon: 'setup-include-3.svg',
         title: 'Business account & invoicing software',
-        desc: 'Invoicing and account ready from day one in a focused setup version—what you need to bill and get paid right away without paying for bloated features yet.',
+        desc: 'Invoicing and account ready from day one in a focused setup version-what you need to bill and get paid right away without paying for bloated features yet.',
       },
     ],
     stepsPill: 'How it works',
@@ -248,7 +248,7 @@ const COPY = {
       {
         icon: 'setup-better-3.svg',
         title: 'Local regulatory fit',
-        desc: 'Built around local legal, tax, and filing rules—never a generic template copied from abroad.',
+        desc: 'Built around local legal, tax, and filing rules-never a generic template copied from abroad.',
       },
       {
         icon: 'setup-better-4.svg',
@@ -269,7 +269,7 @@ const COPY = {
     momentPill: 'An important milestone',
     momentTitle: 'It is normal to take your time before deciding',
     momentDesc:
-      'Starting a business is a big step. If you have questions or doubts, that is completely fine—book a no-obligation call and tell us about your project.',
+      'Starting a business is a big step. If you have questions or doubts, that is completely fine-book a no-obligation call and tell us about your project.',
     quoteLeftLead: 'Let’s talk about your idea, ',
     quoteLeftHighlight: 'with no commitment',
     quoteLeftDesc:

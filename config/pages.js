@@ -1,7 +1,7 @@
 // Which pages exist in the current build.
 //
 // "restricted" (the default) builds, links and serves only the pages flagged
-// `true` in PAGE_CONFIG — this is what production serves on GitHub Pages.
+// `true` in PAGE_CONFIG - this is what production serves on GitHub Pages.
 // "full" unlocks every page plus the full home page, and is what `next dev`
 // picks up from the committed `.env.development` file.
 //
@@ -75,7 +75,7 @@ export const PAGE_BY_PATH = new Map(
 );
 
 // Routes the static export generates. Only enabled pages are emitted, so a
-// disabled URL never ships as a 200 soft-404 — GitHub Pages serves its own 404.
+// disabled URL never ships as a 200 soft-404 - GitHub Pages serves its own 404.
 export const PAGE_SLUGS = NAV_PAGES.filter((p) => p.visible).map((p) =>
   p.path.slice(1, -1)
 );

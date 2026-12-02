@@ -1,12 +1,12 @@
-# Nerva — sito vetrina
+# Nerva - sito vetrina
 
 Sito marketing multilingua (EN / IT / PT) di Nerva, piattaforma fintech e AI per PMI e studi
 commercialisti. Costruito con Next.js (App Router) e React, senza TypeScript.
 
 ## Stack
 
-- **Next.js 16.4.6** — App Router, `cacheComponents: true`, `partialPrefetching: true`
-- **React 19.3** — tutti i componenti di pagina sono Client Component
+- **Next.js 16.4.6** - App Router, `cacheComponents: true`, `partialPrefetching: true`
+- **React 19.3** - tutti i componenti di pagina sono Client Component
 - **lucide-react** per le icone
 - **JavaScript** puro (JSX), alias `@/*` configurato in `jsconfig.json`
 

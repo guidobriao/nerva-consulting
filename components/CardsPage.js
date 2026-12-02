@@ -207,7 +207,7 @@ const COPY = {
     heroLead: 'Physical and virtual company cards ',
     heroHighlight: 'for your team',
     heroDesc:
-      'Physical and virtual cards for you and your team, with spending limits, real-time control, and automatic reconciliation—all inside Nerva.',
+      'Physical and virtual cards for you and your team, with spending limits, real-time control, and automatic reconciliation-all inside Nerva.',
     ctaPrimary: 'Get started',
     howItWorks: 'How it works',
     whyPill: 'Why Nerva',
@@ -227,7 +227,7 @@ const COPY = {
       {
         icon: 'cards-why-3.svg',
         title: 'Real-time visibility',
-        desc: 'Every card transaction appears right away in Nerva with categories and notes—no end-of-month chasing.',
+        desc: 'Every card transaction appears right away in Nerva with categories and notes-no end-of-month chasing.',
       },
       {
         icon: 'cards-why-4.svg',
@@ -251,7 +251,7 @@ const COPY = {
         num: '02',
         eyebrow: 'Customization',
         title: 'Set spending limits and team rules',
-        desc: 'Assign clear limits and rules for each card—ATMs, online checkouts, and foreign spend—so teams stay autonomous under your control.',
+        desc: 'Assign clear limits and rules for each card-ATMs, online checkouts, and foreign spend-so teams stay autonomous under your control.',
         file: 'carte-04-limiti.png',
         flip: true,
       },
@@ -431,7 +431,7 @@ const COPY = {
         num: '02',
         eyebrow: 'Personalização',
         title: 'Defina limites de gastos e regras para a equipa',
-        desc: 'Atribua limites e regras claras para cada cartão—levantamentos, compras online e estrangeiro—com controlo total.',
+        desc: 'Atribua limites e regras claras para cada cartão-levantamentos, compras online e estrangeiro-com controlo total.',
         file: 'carte-04-limiti.png',
         flip: true,
       },

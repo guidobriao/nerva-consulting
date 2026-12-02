@@ -48,11 +48,11 @@ const HOME_COPY = {
     b1Name: 'Treasury',
     b1Title: 'Cash flow and schedules always up to date',
     b1Lead:
-      'Keep due dates and cash flows under control in real time. AI automatically matches transactions and invoices—you decide whether to confirm or edit.',
+      'Keep due dates and cash flows under control in real time. AI automatically matches transactions and invoices-you decide whether to confirm or edit.',
     b2Name: 'Accounting',
     b2Title: 'Automated accounting entries',
     b2Lead:
-      'Automate up to 95% of your firm’s accounting entries. Choose how many clients to start with. Direct support—no tickets.',
+      'Automate up to 95% of your firm’s accounting entries. Choose how many clients to start with. Direct support-no tickets.',
     b3Name: 'Banking',
     b3Title: 'Accounts, cards, and payments in one place',
     b3Lead:

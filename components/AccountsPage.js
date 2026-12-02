@@ -316,7 +316,7 @@ const COPY = {
         icon: 'account-step-2.svg',
         tab: 'Verify identity',
         title: 'Verify your identity',
-        desc: 'Verify your identity right from your smartphone simply and securely—no branch appointments.',
+        desc: 'Verify your identity right from your smartphone simply and securely-no branch appointments.',
       },
       {
         n: '3',

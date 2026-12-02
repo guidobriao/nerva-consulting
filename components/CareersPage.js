@@ -231,7 +231,7 @@ const COPY = {
       {
         icon: 'careers-reason-2.svg',
         title: 'Growth',
-        desc: 'Personal and role growth. You can expand your skills, broaden your scope, and move internally—not just climb a single vertical ladder.'
+        desc: 'Personal and role growth. You can expand your skills, broaden your scope, and move internally-not just climb a single vertical ladder.'
       },
       {
         icon: 'careers-reason-3.svg',
@@ -261,7 +261,7 @@ const COPY = {
       },
       {
         title: 'Integrity',
-        desc: 'Transparent, consistent decisions with no hidden agenda—even when they feel uncomfortable.'
+        desc: 'Transparent, consistent decisions with no hidden agenda-even when they feel uncomfortable.'
       }
     ],
     practiceHeading: 'How they translate into practice',
@@ -328,7 +328,7 @@ const COPY = {
         n: '6',
         label: 'Co-founder',
         title: 'Co-founder interview',
-        desc: 'Final step: you will meet directly with one of Nerva’s three founders (Mattia Montepara, Dario Prencipe, or Lorenzo Liguori). It is an informal conversation, yet an important one—building company culture starts with people.',
+        desc: 'Final step: you will meet directly with one of Nerva’s three founders (Mattia Montepara, Dario Prencipe, or Lorenzo Liguori). It is an informal conversation, yet an important one-building company culture starts with people.',
         file: 'careers-step-sel-6-cofounder.png'
       }
     ],
@@ -359,7 +359,7 @@ const COPY = {
       'As a company, we offer a range of benefits that help every team member balance work and personal life.',
     welfareTitle: 'Welfare budget',
     welfareDesc:
-      'An annual budget to spend as you prefer on learning, travel, or entertainment—yes, including Amazon, Netflix, and Spotify.',
+      'An annual budget to spend as you prefer on learning, travel, or entertainment-yes, including Amazon, Netflix, and Spotify.',
     welfareTag: '✓ For the whole team',
     officeTitle: 'Functional office',
     officeDesc: 'We have an office in the Maciachini area with meeting rooms, a kitchen, and ping pong.',
@@ -390,7 +390,7 @@ const COPY = {
       },
       {
         q: 'Are interviews online or in person?',
-        a: 'They are always online, except for specific roles where an in-person step applies—in which case we let you know in advance.'
+        a: 'They are always online, except for specific roles where an in-person step applies-in which case we let you know in advance.'
       },
       {
         q: 'What kind of growth path can I expect?',
@@ -422,7 +422,7 @@ const COPY = {
       {
         icon: 'careers-reason-2.svg',
         title: 'Crescimento',
-        desc: 'Crescimento pessoal e de função. Podes ampliar competências, alargar o teu perímetro e evoluir internamente—não apenas numa linha vertical.'
+        desc: 'Crescimento pessoal e de função. Podes ampliar competências, alargar o teu perímetro e evoluir internamente-não apenas numa linha vertical.'
       },
       {
         icon: 'careers-reason-3.svg',
@@ -452,7 +452,7 @@ const COPY = {
       },
       {
         title: 'Integridade',
-        desc: 'Decisões transparentes e coerentes, sem segundas intenções—mesmo quando são desconfortáveis.'
+        desc: 'Decisões transparentes e coerentes, sem segundas intenções-mesmo quando são desconfortáveis.'
       }
     ],
     practiceHeading: 'Como se traduzem na prática',
@@ -519,7 +519,7 @@ const COPY = {
         n: '6',
         label: 'Co-founder',
         title: 'Entrevista com um co-founder',
-        desc: 'Último passo: vais conhecer diretamente um dos três fundadores da Nerva (Mattia Montepara, Dario Prencipe ou Lorenzo Liguori). É uma conversa informal, mas importante—construir cultura começa pelas pessoas.',
+        desc: 'Último passo: vais conhecer diretamente um dos três fundadores da Nerva (Mattia Montepara, Dario Prencipe ou Lorenzo Liguori). É uma conversa informal, mas importante-construir cultura começa pelas pessoas.',
         file: 'careers-step-sel-6-cofounder.png'
       }
     ],
@@ -550,7 +550,7 @@ const COPY = {
       'Enquanto empresa, oferecemos um conjunto de benefícios que ajudam todos os colaboradores a conciliar trabalho e vida pessoal.',
     welfareTitle: 'Orçamento de bem-estar',
     welfareDesc:
-      'Um orçamento anual para usar como preferires em formação, viagens ou entretenimento—sim, incluindo Amazon, Netflix e Spotify.',
+      'Um orçamento anual para usar como preferires em formação, viagens ou entretenimento-sim, incluindo Amazon, Netflix e Spotify.',
     welfareTag: '✓ Para toda a equipa',
     officeTitle: 'Escritório funcional',
     officeDesc: 'Temos um escritório na zona de Maciachini com salas de reunião, cozinha e pingue-pongue.',
@@ -581,7 +581,7 @@ const COPY = {
       },
       {
         q: 'As entrevistas são online ou presenciais?',
-        a: 'São sempre online, salvo exceções para funções específicas—nesses casos avisamos-te com antecedência.'
+        a: 'São sempre online, salvo exceções para funções específicas-nesses casos avisamos-te com antecedência.'
       },
       {
         q: 'Que percurso de crescimento posso esperar?',

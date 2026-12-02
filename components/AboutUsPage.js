@@ -77,8 +77,8 @@ const COPY = {
     ],
     linkedinAria: (name) => `Profilo LinkedIn di ${name}`,
     teamMembers: [
-      { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.png', linkedin: 'https://www.linkedin.com/', bio: 'Laureato con 108/110 in Ingegneria Gestionale all’Università di Pisa, magistrale al Politecnico di Milano (con exchange alla RWTH Aachen) e in Data Science & Engineering all’Instituto Superior Técnico di Lisbona. Come Data Scientist ha sviluppato pipeline di demand forecasting (LightGBM, SARIMAX), sistemi di riconciliazione automatica tra flussi bancari e fatture su AWS Lambda e soluzioni LLM/RAG con Amazon Bedrock e Q.' },
-      { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.png', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laureato in Ingegneria Aerospaziale all’Università di Pisa e studente magistrale in Ingegneria Gestionale al Politecnico di Torino. In Olivia ha seguito lo sviluppo del prodotto e delle operazioni fin dalle fasi iniziali fino a ~450k€ di ricavi annui e all’acquisizione, gestendo oltre 200 clienti e coordinando team commerciali, tecnici e operativi su forecasting, reportistica KPI e automazione dei processi.' },
+      { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.png', linkedin: 'https://www.linkedin.com/', bio: 'Laurea triennale in Ingegneria Gestionale presso l’Università di Pisa e laurea magistrale in Ingegneria e Scienza dei Dati e Ingegneria Gestionale tra Politecnico di Milano, RWTH Aachen e Instituto Superior Técnico. Anni di esperienza come Data Scientist, avendo realizzato sistemi in produzione in ambiti quali workflow AI/LLM, riconciliazione finanziaria automatizzata e forecasting.' },
+      { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.png', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laurea triennale in Ingegneria Aerospaziale presso l’Università di Pisa e laurea magistrale in Ingegneria Gestionale al Politecnico di Torino, con esperienza pratica in sviluppo prodotto, operazioni aziendali e delivery ai clienti. Ha contribuito a far crescere una startup dalle fasi iniziali fino a una crescita strutturata e a un’acquisizione di successo, lavorando a stretto contatto con i clienti e allineando team commerciali, tecnici e operativi tra automazione dei processi, reportistica KPI ed esecuzione commerciale.' },
       { name: 'Andrea Incerti', role: 'Corporate Finance & Business Advisory', file: 'about-team-andrea.jpeg', linkedin: 'https://www.linkedin.com/', bio: 'Andrea ha studiato Ingegneria Gestionale all’Università degli Studi di Modena e Reggio Emilia e si è focalizzato sulla finanza al Politecnico di Milano. Unisce analisi finanziaria e conoscenza del funzionamento delle imprese, aiutando le aziende a individuare ciò che determina la redditività, prevedere il fabbisogno di liquidità e valutare le opportunità di investimento. Il suo lavoro offre ai team di management una visione più chiara della performance finanziaria e una base solida per decidere dove investire e come crescere.' }
     ],
     joinTitleLead: 'Vuoi entrare in ',
@@ -86,21 +86,21 @@ const COPY = {
     joinDesc: "Cerchiamo persone motivate e desiderose di fare la differenza per le PMI e per il futuro dell'Italia.",
     joinCta: 'Scopri le posizioni aperte'
   },
-  en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually—or can do better—thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help small and medium-sized businesses and accounting firms simplify administrative and financial management through technology.', 'The name “Nerva” draws inspiration from classical heritage—a symbol of foresight, clarity, and sound judgment.', 'In the same way, Nerva gives business owners clear visibility into their numbers so they can make confident, informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], linkedinAria: (name) => `${name} LinkedIn profile`,
+  en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually, or can do better, thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help small and medium-sized businesses and accounting firms simplify administrative and financial management through technology.', 'The name “Nerva” draws inspiration from classical heritage-a symbol of foresight, clarity, and sound judgment.', 'In the same way, Nerva gives business owners clear visibility into their numbers so they can make confident, informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], linkedinAria: (name) => `${name} LinkedIn profile`,
     teamMembers: [
       {
         name: 'Gabriele Guidotti',
         role: 'Data Scientist & AI Engineer',
         file: 'about-team-gabriele.png',
         linkedin: 'https://www.linkedin.com/',
-        bio: 'BSc in Management Engineering (108/110) from the University of Pisa, MSc at Politecnico di Milano (with an exchange at RWTH Aachen), and MSc in Data Science & Engineering at Instituto Superior Técnico in Lisbon. As a Data Scientist, he built production demand-forecasting pipelines (LightGBM, SARIMAX), automated bank-to-invoice reconciliation services on Dockerized AWS Lambda, and LLM/RAG solutions with Amazon Bedrock and Amazon Q.'
+        bio: 'BSc in Industrial Engineering from the University of Pisa, MSc in Data Science & Engineering and Engineering Management across Politecnico di Milano, RWTH Aachen, and Instituto Superior Técnico. Years of experience as a Data Scientist, having built production systems across AI/LLM workflows, automated financial reconciliation and forecasting.'
       },
       {
         name: 'Davide Guariniello',
         role: 'Product Manager & Business Operations',
         file: 'about-team-davide.png',
         linkedin: 'https://www.linkedin.com/in/dguariniello',
-        bio: 'BSc in Aerospace Engineering from the University of Pisa and MSc student in Management Engineering at Politecnico di Torino. At Olivia, he helped scale the business from early stage to ~€450k in annual revenue and a successful acquisition, supporting 200+ clients and aligning commercial, technical, and operations teams across forecasting, KPI reporting, and process automation.'
+        bio: 'BSc in Aerospace Engineering from the University of Pisa and MSc in Management Engineering at Politecnico di Torino, with hands-on experience in product development, business operations, and client delivery. Contributed to scaling a startup from early-stage operations to structured growth and a successful acquisition, working closely with customers and aligning commercial, technical, and operations teams across process automation, KPI reporting and commercial execution.'
       },
       {
         name: 'Andrea Incerti',
@@ -121,7 +121,7 @@ const COPY = {
     heroTitleLead: 'Queremos simplificar a gestão administrativa, financeira e contabilística de empresas e contabilistas ',
     heroTitleHighlight: 'com a IA',
     heroDesc:
-      'Fazemo-lo medindo aquilo que empresas e contabilistas deixam de ter de fazer manualmente — ou passam a fazer melhor — graças à Nerva.',
+      'Fazemo-lo medindo aquilo que empresas e contabilistas deixam de ter de fazer manualmente - ou passam a fazer melhor - graças à Nerva.',
     heroCta: 'Ver vagas abertas',
     missionEyebrow: 'A nossa missão',
     missionTitleLead: 'Porquê a ',
@@ -164,21 +164,21 @@ const COPY = {
         role: 'Data Scientist & AI Engineer',
         file: 'about-team-gabriele.png',
         linkedin: 'https://www.linkedin.com/',
-        bio: 'Licenciado com 108/110 em Engenharia de Gestão pela Universidade de Pisa, mestrado no Politecnico di Milano (com intercâmbio na RWTH Aachen) e mestrado em Data Science & Engineering no Instituto Superior Técnico, em Lisboa. Como Data Scientist, desenvolveu pipelines de demand forecasting (LightGBM, SARIMAX), serviços automáticos de reconciliação bancária e de faturas em AWS Lambda e soluções LLM/RAG com Amazon Bedrock e Q.'
+        bio: 'Licenciatura em Engenharia Industrial pela Universidade de Pisa e mestrado em Engenharia e Ciência de Dados e Engenharia Industrial entre o Politecnico di Milano, a RWTH Aachen e o Instituto Superior Técnico. Anos de experiência como Data Scientist, tendo construído sistemas em produção em áreas como fluxos de IA/LLM, reconciliação financeira automatizada e forecasting.'
       },
       {
         name: 'Davide Guariniello',
         role: 'Product Manager & Business Operations',
         file: 'about-team-davide.png',
         linkedin: 'https://www.linkedin.com/in/dguariniello',
-        bio: 'Licenciado em Engenharia Aeroespacial pela Universidade de Pisa e mestrando em Engenharia de Gestão no Politecnico di Torino. Na Olivia acompanhou o desenvolvimento do produto e das operações desde a fase inicial até ~450 mil € de receita anual e à aquisição, apoiando mais de 200 clientes e coordenando equipas comerciais, técnicas e operacionais em forecasting, reporting de KPI e automação de processos.'
+        bio: 'Licenciatura em Engenharia Aeroespacial pela Universidade de Pisa e mestrado em Engenharia Industrial no Politecnico di Torino, com experiência prática em desenvolvimento de produto, operações empresariais e entrega a clientes. Contribuiu para o crescimento de uma startup desde as fases iniciais até um crescimento estruturado e uma aquisição bem-sucedida, trabalhando em estreita colaboração com clientes e alinhando equipas comerciais, técnicas e operacionais entre automação de processos, reporte de KPI e execução comercial.'
       },
       {
         name: 'Andrea Incerti',
         role: 'Corporate Finance & Business Advisory',
         file: 'about-team-andrea.jpeg',
         linkedin: 'https://www.linkedin.com/',
-        bio: 'Andrea estudou Engenharia de Gestão na Universidade de Modena e Reggio Emilia e especializou-se em finanças no Politecnico di Milano. Combina análise financeira com uma compreensão de como as empresas operam, ajudando organizações a identificar os fatores que impulsionam a rentabilidade, prever necessidades de liquidez e avaliar oportunidades de investimento. O seu trabalho oferece às equipas de gestão uma visão mais clara do desempenho financeiro e uma base para decidir onde investir e como crescer.'
+        bio: 'Andrea estudou Engenharia Industrial na Universidade de Modena e Reggio Emilia e especializou-se em finanças no Politecnico di Milano. Combina análise financeira com uma compreensão de como as empresas operam, ajudando organizações a identificar os fatores que impulsionam a rentabilidade, prever necessidades de liquidez e avaliar oportunidades de investimento. O seu trabalho oferece às equipas de gestão uma visão mais clara do desempenho financeiro e uma base para decidir onde investir e como crescer.'
       }
     ],
     joinTitleLead: 'Quer juntar-se à ',

@@ -186,7 +186,7 @@ const CONTENT = {
         num: '02',
         badgeTitle: 'Agentic accounting',
         title: 'Up to 95% automated entries',
-        desc: 'Nerva generates automatic accounting entry proposals—you can accept, edit, and confirm.',
+        desc: 'Nerva generates automatic accounting entry proposals-you can accept, edit, and confirm.',
         bullets: [
           '✓ Entry proposals for invoices, receipts, and bank transactions',
           '✓ Automated journal entries: fee detection, asset tracking, and booking',
@@ -250,7 +250,7 @@ const CONTENT = {
       {
         open: true,
         q: 'Do I have to change my chart of accounts to use Nerva?',
-        a: 'No. If you prefer, we import your chart of accounts as is—no need to reorganize anything to get started. To unlock Nerva’s full potential, you can complete migration in just 30 minutes.',
+        a: 'No. If you prefer, we import your chart of accounts as is-no need to reorganize anything to get started. To unlock Nerva’s full potential, you can complete migration in just 30 minutes.',
       },
       {
         open: false,
@@ -265,7 +265,7 @@ const CONTENT = {
       {
         open: false,
         q: 'How does customer support work?',
-        a: 'In the first few weeks we schedule free training sessions together. Afterward, you always have direct support via chat and email from Nerva’s customer success team—no tickets. Helping you get the most out of the platform is our priority.',
+        a: 'In the first few weeks we schedule free training sessions together. Afterward, you always have direct support via chat and email from Nerva’s customer success team-no tickets. Helping you get the most out of the platform is our priority.',
       },
       {
         open: false,
@@ -277,7 +277,7 @@ const CONTENT = {
     formTitlePrefix: 'Discover what Nerva does for ',
     formTitleHighlight: 'accountants',
     formDesc:
-      'No obligation: we call you and share how we help accounting firms—and how we can help yours.',
+      'No obligation: we call you and share how we help accounting firms-and how we can help yours.',
     formCardTitle: 'Fill out the form',
     formCardSub: 'We will get back to you in the coming days to answer your questions.',
     labelNome: 'First name *',
@@ -329,7 +329,7 @@ const CONTENT = {
         num: '02',
         badgeTitle: 'Contabilidade agêntica',
         title: 'Até 95% de lançamentos automatizados',
-        desc: 'A Nerva gera propostas automáticas de lançamentos contabilísticos—pode aceitar, ajustar e confirmar.',
+        desc: 'A Nerva gera propostas automáticas de lançamentos contabilísticos-pode aceitar, ajustar e confirmar.',
         bullets: [
           '✓ Propostas de lançamento para faturas, talões e movimentos bancários',
           '✓ Diário automático: identificação de comissões, registo e controlo de ativos',
@@ -393,7 +393,7 @@ const CONTENT = {
       {
         open: true,
         q: 'Tenho de alterar o meu plano de contas para usar a Nerva?',
-        a: 'Não. Se preferir, importamos o seu plano de contas tal como está—não precisa de reorganizar nada para começar. Para aproveitar todo o potencial da Nerva, pode concluir a migração em apenas 30 minutos.',
+        a: 'Não. Se preferir, importamos o seu plano de contas tal como está-não precisa de reorganizar nada para começar. Para aproveitar todo o potencial da Nerva, pode concluir a migração em apenas 30 minutos.',
       },
       {
         open: false,
@@ -420,7 +420,7 @@ const CONTENT = {
     formTitlePrefix: 'Descubra o que a Nerva faz pelos ',
     formTitleHighlight: 'contabilistas',
     formDesc:
-      'Sem compromisso: ligamos e explicamos como apoiamos os escritórios de contabilidade—e o que podemos fazer pelo seu.',
+      'Sem compromisso: ligamos e explicamos como apoiamos os escritórios de contabilidade-e o que podemos fazer pelo seu.',
     formCardTitle: 'Preencha o formulário',
     formCardSub: 'Entraremos em contacto nos próximos dias para responder às suas questões.',
     labelNome: 'Nome *',
