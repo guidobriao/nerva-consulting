@@ -66,13 +66,13 @@ body {
     margin: 0;
     background: #ffffff;
     color: var(--ink);
-    font-family: 'Manrope', var(--font-body), 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
 }
 
 h1, h2, h3, h4 {
-    font-family: var(--font-headline), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Manrope', 'Plus Jakarta Sans', 'DM Sans', sans-serif;
     color: var(--navy);
     letter-spacing: -0.025em;
 }
