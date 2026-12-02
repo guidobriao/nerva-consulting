@@ -51,12 +51,7 @@ export function generateStaticParams() {
   return Array.from(slugs).map((slug) => ({ slug }));
 }
 
-async function DynamicSearchParamsWrapper({ Component, searchParams }) {
-  const resolved = (await searchParams) || {};
-  return <Component searchParams={resolved} />;
-}
-
-async function SlugResolver({ params, searchParams }) {
+async function SlugResolver({ params }) {
   const { slug } = await params;
   const path = `/${slug}/`;
 
@@ -72,7 +67,7 @@ async function SlugResolver({ params, searchParams }) {
     const Component = PAGE_COMPONENTS[page.key];
     if (Component) {
       if (PAGES_READING_SEARCH_PARAMS.has(page.key)) {
-        return <DynamicSearchParamsWrapper Component={Component} searchParams={searchParams} />;
+        return <Component searchParams={{}} />;
       }
       return <Component />;
     }
