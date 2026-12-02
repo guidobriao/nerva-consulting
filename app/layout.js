@@ -1,36 +1,18 @@
-import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import './globals.css';
 import { SiteProvider } from '@/components/SiteProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { DEFAULT_LANG, LANG_COOKIE, isSupportedLang } from '@/lib/locale';
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-headline'
-});
-
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-body'
-});
 
 export const metadata = {
-  title: 'Nerva: Business Financial Management',
-  description: 'Turn cash into decisions.'
+  title: 'Nerva — Consulting',
+  description: 'Nerva Consulting',
 };
 
-// La lingua arriva dal cookie, quindi l'intero albero va renderizzato a richiesta.
 export default function RootLayout({ children }) {
-  const cookieLang = undefined;
-  const lang = isSupportedLang(cookieLang) ? cookieLang : DEFAULT_LANG;
-
   return (
-    <html lang={lang} className={`${plusJakarta.variable} ${inter.variable}`}>
+    <html lang="en">
       <body>
-        <SiteProvider initialLang={lang}>
+        <SiteProvider>
           <Header />
           {children}
           <Footer />
