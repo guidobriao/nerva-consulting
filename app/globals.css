@@ -66,7 +66,7 @@ body {
     margin: 0;
     background: #ffffff;
     color: var(--ink);
-    font-family: var(--font-body), 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Manrope', var(--font-body), 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
 }
@@ -2229,17 +2229,33 @@ main.blg-page > section.blg-hero {
     gap: 10px; color: var(--cobalt-deep);
 }
 
-.blg-pagination {
-    display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 40px; flex-wrap: wrap;
+.blg-carousel-wrap {
+    position: relative; display: flex; align-items: center; gap: 14px;
 }
 
-.blg-page-btn {
-    min-width: 36px; height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--cobalt-border); background: #ffffff; color: var(--navy); font-weight: 700; font-size: 0.88rem; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+.blg-carousel-wrap .blg-posts-grid {
+    flex: 1 1 auto; min-width: 0;
 }
 
-.blg-page-btn:hover,
-.blg-page-btn:focus-visible {
-    background: #eef4ff; border-color: rgba(0, 71, 171, 0.34); color: var(--cobalt);
+.blg-step-arrow {
+    flex: 0 0 42px; width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(0, 71, 171, 0.22); background: #ffffff; color: var(--navy); font-size: 1.5rem; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 8px 20px rgba(11, 31, 75, 0.08); transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.blg-step-arrow:hover,
+.blg-step-arrow:focus-visible {
+    background: var(--cobalt); border-color: var(--cobalt); color: #ffffff; transform: translateY(-1px);
+}
+
+.blg-step-dots {
+    display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 32px;
+}
+
+.blg-step-dot {
+    width: 9px; height: 9px; padding: 0; border: 0; border-radius: 999px; background: rgba(11, 31, 75, 0.24); cursor: pointer; transition: width 0.22s ease, background-color 0.22s ease;
+}
+
+.blg-step-dot.is-active {
+    width: 24px; background: #0b1f4b;
 }
 
 .blg-post-reader {
@@ -5528,8 +5544,7 @@ main.acc-page {
 .acc-step-tab.is-active,
 .car-mode-btn.is-active,
 .car-step-pill.is-active,
-.jb-tab.is-active,
-.blg-page-btn.is-active {
+.jb-tab.is-active {
     background: var(--cobalt) !important; border-color: var(--cobalt) !important; color: #ffffff !important;
 }
 .a-step-tab.is-active .a-step-num, .c-step-tab.is-active .c-step-num, .acc-step-tab.is-active .acc-step-num {
@@ -8354,6 +8369,14 @@ main.acc-page {
     order: 2;
 }
 
+.blg-carousel-wrap {
+    gap: 8px;
+}
+
+.blg-step-arrow {
+    flex: 0 0 36px; width: 36px; height: 36px;
+}
+
 .blg-newsletter-form {
     grid-template-columns: 1fr;
 }
@@ -8905,3 +8928,4 @@ main.prl-page .prl-vs .prl-table .prl-table-row {
 .blg-single-lead strong {
     font-weight: 700;
 }
+
