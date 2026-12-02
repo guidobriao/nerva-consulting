@@ -1,4 +1,5 @@
 export const PAGE_CONFIG = {
+  home: false,
   treasury: false,
   payments: false,
   accounts: false,
@@ -16,6 +17,7 @@ export const PAGE_CONFIG = {
 };
 
 const ENV_OVERRIDE_MAP = {
+  home: process.env.NEXT_PUBLIC_PAGE_HOME,
   treasury: process.env.NEXT_PUBLIC_PAGE_TESORERIA,
   payments: process.env.NEXT_PUBLIC_PAGE_PAGAMENTI,
   accounts: process.env.NEXT_PUBLIC_PAGE_CONTI,
