@@ -279,7 +279,7 @@ const COPY = {
         href: "/accountants/",
       },
     ],
-    faqEyebrow: "FREQUENTLY ASKED QUESTIONS",
+    faqEyebrow: "Frequently asked questions",
     faqTitle: "Have questions?",
     faqs: [
       {
@@ -425,7 +425,7 @@ const COPY = {
         href: "/accountants/",
       },
     ],
-    faqEyebrow: "PERGUNTAS FREQUENTES",
+    faqEyebrow: "Perguntas frequentes",
     faqTitle: "Tem dúvidas?",
     faqs: [
       {

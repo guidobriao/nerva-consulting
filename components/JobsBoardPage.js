@@ -65,51 +65,64 @@ const BASE_COMPANY_INFO = {
 const ROLES_DATA = {
   en: [
     {
-      id: 'business-developer',
-      title: 'Business Developer',
-      badges: ['Hybrid / remote'],
-      compensation: 'Uncapped performance bonus',
+      id: "business-developer",
+      title: "Business Developer",
+      badges: ["Hybrid / remote"],
+      compensation: "Uncapped performance bonus",
       whoWeAreLookingFor:
-        'B2B Business Developer driving pipeline and closing deals; 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+        "We are looking for a commercially driven Business Developer with strong hunting and relationship-building skills, able to open new B2B opportunities, activate strategic partnerships and turn qualified leads into closed deals with high ownership and a pragmatic, results-oriented mindset.",
       requirements: [
         "Bachelor's degree in Business, Economics, Engineering, Communication or related fields",
-        '1–3 years of experience in Business Development, B2B Sales, Account Management or consulting',
-        'Strong prospecting, negotiation and relationship-building skills with decision-makers',
-        'Consultative mindset focused on real business value and closing',
-        'Good command of English and fluent Italian',
-        'Interest in AI, fintech, software and digital transformation',
-        'Strong proficiency in Excel / Google Sheets and CRM tools',
-        'High ownership, accountability and results orientation'
+        "1–3 years of experience in B2B sales, business development, outbound prospecting, partnerships or consulting",
+        "Proven ability to run discovery calls, tailor value propositions and close deals with decision-makers",
+        "Strong negotiation, prospecting and relationship-building skills with a results-oriented mindset",
+        "Clear written and verbal communication skills and good command of English",
+        "Genuine interest in AI, fintech, software, B2B growth and commercial expansion",
+        "Good proficiency in CRM tools, spreadsheets and outbound/commercial workflows",
+        "High autonomy, resilience, team spirit and strong drive to beat targets"
       ],
       responsibilities: [
-        'Identifying, qualifying and opening new B2B opportunities across target SMEs and partners',
-        'Running discovery calls, product walkthroughs and commercial negotiations through closing',
-        'Tracking pipeline metrics, conversion rates and forecasts accurately in CRM and spreadsheets',
-        'Collaborating with product, marketing and leadership on positioning and market feedback',
-        'Building long-term relationships with strategic accounts and referral partners'
+        "Identifying, mapping and qualifying new B2B prospects, commercial partners and participation opportunities",
+        "Running outreach, discovery calls, tailored pitches and negotiations through to contract confirmation and closing",
+        "Collaborating with commercial, product and marketing teams on positioning, messaging and lead handoff",
+        "Tracking pipeline metrics, conversion rates and forecasts accurately in CRM and spreadsheets",
+        "Building lasting relationships with strategic clients, referral partners and commercial accounts"
+      ],
+      niceToHave: [
+        "Experience in B2B SaaS, fintech or selling to SMEs, accounting firms or decision-makers like founders and CFOs",
+        "Experience building or scaling outbound channels, referral networks or B2B partnerships",
+        "Familiarity with commercial prospecting, outreach sequences and sales enablement tools",
+        "Experience working in fast-growing startups, scale-ups or commercial consulting environments",
+        "Strong analytical habit in reading pipeline numbers and turning insights into commercial actions"
+      ],
+      whatWeOffer: [
+        "Uncapped performance bonus: 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations",
+        "Opportunity to work on a high-impact fintech & AI product with real clients and partners",
+        "Dynamic, high-responsibility environment with fast growth and clear targets",
+        "Direct collaboration with management, sales and the product team",
+        "Hybrid / remote work"
       ]
     },
     {
-      id: 'software-engineer-intern',
-      title: 'Software Engineer Intern',
-      badges: ['Hybrid / remote'],
-      compensation: 'Curricular or extracurricular internship',
+      id: "software-engineer-intern",
+      title: "Software Engineer Intern",
+      badges: ["Hybrid / remote"],
+      compensation: "Curricular or extracurricular internship",
       whoWeAreLookingFor:
-        'We are looking for a curious, hands-on Software Engineer Intern eager to build real software and AI-powered workflows alongside engineering, data and product in a fast-moving environment.',
+        "We are looking for a curious, hands-on Software Engineer Intern eager to build end-to-end product features and AI workflows on core financial data alongside engineering, data, product and design teammates.",
       requirements: [
-        "Bachelor's or Master's degree (or final year) in Computer Science, Software Engineering, Data Science or related STEM fields",
-        'Solid programming fundamentals and familiarity with Python, TypeScript or modern web/backend stack',
-        'Comfort with Git, basic testing, debugging and structured problem-solving',
-        'Interest in AI applications, automations, data pipelines and product engineering',
-        'Good command of English and strong communication skills',
-        'High ownership, curiosity and drive to ship and iterate quickly'
+        "Bachelor's or Master's degree (or final year) in Computer Science, Data Science, Engineering, Mathematics or related STEM fields",
+        "Solid foundations in algorithms, linear algebra/statistics, software design and modern Git workflows",
+        "Hands-on experience with Python and/or TypeScript, APIs, databases and automated unit testing",
+        "Interest in applied AI systems, evals, data pipelines and clean, maintainable production code",
+        "High ownership, pragmatism, attention to detail and fluency in Italian and English"
       ],
       responsibilities: [
-        'Supporting design, implementation and iteration of software features, integrations and AI workflows',
-        'Writing clean, testable code and participating in code reviews and technical documentation',
-        'Collaborating daily with product, data and engineering teammates to turn real user needs into working solutions',
-        'Running experiments, evaluations, bug fixes and performance/reliability improvements',
-        'Helping build internal tools, automations and data/workflow pipelines'
+        "Designing, building and iterating on full-stack product features and AI-powered workflows from idea to release",
+        "Developing data pipelines, retrieval/automation components and structured evaluation datasets (evals)",
+        "Writing clean, well-tested code, participating in code reviews and keeping latency and reliability high",
+        "Collaborating daily with data, engineering, product and design to simplify complex financial workflows",
+        "Measuring real user impact and continuously improving quality, speed and developer tooling"
       ]
     },
     {
@@ -188,26 +201,25 @@ const ROLES_DATA = {
       ]
     },
     {
-      id: 'software-engineer-intern',
-      title: 'Software Engineer Intern',
-      badges: ['Ibrido / remoto'],
-      compensation: 'Tirocinio curriculare o extracurriculare',
+      id: "software-engineer-intern",
+      title: "Software Engineer Intern",
+      badges: ["Hybrid / remote"],
+      compensation: "Tirocinio curriculare o extracurriculare",
       whoWeAreLookingFor:
-        'Cerchiamo un Software Engineer Intern curioso e concreto, con voglia di scrivere codice reale e costruire funzionalità e workflow AI insieme ai team engineering, data e prodotto in un contesto ad alta velocità.',
+        "Cerchiamo un Software Engineer Intern curioso, pragmatico e con voglia di costruire funzionalità end-to-end e sistemi AI su dati finanziari critici, lavorando ogni giorno con engineering, data, product e design.",
       requirements: [
-        'Laurea triennale, magistrale o ultimo anno in Informatica, Ingegneria Informatica, Data Science o discipline STEM affini',
-        'Solide basi di programmazione e familiarità con Python, TypeScript o stack web/backend moderni',
-        'Dimestichezza con Git, test, debugging e problem solving strutturato',
-        'Interesse per applicazioni AI, automazioni, data pipeline e ingegneria di prodotto',
-        'Buona padronanza dell’inglese e chiarezza comunicativa',
-        'Forte ownership, curiosità e voglia di rilasciare e iterare velocemente'
+        "Laurea triennale, magistrale o ultimo anno in Computer Science, Data Science, Ingegneria, Matematica o discipline STEM affini",
+        "Basi solide di programmazione, strutture dati, matematica/statistica e flussi di lavoro con Git",
+        "Esperienza pratica con Python e/o TypeScript, API, database e scrittura di unit test",
+        "Interesse per sistemi AI in produzione, evals, pipeline dati e codice pulito e manutenibile",
+        "Alta ownership, attenzione ai dettagli, spirito costruttivo e ottima conoscenza di italiano e inglese"
       ],
       responsibilities: [
-        'Supporto a progettazione, sviluppo e iterazione di funzionalità software, integrazioni e workflow AI',
-        'Scrittura di codice pulito e testabile, code review e documentazione tecnica',
-        'Collaborazione quotidiana con prodotto, data e engineering per trasformare esigenze reali in soluzioni operative',
-        'Supporto a sperimentazioni, evals, risoluzione bug e miglioramenti di qualità e prestazioni',
-        'Realizzazione di strumenti interni, automazioni e flussi dati/operativi'
+        "Progettare, sviluppare e iterare funzionalità end-to-end e prodotti AI dall'idea al rilascio",
+        "Costruire pipeline dati, componenti di retrieval/automazione e dataset di test ed evals",
+        "Scrivere codice pulito e testato, fare code review e curare qualità, costi e latenza",
+        "Collaborare ogni giorno con data, engineering, product e design per semplificare problemi complessi",
+        "Misurare l'impatto reale sugli utenti e migliorare continuamente affidabilità e prestazioni"
       ]
     },
     {
@@ -286,26 +298,25 @@ const ROLES_DATA = {
       ]
     },
     {
-      id: 'software-engineer-intern',
-      title: 'Software Engineer Intern',
-      badges: ['Híbrido / remoto'],
-      compensation: 'Estágio curricular ou extracurricular',
+      id: "software-engineer-intern",
+      title: "Software Engineer Intern",
+      badges: ["Hybrid / remote"],
+      compensation: "Estágio curricular ou extracurricular",
       whoWeAreLookingFor:
-        'Procuramos um Software Engineer Intern curioso e prático, com vontade de escrever código real e construir funcionalidades e fluxos de IA com as equipas de engenharia, dados e produto num ritmo dinâmico.',
+        "Procuramos um Software Engineer Intern curioso, pragmático e com vontade de construir funcionalidades end-to-end e sistemas de IA sobre dados financeiros críticos, colaborando diariamente com engenharia, dados, produto e design.",
       requirements: [
-        'Licenciatura, mestrado ou último ano em Engenharia Informática, Ciência de Computadores, Data Science ou áreas STEM afins',
-        'Bases sólidas de programação e familiaridade com Python, TypeScript ou stacks web/backend modernos',
-        'À vontade com Git, testes, debugging e resolução estruturada de problemas',
-        'Interesse por aplicações de IA, automações, data pipelines e engenharia de produto',
-        'Bom domínio de inglês e clareza na comunicação',
-        'Elevada ownership, curiosidade e vontade de entregar e iterar depressa'
+        "Licenciatura, mestrado ou último ano em Ciência da Computação, Data Science, Engenharia, Matemática ou áreas STEM afins",
+        "Bases sólidas de programação, estruturas de dados, matemática/estatística e fluxos com Git",
+        "Experiência prática com Python e/ou TypeScript, APIs, bases de dados e testes unitários",
+        "Interesse por sistemas de IA em produção, evals, pipelines de dados e código limpo e sustentável",
+        "Elevada ownership, atenção ao detalhe, espírito construtivo e fluência em italiano e inglês"
       ],
       responsibilities: [
-        'Apoio ao desenho, desenvolvimento e iteração de funcionalidades de software, integrações e fluxos de IA',
-        'Escrita de código limpo e testável, code reviews e documentação técnica',
-        'Colaboração diária com produto, dados e engenharia para transformar necessidades reais em soluções práticas',
-        'Apoio a experiências, evals, correção de bugs e melhorias de qualidade e desempenho',
-        'Criação de ferramentas internas, automações e pipelines de dados/processos'
+        "Desenhar, desenvolver e iterar funcionalidades end-to-end e produtos de IA desde a ideia até ao lançamento",
+        "Construir pipelines de dados, componentes de retrieval/automação e conjuntos de avaliação (evals)",
+        "Escrever código limpo e testado, participar em code reviews e monitorizar qualidade e latência",
+        "Colaborar diariamente com dados, engenharia, produto e design para simplificar problemas complexos",
+        "Medir o impacto real nos utilizadores e melhorar continuamente fiabilidade e desempenho"
       ]
     },
     {
@@ -368,15 +379,15 @@ const COPY = {
     heroTitleAccent: 'with us',
     sectionKicker: 'Open positions',
     learnMore: 'LEARN MORE →',
-    tabOverview: 'Role Details',
-    tabApplication: 'Apply Now',
+    tabOverview: 'Overview',
+    tabApplication: 'Application',
     companyDescriptionHeading: 'Company description',
     whoWeAreLookingForHeading: "Who we're looking for",
     requirementsHeading: 'Requirements',
     responsibilitiesHeading: 'Responsibilities',
     niceToHaveHeading: 'Nice to have',
     whatWeOfferHeading: 'What we offer',
-    applyForPosition: 'Apply for this position',
+    applyForPosition: 'Apply for this Job',
     submittedTitle: 'Application submitted!',
     submittedBodyBefore: 'Thank you ',
     submittedBodyMiddle: ', we received your application for ',
@@ -432,8 +443,8 @@ const COPY = {
     heroTitleAccent: 'insieme a noi',
     sectionKicker: 'Posizioni aperte',
     learnMore: 'SCOPRI DI PIÙ →',
-    tabOverview: 'Dettagli del ruolo',
-    tabApplication: 'Candidati ora',
+    tabOverview: 'Panoramica',
+    tabApplication: 'Candidatura',
     companyDescriptionHeading: "Descrizione dell'azienda",
     whoWeAreLookingForHeading: 'Chi stiamo cercando',
     requirementsHeading: 'Requisiti',
@@ -496,8 +507,8 @@ const COPY = {
     heroTitleAccent: 'connosco',
     sectionKicker: 'Vagas abertas',
     learnMore: 'SABER MAIS →',
-    tabOverview: 'Detalhes da função',
-    tabApplication: 'Candidatar-me agora',
+    tabOverview: 'Visão geral',
+    tabApplication: 'Candidatura',
     companyDescriptionHeading: 'Descrição da empresa',
     whoWeAreLookingForHeading: 'Quem procuramos',
     requirementsHeading: 'Requisitos',
@@ -558,8 +569,8 @@ function getRolesForLang(lang) {
   return ROLES_DATA[activeLang].map((role) => ({
     ...role,
     companyDescription: companyInfo.companyDescription,
-    niceToHave: companyInfo.niceToHave,
-    whatWeOffer: companyInfo.whatWeOffer
+    niceToHave: role.niceToHave || companyInfo.niceToHave,
+    whatWeOffer: role.whatWeOffer || companyInfo.whatWeOffer
   }));
 }
 

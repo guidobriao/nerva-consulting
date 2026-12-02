@@ -28,7 +28,10 @@ const COPY = {
     interactiveTitleSpan: 'Solo domande e risposte',
     interactiveSub:
       'Non sai da dove partire? Scegli un argomento: Guido Assistant ti suggerisce le domande giuste.',
-    suggestedHeadPrefix: 'Domande suggerite ·',
+    suggestedHead: 'Domande suggerite',
+    prevLabel: 'Argomento precedente',
+    nextLabel: 'Argomento successivo',
+    dotsLabel: 'Stato avanzamento argomenti',
     suggestedFoot: '…e qualsiasi altra domanda sui tuoi dati.',
     topics: [
       {
@@ -182,7 +185,10 @@ const COPY = {
     interactiveTitleSpan: 'Just questions and answers',
     interactiveSub:
       'Not sure where to start? Pick a topic and Guido Assistant suggests the right questions.',
-    suggestedHeadPrefix: 'SUGGESTED QUESTIONS ·',
+    suggestedHead: 'Suggested questions',
+    prevLabel: 'Previous topic',
+    nextLabel: 'Next topic',
+    dotsLabel: 'Topic progress',
     suggestedFoot: '…and any other question about your data.',
     topics: [
       {
@@ -336,7 +342,10 @@ const COPY = {
     interactiveTitleSpan: 'Apenas perguntas e respostas',
     interactiveSub:
       'Não sabe por onde começar? Escolha um tema: o Guido Assistant sugere as perguntas certas.',
-    suggestedHeadPrefix: 'Perguntas sugeridas ·',
+    suggestedHead: 'Perguntas sugeridas',
+    prevLabel: 'Tema anterior',
+    nextLabel: 'Tema seguinte',
+    dotsLabel: 'Progresso dos temas',
     suggestedFoot: '…e qualquer outra pergunta sobre os seus dados.',
     topics: [
       {
@@ -482,8 +491,8 @@ const COPY = {
 export default function GuidoPage() {
   const { lang } = useSite();
   const d = COPY[lang] || COPY.it;
-  const [activeTopic, setActiveTopic] = useState(d.topics[0].id);
-  const current = d.topics.find((t) => t.id === activeTopic) || d.topics[0];
+  const [activeStep, setActiveStep] = useState(0);
+  const current = d.topics[activeStep] || d.topics[0];
 
   return (
     <main className="prl-page">
@@ -519,38 +528,70 @@ export default function GuidoPage() {
         </h2>
         <p className="prl-sub">{d.interactiveSub}</p>
 
-        <div className="prl-tabs-gigacard">
-          <div className="prl-tabs" role="tablist">
-            {d.topics.map((t) => (
-              <button
-                key={t.id}
-                type="button"
-                role="tab"
-                aria-selected={current.id === t.id}
-                className={`prl-tab ${current.id === t.id ? 'is-active' : ''}`}
-                onClick={() => setActiveTopic(t.id)}
-              >
-                {t.label}
-              </button>
-            ))}
-          </div>
+        <div className="prl-step-tabs" role="tablist">
+          {d.topics.map((t, idx) => (
+            <button
+              key={t.id}
+              type="button"
+              role="tab"
+              aria-selected={activeStep === idx}
+              className={`prl-step-tab ${activeStep === idx ? 'is-active' : ''}`}
+              onClick={() => setActiveStep(idx)}
+            >
+              <span className="prl-step-badge">{idx + 1}</span>
+              <span>{t.label}</span>
+            </button>
+          ))}
         </div>
 
-        <div className="prl-panel-gigacard">
-          <div className="prl-panel">
-            <div className="prl-questions">
-              <p className="prl-q-head">
-                {d.suggestedHeadPrefix} {current.label}
-              </p>
-              {current.questions.map((q) => (
-                <div className="prl-q-card" key={q}>
-                  &ldquo;{q}&rdquo;
-                </div>
-              ))}
-              <p className="prl-q-foot">{d.suggestedFoot}</p>
+        <div className="prl-step-carousel">
+          <button
+            type="button"
+            className="prl-step-arrow prl-step-prev"
+            aria-label={d.prevLabel}
+            onClick={() =>
+              setActiveStep((prev) => (prev - 1 + d.topics.length) % d.topics.length)
+            }
+          >
+            &lsaquo;
+          </button>
+
+          <div className="prl-panel-gigacard">
+            <div className="prl-panel">
+              <div className="prl-questions">
+                <p className="prl-q-head">{d.suggestedHead}</p>
+                {current.questions.map((q) => (
+                  <div className="prl-q-card" key={q}>
+                    &ldquo;{q}&rdquo;
+                  </div>
+                ))}
+                <p className="prl-q-foot">{d.suggestedFoot}</p>
+              </div>
+              <Slot file={current.file} />
             </div>
-            <Slot file={current.file} />
           </div>
+
+          <button
+            type="button"
+            className="prl-step-arrow prl-step-next"
+            aria-label={d.nextLabel}
+            onClick={() => setActiveStep((prev) => (prev + 1) % d.topics.length)}
+          >
+            &rsaquo;
+          </button>
+        </div>
+
+        <div className="prl-step-dots" role="group" aria-label={d.dotsLabel}>
+          {d.topics.map((t, idx) => (
+            <button
+              key={t.id}
+              type="button"
+              aria-label={`${idx + 1}: ${t.label}`}
+              aria-pressed={activeStep === idx}
+              className={`prl-step-dot ${activeStep === idx ? 'is-active' : ''}`}
+              onClick={() => setActiveStep(idx)}
+            />
+          ))}
         </div>
       </section>
 
