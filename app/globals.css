@@ -2087,8 +2087,34 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
    Pagina Blog
    .blg-page
    --------------------------------------------------------------------------- */
-.blg-hero {
-    padding: 64px 24px 48px; text-align: center; border-radius: 2.2rem; margin: 24px auto 0; max-width: 1180px; background: linear-gradient(145deg, #ffffff 0%, #f2f6fc 100%); border: 1px solid var(--cobalt-border);
+main.blg-page {
+    overflow-x: clip !important;
+}
+
+main.blg-page .blg-band {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 71, 171, 0.11) 0%,
+        rgba(0, 71, 171, 0.16) 50%,
+        rgba(0, 71, 171, 0.11) 100%
+        ) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 72px max(24px, calc((100vw - 1160px) / 2)) !important;
+}
+
+main.blg-page > section.blg-hero {
+    margin-top: 0 !important;
+    text-align: center;
 }
 
 .blg-hero-inner {
@@ -2100,6 +2126,57 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
 }
 .blg-hero p {
     font-size: 1.04rem; color: var(--muted); max-width: 600px; margin: 0 auto; line-height: 1.6;
+}
+
+.blg-navy {
+    color: #0b1f4b !important;
+}
+.blg-cobalt {
+    color: #0047ab !important;
+}
+
+.blg-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 71, 171, 0.2);
+    box-shadow: 0 8px 22px rgba(11, 31, 75, 0.07);
+    margin-bottom: 18px;
+}
+
+.blg-hero-badge-label {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #0047ab;
+    text-transform: none;
+    letter-spacing: 0.01em;
+}
+
+.blg-hero-badge .blg-pill {
+    margin-bottom: 0; padding: 0; border: 0; background: transparent; box-shadow: none;
+}
+
+.blg-icon-slot {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 12px;
+    background: rgba(0, 71, 171, 0.07);
+    border: 1px dashed rgba(0, 71, 171, 0.28);
+    color: #0047ab;
+    font-size: 0.74rem;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.blg-hero-badge-icon.blg-icon-slot {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.72rem;
 }
 
 .blg-posts-section {
@@ -2118,19 +2195,36 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
     position: relative;
 }
 
+.blg-post-media .img-slot {
+    border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+}
+
 .blg-date-badge {
-    position: absolute; right: 12px; bottom: 12px; font-size: 0.76rem; font-weight: 600; padding: 5px 10px; border-radius: 8px; background: rgba(0, 71, 171, 0.08); color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2);
+    position: absolute; right: 12px; bottom: 12px; font-size: 0.76rem; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: #ffffff; color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.22); box-shadow: 0 6px 18px rgba(11, 31, 75, 0.1); line-height: 1.2;
 }
 
 .blg-post-body {
     padding: 20px; display: flex; flex-direction: column; flex: 1;
 }
 .blg-post-body h2 {
-    font-size: 1.05rem; line-height: 1.4; margin: 0 0 16px;
+    font-size: 1.05rem; line-height: 1.4; margin: 0 0 12px;
+}
+
+.blg-preview-desc {
+    font-size: 0.9rem; color: var(--muted); line-height: 1.6; margin: 0 0 18px;
+}
+
+.blg-post-body .blg-read-btn {
+    margin-top: auto;
 }
 
 .blg-read-link {
-    margin-top: auto; text-decoration: none; font-size: 0.88rem; font-weight: 600; color: var(--cobalt);
+    display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; appearance: none; background: transparent; border: 0; padding: 0; cursor: pointer; text-decoration: none; font-size: 0.88rem; font-weight: 700; color: var(--cobalt); transition: gap 0.15s ease, color 0.15s ease;
+}
+
+.blg-read-link:hover,
+.blg-read-link:focus-visible {
+    gap: 10px; color: var(--cobalt-deep);
 }
 
 .blg-pagination {
@@ -2138,15 +2232,39 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
 }
 
 .blg-page-btn {
-    min-width: 34px; height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--cobalt-border); background: #ffffff; color: var(--navy); font-weight: 600; cursor: pointer;
+    min-width: 36px; height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--cobalt-border); background: #ffffff; color: var(--navy); font-weight: 700; font-size: 0.88rem; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
-.blg-page-dots {
-    color: var(--muted); padding: 0 4px;
+.blg-page-btn:hover,
+.blg-page-btn:focus-visible {
+    background: #eef4ff; border-color: rgba(0, 71, 171, 0.34); color: var(--cobalt);
+}
+
+.blg-post-reader {
+    padding: 28px; border-radius: 1.5rem; background: #ffffff; border: 1px solid var(--cobalt-border); box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05); margin-bottom: 32px;
+}
+
+.blg-reader-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px;
+}
+
+.blg-post-reader h2 {
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.25; margin: 0 0 16px;
+}
+
+.blg-reader-body p {
+    color: var(--muted); line-height: 1.7; margin: 0 0 14px;
+}
+.blg-reader-body p:last-child {
+    margin-bottom: 0;
+}
+
+.blg-tag-pill {
+    display: inline-flex; align-items: center; font-size: 0.76rem; font-weight: 700; padding: 5px 10px; border-radius: 999px; letter-spacing: 0.01em; background: #ffffff; color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.22);
 }
 
 .blg-newsletter-band {
-    padding: 64px 24px; text-align: center; border-radius: 2.2rem; margin: 0 auto; max-width: 1180px; background: linear-gradient(145deg, #ffffff 0%, #f2f6fc 100%); border: 1px solid var(--cobalt-border);
+    text-align: center;
 }
 
 .blg-newsletter-inner {
@@ -2160,10 +2278,18 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
 }
 
 .blg-newsletter-form {
-    display: grid; gap: 18px; text-align: left;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; text-align: left;
 }
+
+.blg-newsletter-form input[type="text"],
 .blg-newsletter-form input[type="email"] {
     width: 100%; padding: 12px 14px; border-radius: 0.75rem; font-size: 0.96rem;
+}
+
+.blg-newsletter-form input[type="email"],
+.blg-newsletter-form .blg-check,
+.blg-newsletter-form .blg-sub-btn {
+    grid-column: 1 / -1;
 }
 
 .blg-check {
@@ -2181,12 +2307,25 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
     padding: 24px; border-radius: 1.2rem; background: #ffffff; border: 1px solid rgba(0, 71, 171, 0.18);
 }
 
+main.blg-page .blg-newsletter-inner .blg-sub-btn,
+main.blg-page .blg-newsletter-inner .blg-sub-btn:link,
+main.blg-page .blg-newsletter-inner .blg-sub-btn:visited,
+main.blg-page .blg-newsletter-inner .blg-sub-btn:hover,
+main.blg-page .blg-newsletter-inner .blg-sub-btn:focus {
+    background: #0b1f4b !important;
+    background-color: #0b1f4b !important;
+    border-color: #0b1f4b !important;
+    color: #ffffff !important;
+    text-transform: none !important;
+    letter-spacing: -0.01em !important;
+}
+
 .blg-what-we-send {
     max-width: 1120px; margin: 0 auto; padding: 72px 24px;
 }
 
 .blg-what-head {
-    margin-bottom: 44px;
+    text-align: center; margin: 0 auto 44px; max-width: 760px;
 }
 
 .blg-eyebrow {
@@ -2194,11 +2333,17 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
 }
 
 .blg-what-head h2 {
-    font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.1; margin: 0; max-width: 680px;
+    font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.1; margin: 0 auto; max-width: 680px;
+}
+.blg-what-head h2 span {
+    color: var(--cobalt);
 }
 
 .blg-editorial-row {
     display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; margin-bottom: 56px;
+}
+.blg-editorial-row:last-child {
+    margin-bottom: 0;
 }
 
 .blg-editorial-copy h3 {
@@ -2208,28 +2353,61 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
     font-size: 0.98rem; color: var(--muted); line-height: 1.6; margin: 0;
 }
 
+.blg-step-row {
+    display: inline-flex; align-items: center; gap: 10px; margin-bottom: 14px;
+}
+
+.blg-step-num-card {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 30px; padding: 0 10px; border-radius: 10px; background: #ffffff; color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.22); box-shadow: 0 6px 18px rgba(11, 31, 75, 0.08); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.02em; text-transform: none; line-height: 1;
+}
+
+.blg-step-title-outside {
+    display: inline-block; background: transparent; border: 0; padding: 0; margin: 0; color: var(--cobalt); font-size: 0.92rem; font-weight: 700; text-transform: none; letter-spacing: -0.01em; line-height: 1.2;
+}
+
 .blg-preview-card {
     border-radius: 1.5rem; padding: 20px; background: #ffffff; border: 1px solid var(--cobalt-border); box-shadow: 0 12px 32px rgba(11, 31, 75, 0.05);
 }
 
-.blg-preview-header {
-    position: relative; margin-bottom: 0;
-}
-
-.blg-tag-pill {
-    position: absolute; top: 12px; right: 12px; z-index: 2; font-size: 0.72rem; font-weight: 700; padding: 5px 10px; border-radius: 999px; letter-spacing: 0.06em; background: rgba(0, 71, 171, 0.08); color: var(--cobalt); border: 1px solid rgba(0, 71, 171, 0.2);
+.blg-final-cta {
+    text-align: center;
 }
 
 .blg-final-cta-inner {
     max-width: 780px; margin: 0 auto;
 }
 
-.blg-trust-row {
-    display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; font-size: 0.9rem; margin-bottom: 24px; color: rgba(255, 255, 255, 0.9);
+main.blg-page .blg-final-cta h2 {
+    font-size: clamp(2rem, 3.8vw, 2.8rem); line-height: 1.1; margin: 0 0 12px; color: var(--navy) !important;
 }
 
-.blg-final-cta h2 span {
-    color: #9cc0ff;
+main.blg-page .blg-final-cta h2 span {
+    color: var(--cobalt) !important;
+}
+
+main.blg-page .blg-final-cta p {
+    color: var(--muted) !important; max-width: 620px; margin: 0 auto 24px; line-height: 1.6;
+}
+
+main.blg-page .blg-final-cta .button,
+main.blg-page .blg-final-cta .button:link,
+main.blg-page .blg-final-cta .button:visited,
+main.blg-page .blg-final-cta .button:hover,
+main.blg-page .blg-final-cta .button:focus {
+    background: #0b1f4b !important;
+    background-color: #0b1f4b !important;
+    border-color: #0b1f4b !important;
+    color: #ffffff !important;
+    text-transform: none !important;
+    letter-spacing: -0.01em !important;
+    box-shadow: 0 10px 24px rgba(11, 31, 75, 0.22) !important;
+}
+
+main.blg-page .blg-final-cta .button:hover,
+main.blg-page .blg-final-cta .button:focus {
+    background: #061330 !important;
+    background-color: #061330 !important;
+    border-color: #061330 !important;
 }
 
 /* ---------------------------------------------------------------------------
@@ -8129,6 +8307,14 @@ main.acc-page {
 
 .blg-editorial-flip .blg-preview-card {
     order: 2;
+}
+
+.blg-newsletter-form {
+    grid-template-columns: 1fr;
+}
+
+main.blg-page .blg-band {
+    padding: 44px 22px !important;
 }
 
 .ap-hero, .t-hero, .ap-better, .ap-quote, .p-cta, .car-cta, .t-cta, .abt-quote-band {

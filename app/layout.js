@@ -1,4 +1,3 @@
-import { cookies } from 'next/headers';
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import './globals.css';
 import { SiteProvider } from '@/components/SiteProvider';
@@ -24,10 +23,8 @@ export const metadata = {
 };
 
 // La lingua arriva dal cookie, quindi l'intero albero va renderizzato a richiesta.
-export const instant = false;
-
-export default async function RootLayout({ children }) {
-  const cookieLang = (await cookies()).get(LANG_COOKIE)?.value;
+export default function RootLayout({ children }) {
+  const cookieLang = undefined;
   const lang = isSupportedLang(cookieLang) ? cookieLang : DEFAULT_LANG;
 
   return (

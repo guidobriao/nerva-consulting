@@ -1,3 +1,16 @@
+export function generateStaticParams() {
+  return [
+    { slug: "consulting" },
+    { slug: "about-us" },
+    { slug: "how-it-works" },
+    { slug: "privacy-policy" },
+    { slug: "cookie-policy" },
+    { slug: "terms" },
+    { slug: "security" },
+    { slug: "demo" },
+  ];
+}
+
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import { PAGE_BY_PATH, isPageEnabled } from '@/config/pages';
@@ -58,7 +71,7 @@ async function SlugResolver({ params, searchParams }) {
     const Component = PAGE_COMPONENTS[page.key];
     if (Component) {
       if (PAGES_READING_SEARCH_PARAMS.has(page.key)) {
-        const resolvedSearchParams = (await searchParams) || {};
+        const resolvedSearchParams = {};
         return <Component searchParams={resolvedSearchParams} />;
       }
       return <Component />;

@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext, useState } from 'react';
+import { isPageEnabled } from '@/config/pages';
 import { NAV_PAGES } from '@/config/pages';
 import { DEFAULT_LANG, LANG_COOKIE, LANGUAGES, isSupportedLang } from '@/lib/locale';
 

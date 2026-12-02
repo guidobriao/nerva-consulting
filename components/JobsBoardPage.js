@@ -39,7 +39,7 @@ const BASE_COMPANY_INFO = {
       'Ambiente dinamico e ad alta responsabilità',
       'Collaborazione diretta con management e team tecnico',
       'Forte autonomia e concrete opportunità di crescita professionale',
-      'Modalità ibrida / da remoto'
+      'Modalità hybrid / remote'
     ]
   },
   pt: {
@@ -57,7 +57,109 @@ const BASE_COMPANY_INFO = {
       'Ambiente dinâmico e de elevada responsabilidade',
       'Colaboração direta com a gestão e a equipa técnica',
       'Forte autonomia e oportunidades de crescimento profissional',
-      'Trabalho híbrido / remoto'
+      'Trabalho hybrid / remote'
+    ]
+  }
+};
+
+const BUSINESS_COMM_INTERN_OVERRIDES = {
+  en: {
+    companyDescription:
+      'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
+    whoWeAreLookingFor:
+      'We are looking for a curious, proactive and detail-oriented Business & Communication Intern able to connect business value, storytelling and clear communication across campaigns, content, decks and client materials. The role works closely with commercial, product and leadership teams to turn complex workflows and real business stories into clear messages.',
+    requirements: [
+      "Bachelor's or Master's degree (or final year) in Communication, Marketing, Economics, Humanities or related fields",
+      'Strong writing, editing and synthesis skills with high attention to clarity and tone',
+      'Curiosity about AI, fintech, B2B growth and modern digital communication',
+      'Good proficiency in Google Sheets / Excel, presentation tools and content workflows',
+      'Good command of English',
+      'Initiative, adaptability and willingness to test ideas and iterate quickly'
+    ],
+    responsibilities: [
+      'Drafting and refining commercial copy, value propositions, decks, reports and client materials',
+      'Supporting content planning, audience and trend research, and multi-channel communication',
+      'Collaborating with commercial, product and leadership teams to turn workflows and insights into clear stories',
+      'Tracking content and campaign engagement metrics and organizing editorial and commercial assets',
+      'Assisting with partner outreach materials, event preparation and internal communications'
+    ],
+    niceToHave: [
+      'Familiarity with SMEs, accounting firms or the business/fintech media landscape',
+      'Experience with generative AI tools, automations or project tracking tools',
+      'Interest in data analysis, growth or startups'
+    ],
+    whatWeOffer: [
+      'Opportunity to work on real AI and fintech projects with real impact',
+      'Dynamic, transparent, high-ownership environment',
+      'Direct collaboration with leadership, business and technical teams',
+      'Strong autonomy and concrete growth opportunities',
+      'Hybrid / remote work'
+    ]
+  },
+  it: {
+    companyDescription:
+      'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
+    whoWeAreLookingFor:
+      'Cerchiamo un Business & Communication Intern curioso, proattivo e attento ai dettagli, capace di collegare valore di business, storytelling e comunicazione chiara tra campagne, contenuti, deck e materiali per i clienti. Il ruolo collabora con team commerciale, prodotto e management per trasformare processi e storie in messaggi efficaci.',
+    requirements: [
+      'Laurea triennale, magistrale o ultimo anno in Comunicazione, Marketing, Economia, Scienze Umane o ambiti affini',
+      'Ottima capacità di scrittura, sintesi e revisione con cura per chiarezza e tono di voce',
+      'Curiosità per AI, fintech, crescita B2B e comunicazione digitale contemporanea',
+      'Buona dimestichezza con Google Sheets / Excel, strumenti di presentazione e flussi editoriali',
+      'Buona padronanza dell’inglese',
+      'Spirito d’iniziativa, adattabilità e voglia di testare idee e migliorare velocemente'
+    ],
+    responsibilities: [
+      'Redazione e revisione di copy commerciali, value proposition, deck, report e materiali per i clienti',
+      'Supporto alla pianificazione editoriale, ricerca su trend e pubblico e comunicazione multicanale',
+      'Collaborazione con team commerciale, prodotto e management per trasformare flussi e insight in storie chiare',
+      'Monitoraggio dei riscontri su contenuti e campagne e riordino degli asset editoriali e commerciali',
+      'Supporto a materiali per partner, preparazione eventi e comunicazione interna'
+    ],
+    niceToHave: [
+      'Conoscenza del mondo PMI, studi commercialisti o panorama media business e fintech',
+      'Familiarità con tool di AI generativa, automazioni o strumenti di project tracking',
+      'Interesse per analisi dati, growth o contesto startup'
+    ],
+    whatWeOffer: [
+      'Opportunità di lavorare su progetti reali AI e fintech con impatto concreto',
+      'Ambiente dinamico, trasparente e ad alta responsabilizzazione',
+      'Collaborazione diretta con management, team business e team tecnico',
+      'Forte autonomia e opportunità reali di crescita professionale',
+      'Modalità hybrid / remote'
+    ]
+  },
+  pt: {
+    companyDescription:
+      'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
+    whoWeAreLookingFor:
+      'Procuramos um Business & Communication Intern curioso, proativo e atento ao detalhe, capaz de ligar valor de negócio, storytelling e comunicação clara em campanhas, conteúdos, apresentações e materiais para clientes. A função colabora com as equipas comercial, de produto e gestão para transformar processos e histórias em mensagens claras.',
+    requirements: [
+      'Licenciatura, mestrado ou último ano em Comunicação, Marketing, Economia, Ciências Sociais ou áreas afins',
+      'Excelente capacidade de escrita, síntese e revisão com atenção à clareza e ao tom',
+      'Curiosidade por IA, fintech, crescimento B2B e comunicação digital moderna',
+      'Bom domínio de Google Sheets / Excel, ferramentas de apresentação e fluxos de conteúdo',
+      'Bom domínio de inglês',
+      'Iniciativa, adaptabilidade e vontade de testar ideias e iterar rapidamente'
+    ],
+    responsibilities: [
+      'Redação e revisão de textos comerciais, propostas de valor, apresentações, relatórios e materiais para clientes',
+      'Apoio ao planeamento editorial, pesquisa de público e tendências e comunicação multicanal',
+      'Colaboração com equipas comercial, de produto e gestão para transformar fluxos e insights em histórias claras',
+      'Acompanhamento de métricas de envolvimento em conteúdos e campanhas e organização de materiais',
+      'Apoio a materiais para parceiros, preparação de eventos e comunicação interna'
+    ],
+    niceToHave: [
+      'Familiaridade com PME, gabinetes de contabilidade ou panorama media de negócios e fintech',
+      'Experiência com ferramentas de IA generativa, automações ou gestão de projetos',
+      'Interesse por análise de dados, growth ou ambiente de startup'
+    ],
+    whatWeOffer: [
+      'Oportunidade de trabalhar em projetos reais de IA e fintech com impacto concreto',
+      'Ambiente dinâmico, transparente e de elevada autonomia',
+      'Colaboração direta com gestão e equipas de negócio e tecnologia',
+      'Forte autonomia e oportunidades reais de crescimento profissional',
+      'Trabalho hybrid / remote'
     ]
   }
 };
@@ -65,64 +167,28 @@ const BASE_COMPANY_INFO = {
 const ROLES_DATA = {
   en: [
     {
-      id: "business-developer",
-      title: "Business Developer",
-      badges: ["Hybrid / remote"],
-      compensation: "Uncapped performance bonus",
+      id: 'business-developer',
+      title: 'Business Developer',
+      badges: ['Hybrid / remote'],
+      compensation: 'Uncapped performance bonus',
       whoWeAreLookingFor:
-        "We are looking for a commercially driven Business Developer with strong hunting and relationship-building skills, able to open new B2B opportunities, activate strategic partnerships and turn qualified leads into closed deals with high ownership and a pragmatic, results-oriented mindset.",
+        'Commercially driven Business Developer building B2B pipeline and closing deals with SMEs and partners—10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
       requirements: [
         "Bachelor's degree in Business, Economics, Engineering, Communication or related fields",
-        "1–3 years of experience in B2B sales, business development, outbound prospecting, partnerships or consulting",
-        "Proven ability to run discovery calls, tailor value propositions and close deals with decision-makers",
-        "Strong negotiation, prospecting and relationship-building skills with a results-oriented mindset",
-        "Clear written and verbal communication skills and good command of English",
-        "Genuine interest in AI, fintech, software, B2B growth and commercial expansion",
-        "Good proficiency in CRM tools, spreadsheets and outbound/commercial workflows",
-        "High autonomy, resilience, team spirit and strong drive to beat targets"
+        '1–3 years of experience in Business Development, B2B Sales, Account Management or consulting',
+        'Strong prospecting, negotiation and relationship-building skills with decision-makers',
+        'Consultative mindset focused on real business value and closing',
+        'Good command of English and fluent Italian',
+        'Interest in AI, fintech, software and digital transformation',
+        'Strong proficiency in Excel / Google Sheets and CRM tools',
+        'High ownership, accountability and results orientation'
       ],
       responsibilities: [
-        "Identifying, mapping and qualifying new B2B prospects, commercial partners and participation opportunities",
-        "Running outreach, discovery calls, tailored pitches and negotiations through to contract confirmation and closing",
-        "Collaborating with commercial, product and marketing teams on positioning, messaging and lead handoff",
-        "Tracking pipeline metrics, conversion rates and forecasts accurately in CRM and spreadsheets",
-        "Building lasting relationships with strategic clients, referral partners and commercial accounts"
-      ],
-      niceToHave: [
-        "Experience in B2B SaaS, fintech or selling to SMEs, accounting firms or decision-makers like founders and CFOs",
-        "Experience building or scaling outbound channels, referral networks or B2B partnerships",
-        "Familiarity with commercial prospecting, outreach sequences and sales enablement tools",
-        "Experience working in fast-growing startups, scale-ups or commercial consulting environments",
-        "Strong analytical habit in reading pipeline numbers and turning insights into commercial actions"
-      ],
-      whatWeOffer: [
-        "Uncapped performance bonus: 10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations",
-        "Opportunity to work on a high-impact fintech & AI product with real clients and partners",
-        "Dynamic, high-responsibility environment with fast growth and clear targets",
-        "Direct collaboration with management, sales and the product team",
-        "Hybrid / remote work"
-      ]
-    },
-    {
-      id: "software-engineer-intern",
-      title: "Software Engineer Intern",
-      badges: ["Hybrid / remote"],
-      compensation: "Curricular or extracurricular internship",
-      whoWeAreLookingFor:
-        "We are looking for a curious, hands-on Software Engineer Intern eager to build end-to-end product features and AI workflows on core financial data alongside engineering, data, product and design teammates.",
-      requirements: [
-        "Bachelor's or Master's degree (or final year) in Computer Science, Data Science, Engineering, Mathematics or related STEM fields",
-        "Solid foundations in algorithms, linear algebra/statistics, software design and modern Git workflows",
-        "Hands-on experience with Python and/or TypeScript, APIs, databases and automated unit testing",
-        "Interest in applied AI systems, evals, data pipelines and clean, maintainable production code",
-        "High ownership, pragmatism, attention to detail and fluency in Italian and English"
-      ],
-      responsibilities: [
-        "Designing, building and iterating on full-stack product features and AI-powered workflows from idea to release",
-        "Developing data pipelines, retrieval/automation components and structured evaluation datasets (evals)",
-        "Writing clean, well-tested code, participating in code reviews and keeping latency and reliability high",
-        "Collaborating daily with data, engineering, product and design to simplify complex financial workflows",
-        "Measuring real user impact and continuously improving quality, speed and developer tooling"
+        'Identifying, qualifying and opening new B2B opportunities across target SMEs and partners',
+        'Running discovery calls, product walkthroughs and commercial negotiations through closing',
+        'Tracking pipeline metrics, conversion rates and forecasts accurately in CRM and spreadsheets',
+        'Collaborating with product, marketing and leadership on positioning and market feedback',
+        'Building long-term relationships with strategic accounts and referral partners'
       ]
     },
     {
@@ -154,23 +220,9 @@ const ROLES_DATA = {
       title: 'Business & Communication Intern',
       badges: ['Hybrid / remote'],
       compensation: 'Curricular or extracurricular internship',
-      whoWeAreLookingFor:
-        'We are looking for a creative and analytical Business & Communication Intern who bridges business value, brand storytelling and structured communication across campaigns, content, decks and client materials.',
-      requirements: [
-        "Bachelor's or Master's degree (or final year) in Communication, Marketing, Economics, Humanities or related fields",
-        'Strong writing, editing and synthesis skills with high attention to clarity and tone',
-        'Interest in fintech, AI, B2B growth and modern digital communication',
-        'Good proficiency in Google Sheets / Excel, presentation tools and content workflows',
-        'Good command of English',
-        'Curiosity, adaptability and initiative in testing ideas and iterating quickly'
-      ],
-      responsibilities: [
-        'Drafting and refining commercial copy, value propositions, decks, reports and campaign assets',
-        'Supporting content planning, audience research and multi-channel communication initiatives',
-        'Collaborating with commercial, product and leadership teams to turn complex workflows into clear stories',
-        'Tracking content and campaign performance metrics and organizing editorial/commercial materials',
-        'Assisting with partner outreach materials, event preparation and internal communications'
-      ]
+      whoWeAreLookingFor: BUSINESS_COMM_INTERN_OVERRIDES.en.whoWeAreLookingFor,
+      requirements: BUSINESS_COMM_INTERN_OVERRIDES.en.requirements,
+      responsibilities: BUSINESS_COMM_INTERN_OVERRIDES.en.responsibilities
     }
   ],
 
@@ -178,10 +230,10 @@ const ROLES_DATA = {
     {
       id: 'business-developer',
       title: 'Business Developer',
-      badges: ['Ibrido / remoto'],
-      compensation: 'Bonus di performance senza tetto',
+      badges: ['Hybrid / remote'],
+      compensation: 'Uncapped performance bonus',
       whoWeAreLookingFor:
-        'Business Developer B2B per costruire pipeline e chiudere deal; 10% di provvigione sul valore dei contratti di partecipazione riconducibili alla tua attività e realmente incassati, al netto di IVA, rimborsi e cancellazioni.',
+        'Business Developer con forte taglio commerciale per aprire opportunità B2B e chiudere accordi con PMI e partner—10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
       requirements: [
         'Laurea in Economia, Management, Ingegneria, Comunicazione o ambiti affini',
         '1–3 anni di esperienza in Business Development, vendita B2B, Account Management o consulenza',
@@ -201,31 +253,9 @@ const ROLES_DATA = {
       ]
     },
     {
-      id: "software-engineer-intern",
-      title: "Software Engineer Intern",
-      badges: ["Hybrid / remote"],
-      compensation: "Tirocinio curriculare o extracurriculare",
-      whoWeAreLookingFor:
-        "Cerchiamo un Software Engineer Intern curioso, pragmatico e con voglia di costruire funzionalità end-to-end e sistemi AI su dati finanziari critici, lavorando ogni giorno con engineering, data, product e design.",
-      requirements: [
-        "Laurea triennale, magistrale o ultimo anno in Computer Science, Data Science, Ingegneria, Matematica o discipline STEM affini",
-        "Basi solide di programmazione, strutture dati, matematica/statistica e flussi di lavoro con Git",
-        "Esperienza pratica con Python e/o TypeScript, API, database e scrittura di unit test",
-        "Interesse per sistemi AI in produzione, evals, pipeline dati e codice pulito e manutenibile",
-        "Alta ownership, attenzione ai dettagli, spirito costruttivo e ottima conoscenza di italiano e inglese"
-      ],
-      responsibilities: [
-        "Progettare, sviluppare e iterare funzionalità end-to-end e prodotti AI dall'idea al rilascio",
-        "Costruire pipeline dati, componenti di retrieval/automazione e dataset di test ed evals",
-        "Scrivere codice pulito e testato, fare code review e curare qualità, costi e latenza",
-        "Collaborare ogni giorno con data, engineering, product e design per semplificare problemi complessi",
-        "Misurare l'impatto reale sugli utenti e migliorare continuamente affidabilità e prestazioni"
-      ]
-    },
-    {
       id: 'project-manager-intern',
       title: 'Project Manager Intern',
-      badges: ['Ibrido / remoto'],
+      badges: ['Hybrid / remote'],
       compensation: 'Tirocinio curriculare o extracurriculare',
       whoWeAreLookingFor:
         'Cerchiamo un Project Manager Intern ordinato, concreto e attento ai dettagli, capace di affiancare il coordinamento operativo tra prodotto, sviluppo, operations e onboarding in un contesto ad alta velocità.',
@@ -249,25 +279,11 @@ const ROLES_DATA = {
     {
       id: 'business-communication-intern',
       title: 'Business & Communication Intern',
-      badges: ['Ibrido / remoto'],
-      compensation: 'Tirocinio curriculare o extracurriculare',
-      whoWeAreLookingFor:
-        'Cerchiamo un Business & Communication Intern con sensibilità commerciale e forte cura per la scrittura, capace di collegare valore di business, comunicazione e materiali per clienti e campagne.',
-      requirements: [
-        'Laurea triennale, magistrale o ultimo anno in Comunicazione, Marketing, Economia, Scienze Umane o affini',
-        'Ottima capacidade di scrittura, sintesi e cura del tono di voce',
-        'Interesse per fintech, AI, crescita B2B e comunicazione digitale',
-        'Buona conoscenza di Google Sheets / Excel, strumenti di presentazione e flussi editoriali',
-        'Buona padronanza dell’inglese',
-        'Curiosità, spirito d’iniziativa e voglia di testare e migliorare velocemente'
-      ],
-      responsibilities: [
-        'Redazione e revisione di copy commerciali, presentazioni, report e materiali di supporto alle vendite',
-        'Supporto alla pianificazione editoriale, analisi target e attività di comunicação multicanale',
-        'Collaborazione con commerciale, prodotto e management per rendere chiari processi e funzionalità',
-        'Tracciamento dei principali riscontri su contenuti e campagne e riordino degli asset',
-        'Supporto a materiali per partner, eventi e iniziative di comunicazione interna'
-      ]
+      badges: ['Hybrid / remote'],
+      compensation: 'Curricular or extracurricular internship',
+      whoWeAreLookingFor: BUSINESS_COMM_INTERN_OVERRIDES.it.whoWeAreLookingFor,
+      requirements: BUSINESS_COMM_INTERN_OVERRIDES.it.requirements,
+      responsibilities: BUSINESS_COMM_INTERN_OVERRIDES.it.responsibilities
     }
   ],
 
@@ -275,10 +291,10 @@ const ROLES_DATA = {
     {
       id: 'business-developer',
       title: 'Business Developer',
-      badges: ['Híbrido / remoto'],
-      compensation: 'Bónus de desempenho sem limite',
+      badges: ['Hybrid / remote'],
+      compensation: 'Uncapped performance bonus',
       whoWeAreLookingFor:
-        'Business Developer B2B para construir pipeline e fechar negócios; 10% de comissão sobre o valor dos contratos de participação atribuíveis à sua atividade e efetivamente cobrados, líquidos de IVA, reembolsos e cancelamentos.',
+        'Business Developer com forte foco comercial para abrir pipeline B2B e fechar acordos com PME e parceiros—10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
       requirements: [
         'Licenciatura em Gestão, Economia, Engenharia, Comunicação ou áreas afins',
         '1–3 anos de experiência em Business Development, vendas B2B, Account Management ou consultoria',
@@ -298,31 +314,9 @@ const ROLES_DATA = {
       ]
     },
     {
-      id: "software-engineer-intern",
-      title: "Software Engineer Intern",
-      badges: ["Hybrid / remote"],
-      compensation: "Estágio curricular ou extracurricular",
-      whoWeAreLookingFor:
-        "Procuramos um Software Engineer Intern curioso, pragmático e com vontade de construir funcionalidades end-to-end e sistemas de IA sobre dados financeiros críticos, colaborando diariamente com engenharia, dados, produto e design.",
-      requirements: [
-        "Licenciatura, mestrado ou último ano em Ciência da Computação, Data Science, Engenharia, Matemática ou áreas STEM afins",
-        "Bases sólidas de programação, estruturas de dados, matemática/estatística e fluxos com Git",
-        "Experiência prática com Python e/ou TypeScript, APIs, bases de dados e testes unitários",
-        "Interesse por sistemas de IA em produção, evals, pipelines de dados e código limpo e sustentável",
-        "Elevada ownership, atenção ao detalhe, espírito construtivo e fluência em italiano e inglês"
-      ],
-      responsibilities: [
-        "Desenhar, desenvolver e iterar funcionalidades end-to-end e produtos de IA desde a ideia até ao lançamento",
-        "Construir pipelines de dados, componentes de retrieval/automação e conjuntos de avaliação (evals)",
-        "Escrever código limpo e testado, participar em code reviews e monitorizar qualidade e latência",
-        "Colaborar diariamente com dados, engenharia, produto e design para simplificar problemas complexos",
-        "Medir o impacto real nos utilizadores e melhorar continuamente fiabilidade e desempenho"
-      ]
-    },
-    {
       id: 'project-manager-intern',
       title: 'Project Manager Intern',
-      badges: ['Híbrido / remoto'],
+      badges: ['Hybrid / remote'],
       compensation: 'Estágio curricular ou extracurricular',
       whoWeAreLookingFor:
         'Procuramos um Project Manager Intern organizado, prático e atento ao detalhe, capaz de apoiar a coordenação operacional entre produto, engenharia, operações e onboarding num ritmo dinâmico.',
@@ -346,25 +340,11 @@ const ROLES_DATA = {
     {
       id: 'business-communication-intern',
       title: 'Business & Communication Intern',
-      badges: ['Híbrido / remoto'],
-      compensation: 'Estágio curricular ou extracurricular',
-      whoWeAreLookingFor:
-        'Procuramos um Business & Communication Intern com visão comercial e forte rigor na escrita, capaz de ligar proposta de valor, comunicação e materiais de apoio a clientes e campanhas.',
-      requirements: [
-        'Licenciatura, mestrado ou último ano em Comunicação, Marketing, Economia, Ciências Sociais ou áreas afins',
-        'Excelente capacidade de escrita, síntese e adaptação de tom',
-        'Interesse por fintech, IA, crescimento B2B e comunicação digital',
-        'Bom conhecimento de Google Sheets / Excel, ferramentas de apresentação e fluxos de conteúdo',
-        'Bom domínio de inglês',
-        'Curiosidade, iniciativa e vontade de testar e melhorar continuamente'
-      ],
-      responsibilities: [
-        'Redação e revisão de textos comerciais, apresentações, relatórios e materiais de apoio comercial',
-        'Apoio ao planeamento editorial, pesquisa de público e iniciativas de comunicação multicanal',
-        'Colaboração com equipas comercial, de produto e gestão para explicar fluxos e soluções de forma clara',
-        'Acompanhamento de indicadores de conteúdos e campanhas e organização de materiais',
-        'Apoio a materiais para parceiros, eventos e comunicação interna'
-      ]
+      badges: ['Hybrid / remote'],
+      compensation: 'Curricular or extracurricular internship',
+      whoWeAreLookingFor: BUSINESS_COMM_INTERN_OVERRIDES.pt.whoWeAreLookingFor,
+      requirements: BUSINESS_COMM_INTERN_OVERRIDES.pt.requirements,
+      responsibilities: BUSINESS_COMM_INTERN_OVERRIDES.pt.responsibilities
     }
   ]
 };
@@ -379,15 +359,15 @@ const COPY = {
     heroTitleAccent: 'with us',
     sectionKicker: 'Open positions',
     learnMore: 'LEARN MORE →',
-    tabOverview: 'Overview',
-    tabApplication: 'Application',
+    tabOverview: 'Role Details',
+    tabApplication: 'Apply Now',
     companyDescriptionHeading: 'Company description',
     whoWeAreLookingForHeading: "Who we're looking for",
     requirementsHeading: 'Requirements',
     responsibilitiesHeading: 'Responsibilities',
     niceToHaveHeading: 'Nice to have',
     whatWeOfferHeading: 'What we offer',
-    applyForPosition: 'Apply for this Job',
+    applyForPosition: 'Apply for this position',
     submittedTitle: 'Application submitted!',
     submittedBodyBefore: 'Thank you ',
     submittedBodyMiddle: ', we received your application for ',
@@ -443,14 +423,14 @@ const COPY = {
     heroTitleAccent: 'insieme a noi',
     sectionKicker: 'Posizioni aperte',
     learnMore: 'SCOPRI DI PIÙ →',
-    tabOverview: 'Panoramica',
-    tabApplication: 'Candidatura',
-    companyDescriptionHeading: "Descrizione dell'azienda",
-    whoWeAreLookingForHeading: 'Chi stiamo cercando',
-    requirementsHeading: 'Requisiti',
-    responsibilitiesHeading: 'Responsabilità',
+    tabOverview: 'Dettagli del ruolo',
+    tabApplication: 'Candidati ora',
+    companyDescriptionHeading: 'Company description',
+    whoWeAreLookingForHeading: "Who we're looking for",
+    requirementsHeading: 'Requirements',
+    responsibilitiesHeading: 'Responsibilities',
     niceToHaveHeading: 'Nice to have',
-    whatWeOfferHeading: 'Cosa offriamo',
+    whatWeOfferHeading: 'What we offer',
     applyForPosition: 'Candidati per questa posizione',
     submittedTitle: 'Candidatura inviata!',
     submittedBodyBefore: 'Grazie ',
@@ -468,7 +448,7 @@ const COPY = {
     emailPlaceholder: 'nome@esempio.it...',
     submitBtn: 'Invia candidatura ✈',
     spontaneousTitle: 'Candidatura spontanea',
-    spontaneousBadge: 'Ibrido / remoto',
+    spontaneousBadge: 'Hybrid / remote',
     spontaneousOverviewHeading: 'Perché inviare una candidatura spontanea?',
     spontaneousOverviewLead:
       'Se tra le posizioni attualmente aperte non c’è ancora il ruolo esatto per te, ma ti appassionano fintech, AI e concretezza operativa, raccontaci chi sei.',
@@ -495,7 +475,7 @@ const COPY = {
       'Operations & Finance'
     ],
     workPreferenceLabel: 'Disponibilità / modalità preferita',
-    workPreferencePlaceholder: 'Ibrido / remoto'
+    workPreferencePlaceholder: 'Hybrid / remote'
   },
 
   pt: {
@@ -507,14 +487,14 @@ const COPY = {
     heroTitleAccent: 'connosco',
     sectionKicker: 'Vagas abertas',
     learnMore: 'SABER MAIS →',
-    tabOverview: 'Visão geral',
-    tabApplication: 'Candidatura',
-    companyDescriptionHeading: 'Descrição da empresa',
-    whoWeAreLookingForHeading: 'Quem procuramos',
-    requirementsHeading: 'Requisitos',
-    responsibilitiesHeading: 'Responsabilidades',
-    niceToHaveHeading: 'Valorizado',
-    whatWeOfferHeading: 'O que oferecemos',
+    tabOverview: 'Detalhes da função',
+    tabApplication: 'Candidatar-me agora',
+    companyDescriptionHeading: 'Company description',
+    whoWeAreLookingForHeading: "Who we're looking for",
+    requirementsHeading: 'Requirements',
+    responsibilitiesHeading: 'Responsibilities',
+    niceToHaveHeading: 'Nice to have',
+    whatWeOfferHeading: 'What we offer',
     applyForPosition: 'Candidatar-me a esta vaga',
     submittedTitle: 'Candidatura enviada!',
     submittedBodyBefore: 'Obrigado ',
@@ -532,7 +512,7 @@ const COPY = {
     emailPlaceholder: 'nome@exemplo.pt...',
     submitBtn: 'Enviar candidatura ✈',
     spontaneousTitle: 'Candidatura espontânea',
-    spontaneousBadge: 'Híbrido / remoto',
+    spontaneousBadge: 'Hybrid / remote',
     spontaneousOverviewHeading: 'Por que enviar uma candidatura espontânea?',
     spontaneousOverviewLead:
       'Se ainda não vês uma vaga exata para o teu perfil entre as posições abertas, mas tens entusiasmo por fintech, IA e execução prática, fala connosco.',
@@ -559,19 +539,33 @@ const COPY = {
       'Operations & Finance'
     ],
     workPreferenceLabel: 'Preferência de regime',
-    workPreferencePlaceholder: 'Híbrido / remoto'
+    workPreferencePlaceholder: 'Hybrid / remote'
   }
 };
 
 function getRolesForLang(lang) {
   const activeLang = COPY[lang] ? lang : 'en';
   const companyInfo = BASE_COMPANY_INFO[activeLang];
-  return ROLES_DATA[activeLang].map((role) => ({
-    ...role,
-    companyDescription: companyInfo.companyDescription,
-    niceToHave: role.niceToHave || companyInfo.niceToHave,
-    whatWeOffer: role.whatWeOffer || companyInfo.whatWeOffer
-  }));
+  return ROLES_DATA[activeLang].map((role) => {
+    if (role.id === 'business-communication-intern') {
+      const override = BUSINESS_COMM_INTERN_OVERRIDES[activeLang];
+      return {
+        ...role,
+        companyDescription: override.companyDescription,
+        whoWeAreLookingFor: override.whoWeAreLookingFor,
+        requirements: override.requirements,
+        responsibilities: override.responsibilities,
+        niceToHave: override.niceToHave,
+        whatWeOffer: override.whatWeOffer
+      };
+    }
+    return {
+      ...role,
+      companyDescription: companyInfo.companyDescription,
+      niceToHave: companyInfo.niceToHave,
+      whatWeOffer: companyInfo.whatWeOffer
+    };
+  });
 }
 
 function resolveMatchedRole(rawRole, rolesList) {
