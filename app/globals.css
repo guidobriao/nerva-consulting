@@ -1896,6 +1896,7 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
     background: linear-gradient(145deg, #091a3d 0%, #0b1f4b 60%, #003580 100%);
     color: #ffffff;
     box-sizing: border-box;
+    height: 820px;
 }
 .abt-page .abt-quote-band .img-slot {
     background: rgba(255, 255, 255, 0.07);
@@ -1950,40 +1951,46 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
     margin: 0 auto;
     display: flex;
     flex-direction: row;
-    align-items: stretch;
+    align-items: flex-start;
     justify-content: center;
-    gap: 28px;
+    gap: 20px;
 }
 .abt-page .abt-member-card {
-    flex: 1 1 340px;
-    max-width: 370px;
+    position: relative;
+    flex: 0 0 350px;
+    width: 350px;
+    max-width: 350px;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: stretch;
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 22px;
     padding: 18px;
     box-shadow: 0 18px 42px rgba(3, 10, 28, 0.28);
-    transition:
-    flex-grow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-    max-width 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-    background 0.28s ease,
-    border-color 0.28s ease,
-    box-shadow 0.28s ease;
+    z-index: 1;
     overflow: hidden;
     outline: none;
+    transition:
+        width 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+        max-width 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+        flex-basis 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+        background 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
 }
 .abt-page .abt-member-card:hover, .abt-page .abt-member-card:focus-within {
-    flex-grow: 2.35;
-    max-width: 740px;
+    flex-basis: 400px;
+    width: 400px;
+    max-width: 400px;
+    z-index: 10;
     background: rgba(255, 255, 255, 0.1);
     border-color: rgba(124, 179, 255, 0.5);
     box-shadow: 0 24px 54px rgba(3, 10, 28, 0.42);
 }
 .abt-page .abt-member-main {
-    width: 320px;
-    min-width: 320px;
+    width: 100%;
+    min-width: 0;
     flex-shrink: 0;
     display: flex;
     flex-direction: column;
@@ -2039,35 +2046,31 @@ html body main.car-page section.car-benefits article.car-benefit-dark span.car-b
     color: #0b1f4b;
 }
 .abt-page .abt-member-bio-panel {
-    flex: 1 1 auto;
-    max-width: 0;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    flex: none;
+    max-height: 0;
     opacity: 0;
     overflow: hidden;
     display: flex;
-    align-items: center;
-    padding-left: 0;
+    align-items: flex-start;
+    padding-top: 0;
     transition:
-    max-width 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    max-height 0.38s cubic-bezier(0.22, 1, 0.36, 1),
     opacity 0.26s ease,
-    padding-left 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    padding-top 0.38s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .abt-page .abt-member-card:hover .abt-member-bio-panel, .abt-page .abt-member-card:focus-within .abt-member-bio-panel {
-    max-width: 390px;
+    max-height: 420px;
     opacity: 1;
-    padding-left: 24px;
+    padding-top: 16px;
 }
 .abt-page .abt-member-bio-inner {
-    min-width: 290px;
-    border-left: 1px solid rgba(255, 255, 255, 0.18);
-    padding-left: 20px;
-}
-.abt-page .abt-member-bio-kicker {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    color: #8cc0ff;
-    margin-bottom: 10px;
+    width: 100%;
+    min-width: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 16px 18px;
 }
 .abt-page .abt-member-bio-inner p {
     margin: 0;
@@ -8299,6 +8302,8 @@ main.acc-page {
     flex: none;
     width: 100%;
     max-width: 440px;
+    margin-left: 0;
+    margin-right: 0;
     flex-direction: column;
 }
 .abt-page .abt-member-main {
@@ -8308,7 +8313,9 @@ main.acc-page {
 .abt-page .abt-member-bio-panel,
 .abt-page .abt-member-card:hover .abt-member-bio-panel,
 .abt-page .abt-member-card:focus-within .abt-member-bio-panel {
+    position: static;
     max-width: 100%;
+    max-height: 420px;
     opacity: 1;
     padding-left: 0;
     padding-top: 16px;
@@ -8622,6 +8629,7 @@ main.prl-page .prl-vs .prl-table .prl-table-row {
 }
 .abt-page .abt-quote-band {
     padding: 56px 24px;
+    height: auto;
 }
 
 .car-page .car-reasons-grid {

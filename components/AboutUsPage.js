@@ -75,8 +75,18 @@ const COPY = {
         desc: 'Prendiamo decisioni restando fedeli a chi siamo, senza secondi fini.'
       }
     ],
-    bioKicker: 'Profilo professionale',
-    linkedinAria: (name) => `Profilo LinkedIn di ${name}`, teamMembers: [ { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.png', linkedin: 'https://www.linkedin.com/', bio: 'Laureato con 108/110 in Ingegneria Gestionale all’Università di Pisa, magistrale al Politecnico di Milano (con exchange alla RWTH Aachen) e in Data Science & Engineering all’Instituto Superior Técnico di Lisbona. Come Data Scientist ha sviluppato pipeline di demand forecasting (LightGBM, SARIMAX), sistemi di riconciliazione automatica tra flussi bancari e fatture su AWS Lambda e soluzioni LLM/RAG con Amazon Bedrock e Q.' }, { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.png', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laureato in Ingegneria Aerospaziale all’Università di Pisa e studente magistrale in Ingegneria Gestionale al Politecnico di Torino. In Olivia ha seguito lo sviluppo del prodotto e delle operazioni fin dalle fasi iniziali fino a ~450k€ di ricavi annui e all’acquisizione, gestendo oltre 200 clienti e coordinando team commerciali, tecnici e operativi su forecasting, reportistica KPI e automazione dei processi.' } ], joinTitleLead: 'Vuoi entrare in ', joinTitleHighlight: 'Nerva', joinDesc: "Cerchiamo persone motivate e desiderose di fare la differenza per le PMI e per il futuro dell'Italia.", joinCta: 'Scopri le posizioni aperte' }, en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually—or can do better—thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help small and medium-sized businesses and accounting firms simplify administrative and financial management through technology.', 'The name “Nerva” draws inspiration from classical heritage—a symbol of foresight, clarity, and sound judgment.', 'In the same way, Nerva gives business owners clear visibility into their numbers so they can make confident, informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], bioKicker: 'Professional profile', linkedinAria: (name) => `${name} LinkedIn profile`,
+    linkedinAria: (name) => `Profilo LinkedIn di ${name}`,
+    teamMembers: [
+      { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.png', linkedin: 'https://www.linkedin.com/', bio: 'Laureato con 108/110 in Ingegneria Gestionale all’Università di Pisa, magistrale al Politecnico di Milano (con exchange alla RWTH Aachen) e in Data Science & Engineering all’Instituto Superior Técnico di Lisbona. Come Data Scientist ha sviluppato pipeline di demand forecasting (LightGBM, SARIMAX), sistemi di riconciliazione automatica tra flussi bancari e fatture su AWS Lambda e soluzioni LLM/RAG con Amazon Bedrock e Q.' },
+      { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.png', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laureato in Ingegneria Aerospaziale all’Università di Pisa e studente magistrale in Ingegneria Gestionale al Politecnico di Torino. In Olivia ha seguito lo sviluppo del prodotto e delle operazioni fin dalle fasi iniziali fino a ~450k€ di ricavi annui e all’acquisizione, gestendo oltre 200 clienti e coordinando team commerciali, tecnici e operativi su forecasting, reportistica KPI e automazione dei processi.' },
+      { name: 'Andrea Incerti', role: 'Corporate Finance & Business Advisory', file: 'about-team-andrea.jpeg', linkedin: 'https://www.linkedin.com/', bio: 'Andrea ha studiato Ingegneria Gestionale all’Università degli Studi di Modena e Reggio Emilia e si è focalizzato sulla finanza al Politecnico di Milano. Unisce analisi finanziaria e conoscenza del funzionamento delle imprese, aiutando le aziende a individuare ciò che determina la redditività, prevedere il fabbisogno di liquidità e valutare le opportunità di investimento. Il suo lavoro offre ai team di management una visione più chiara della performance finanziaria e una base solida per decidere dove investire e come crescere.' }
+    ],
+    joinTitleLead: 'Vuoi entrare in ',
+    joinTitleHighlight: 'Nerva',
+    joinDesc: "Cerchiamo persone motivate e desiderose di fare la differenza per le PMI e per il futuro dell'Italia.",
+    joinCta: 'Scopri le posizioni aperte'
+  },
+  en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually—or can do better—thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help small and medium-sized businesses and accounting firms simplify administrative and financial management through technology.', 'The name “Nerva” draws inspiration from classical heritage—a symbol of foresight, clarity, and sound judgment.', 'In the same way, Nerva gives business owners clear visibility into their numbers so they can make confident, informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], linkedinAria: (name) => `${name} LinkedIn profile`,
     teamMembers: [
       {
         name: 'Gabriele Guidotti',
@@ -91,6 +101,13 @@ const COPY = {
         file: 'about-team-davide.png',
         linkedin: 'https://www.linkedin.com/in/dguariniello',
         bio: 'BSc in Aerospace Engineering from the University of Pisa and MSc student in Management Engineering at Politecnico di Torino. At Olivia, he helped scale the business from early stage to ~€450k in annual revenue and a successful acquisition, supporting 200+ clients and aligning commercial, technical, and operations teams across forecasting, KPI reporting, and process automation.'
+      },
+      {
+        name: 'Andrea Incerti',
+        role: 'Corporate Finance & Business Advisory',
+        file: 'about-team-andrea.jpeg',
+        linkedin: 'https://www.linkedin.com/',
+        bio: 'Andrea studied Management Engineering at the University of Modena and Reggio Emilia and focused on finance at Politecnico di Milano. He combines financial analysis with an understanding of how businesses operate, helping companies identify what drives profitability, forecast cash needs, and assess investment opportunities. His work gives management teams a clearer picture of financial performance and a basis for deciding where to invest and how to grow.'
       }
     ],
     joinTitleLead: 'Want to join ',
@@ -140,7 +157,6 @@ const COPY = {
         desc: 'Tomamos decisões mantendo-nos fiéis a quem somos, sem segundas intenções.'
       }
     ],
-    bioKicker: 'Perfil profissional',
     linkedinAria: (name) => `Perfil LinkedIn de ${name}`,
     teamMembers: [
       {
@@ -156,6 +172,13 @@ const COPY = {
         file: 'about-team-davide.png',
         linkedin: 'https://www.linkedin.com/in/dguariniello',
         bio: 'Licenciado em Engenharia Aeroespacial pela Universidade de Pisa e mestrando em Engenharia de Gestão no Politecnico di Torino. Na Olivia acompanhou o desenvolvimento do produto e das operações desde a fase inicial até ~450 mil € de receita anual e à aquisição, apoiando mais de 200 clientes e coordenando equipas comerciais, técnicas e operacionais em forecasting, reporting de KPI e automação de processos.'
+      },
+      {
+        name: 'Andrea Incerti',
+        role: 'Corporate Finance & Business Advisory',
+        file: 'about-team-andrea.jpeg',
+        linkedin: 'https://www.linkedin.com/',
+        bio: 'Andrea estudou Engenharia de Gestão na Universidade de Modena e Reggio Emilia e especializou-se em finanças no Politecnico di Milano. Combina análise financeira com uma compreensão de como as empresas operam, ajudando organizações a identificar os fatores que impulsionam a rentabilidade, prever necessidades de liquidez e avaliar oportunidades de investimento. O seu trabalho oferece às equipas de gestão uma visão mais clara do desempenho financeiro e uma base para decidir onde investir e como crescer.'
       }
     ],
     joinTitleLead: 'Quer juntar-se à ',
@@ -249,7 +272,6 @@ export default function AboutUsPage() {
 
               <div className="abt-member-bio-panel">
                 <div className="abt-member-bio-inner">
-                  <span className="abt-member-bio-kicker">{d.bioKicker}</span>
                   <p>{member.bio}</p>
                 </div>
               </div>

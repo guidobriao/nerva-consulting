@@ -43,8 +43,6 @@ const PAGE_COMPONENTS = {
   'spontaneous-application': SpontaneousApplicationPage,
 };
 
-const PAGES_READING_SEARCH_PARAMS = new Set(['spontaneous-application']);
-
 export function generateStaticParams() {
   const slugs = new Set(PAGE_SLUGS);
   slugs.add('blog-post');
@@ -66,9 +64,6 @@ async function SlugResolver({ params }) {
 
     const Component = PAGE_COMPONENTS[page.key];
     if (Component) {
-      if (PAGES_READING_SEARCH_PARAMS.has(page.key)) {
-        return <Component searchParams={{}} />;
-      }
       return <Component />;
     }
   }

@@ -100,7 +100,7 @@ identico nel render del server e nel bundle client.
 | Valore | Effetto su `/tools/` |
 | --- | --- |
 | assente o diverso da `true` (default) | mostra solo le card disponibili (oggi il post su alpha-assay) |
-| `true` | aggiunge in cima le cinque card marcate "Coming soon", senza CTA attiva |
+| `true` | aggiunge le cinque card marcate "Coming soon" dopo la card disponibile, senza CTA attiva |
 
 - **Sviluppo locale:** `.env.development` lo imposta a `true`, quindi in `next dev` le cinque
   card si vedono.
@@ -129,6 +129,11 @@ const d = COPY[lang] || COPY.en;
 
 Quando si aggiunge una stringa, occorre tradurla in tutte e tre le voci: il fallback non
 interpola le lingue, quindi un valore mancante o copiato resta visibile nella lingua sbagliata.
+
+Anche `/tools/` segue lo schema: in `components/ToolsPage.js` i metadati che non cambiano con la
+lingua (id, file immagine, tono, link GitHub) stanno in `FISCAL_TOOLS`/`X_POST`, mentre i testi
+stanno in `COPY[lang]`. Le cinque calcolatrici sono allineate per indice, quindi una nuova voce va
+aggiunta in entrambe le liste, in tutte e tre le lingue.
 
 ## Asset
 

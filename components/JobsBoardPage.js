@@ -1,168 +1,10 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, Suspense } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { Logo } from './Header';
 import { useSite } from './SiteProvider';
-
-const BASE_COMPANY_INFO = {
-  en: {
-    companyDescription:
-      'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
-    niceToHave: [
-      'Knowledge of SQL and/or Python',
-      'Experience with project management tools (Jira, Notion, Asana or similar)',
-      'Experience in startups, software houses or consulting firms',
-      'Familiarity with generative AI tools and automations',
-      'Interest in Data & AI applied to business'
-    ],
-    whatWeOffer: [
-      'Opportunity to work on real AI projects with real clients',
-      'Dynamic, high-responsibility environment',
-      'Direct collaboration with management and the technical team',
-      'Strong autonomy and professional growth opportunities',
-      'Hybrid / remote work'
-    ]
-  },
-  it: {
-    companyDescription:
-      'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
-    niceToHave: [
-      'Conoscenza di SQL e/o Python',
-      'Esperienza con strumenti di project management (Jira, Notion, Asana o simili)',
-      'Esperienza in startup, software house o società di consulenza',
-      'Familiarità con strumenti di AI generativa e automazioni',
-      'Interesse per Data & AI applicati al business'
-    ],
-    whatWeOffer: [
-      'Opportunità di lavorare su progetti AI reali con clienti reali',
-      'Ambiente dinamico e ad alta responsabilità',
-      'Collaborazione diretta con management e team tecnico',
-      'Forte autonomia e concrete opportunità di crescita professionale',
-      'Modalità hybrid / remote'
-    ]
-  },
-  pt: {
-    companyDescription:
-      'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
-    niceToHave: [
-      'Conhecimentos de SQL e/ou Python',
-      'Experiência com ferramentas de gestão de projetos (Jira, Notion, Asana ou semelhantes)',
-      'Experiência em startups, software houses ou consultoras',
-      'Familiaridade com ferramentas de IA generativa e automações',
-      'Interesse por Data & IA aplicados aos negócios'
-    ],
-    whatWeOffer: [
-      'Oportunidade de trabalhar em projetos reais de IA com clientes reais',
-      'Ambiente dinâmico e de elevada responsabilidade',
-      'Colaboração direta com a gestão e a equipa técnica',
-      'Forte autonomia e oportunidades de crescimento profissional',
-      'Trabalho hybrid / remote'
-    ]
-  }
-};
-
-const BUSINESS_COMM_INTERN_OVERRIDES = {
-  en: {
-    companyDescription:
-      'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
-    whoWeAreLookingFor:
-      'We are looking for a curious, proactive and detail-oriented Business & Communication Intern able to connect business value, storytelling and clear communication across campaigns, content, decks and client materials. The role works closely with commercial, product and leadership teams to turn complex workflows and real business stories into clear messages.',
-    requirements: [
-      "Bachelor's or Master's degree (or final year) in Communication, Marketing, Economics, Humanities or related fields",
-      'Strong writing, editing and synthesis skills with high attention to clarity and tone',
-      'Curiosity about AI, fintech, B2B growth and modern digital communication',
-      'Good proficiency in Google Sheets / Excel, presentation tools and content workflows',
-      'Good command of English',
-      'Initiative, adaptability and willingness to test ideas and iterate quickly'
-    ],
-    responsibilities: [
-      'Drafting and refining commercial copy, value propositions, decks, reports and client materials',
-      'Supporting content planning, audience and trend research, and multi-channel communication',
-      'Collaborating with commercial, product and leadership teams to turn workflows and insights into clear stories',
-      'Tracking content and campaign engagement metrics and organizing editorial and commercial assets',
-      'Assisting with partner outreach materials, event preparation and internal communications'
-    ],
-    niceToHave: [
-      'Familiarity with SMEs, accounting firms or the business/fintech media landscape',
-      'Experience with generative AI tools, automations or project tracking tools',
-      'Interest in data analysis, growth or startups'
-    ],
-    whatWeOffer: [
-      'Opportunity to work on real AI and fintech projects with real impact',
-      'Dynamic, transparent, high-ownership environment',
-      'Direct collaboration with leadership, business and technical teams',
-      'Strong autonomy and concrete growth opportunities',
-      'Hybrid / remote work'
-    ]
-  },
-  it: {
-    companyDescription:
-      'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
-    whoWeAreLookingFor:
-      'Cerchiamo un Business & Communication Intern curioso, proattivo e attento ai dettagli, capace di collegare valore di business, storytelling e comunicazione chiara tra campagne, contenuti, deck e materiali per i clienti. Il ruolo collabora con team commerciale, prodotto e management per trasformare processi e storie in messaggi efficaci.',
-    requirements: [
-      'Laurea triennale, magistrale o ultimo anno in Comunicazione, Marketing, Economia, Scienze Umane o ambiti affini',
-      'Ottima capacità di scrittura, sintesi e revisione con cura per chiarezza e tono di voce',
-      'Curiosità per AI, fintech, crescita B2B e comunicazione digitale contemporanea',
-      'Buona dimestichezza con Google Sheets / Excel, strumenti di presentazione e flussi editoriali',
-      'Buona padronanza dell’inglese',
-      'Spirito d’iniziativa, adattabilità e voglia di testare idee e migliorare velocemente'
-    ],
-    responsibilities: [
-      'Redazione e revisione di copy commerciali, value proposition, deck, report e materiali per i clienti',
-      'Supporto alla pianificazione editoriale, ricerca su trend e pubblico e comunicazione multicanale',
-      'Collaborazione con team commerciale, prodotto e management per trasformare flussi e insight in storie chiare',
-      'Monitoraggio dei riscontri su contenuti e campagne e riordino degli asset editoriali e commerciali',
-      'Supporto a materiali per partner, preparazione eventi e comunicazione interna'
-    ],
-    niceToHave: [
-      'Conoscenza del mondo PMI, studi commercialisti o panorama media business e fintech',
-      'Familiarità con tool di AI generativa, automazioni o strumenti di project tracking',
-      'Interesse per analisi dati, growth o contesto startup'
-    ],
-    whatWeOffer: [
-      'Opportunità di lavorare su progetti reali AI e fintech con impatto concreto',
-      'Ambiente dinamico, trasparente e ad alta responsabilizzazione',
-      'Collaborazione diretta con management, team business e team tecnico',
-      'Forte autonomia e opportunità reali di crescita professionale',
-      'Modalità hybrid / remote'
-    ]
-  },
-  pt: {
-    companyDescription:
-      'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
-    whoWeAreLookingFor:
-      'Procuramos um Business & Communication Intern curioso, proativo e atento ao detalhe, capaz de ligar valor de negócio, storytelling e comunicação clara em campanhas, conteúdos, apresentações e materiais para clientes. A função colabora com as equipas comercial, de produto e gestão para transformar processos e histórias em mensagens claras.',
-    requirements: [
-      'Licenciatura, mestrado ou último ano em Comunicação, Marketing, Economia, Ciências Sociais ou áreas afins',
-      'Excelente capacidade de escrita, síntese e revisão com atenção à clareza e ao tom',
-      'Curiosidade por IA, fintech, crescimento B2B e comunicação digital moderna',
-      'Bom domínio de Google Sheets / Excel, ferramentas de apresentação e fluxos de conteúdo',
-      'Bom domínio de inglês',
-      'Iniciativa, adaptabilidade e vontade de testar ideias e iterar rapidamente'
-    ],
-    responsibilities: [
-      'Redação e revisão de textos comerciais, propostas de valor, apresentações, relatórios e materiais para clientes',
-      'Apoio ao planeamento editorial, pesquisa de público e tendências e comunicação multicanal',
-      'Colaboração com equipas comercial, de produto e gestão para transformar fluxos e insights em histórias claras',
-      'Acompanhamento de métricas de envolvimento em conteúdos e campanhas e organização de materiais',
-      'Apoio a materiais para parceiros, preparação de eventos e comunicação interna'
-    ],
-    niceToHave: [
-      'Familiaridade com PME, gabinetes de contabilidade ou panorama media de negócios e fintech',
-      'Experiência com ferramentas de IA generativa, automações ou gestão de projetos',
-      'Interesse por análise de dados, growth ou ambiente de startup'
-    ],
-    whatWeOffer: [
-      'Oportunidade de trabalhar em projetos reais de IA e fintech com impacto concreto',
-      'Ambiente dinâmico, transparente e de elevada autonomia',
-      'Colaboração direta com gestão e equipas de negócio e tecnologia',
-      'Forte autonomia e oportunidades reais de crescimento profissional',
-      'Trabalho hybrid / remote'
-    ]
-  }
-};
 
 const ROLES_DATA = {
   en: [
@@ -170,25 +12,77 @@ const ROLES_DATA = {
       id: 'business-developer',
       title: 'Business Developer',
       badges: ['Hybrid / remote'],
-      compensation: 'Uncapped performance bonus',
+      compensation: 'Uncapped sales bonus',
+      companyDescription:
+        'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
       whoWeAreLookingFor:
-        'Commercially driven Business Developer building B2B pipeline and closing deals with SMEs and partners—10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+        'We are looking for a commercially driven Business Developer with strong hunting and relationship-building skills, able to open new B2B opportunities, activate strategic partnerships and turn qualified leads into closed deals with high ownership and a pragmatic, results-oriented mindset.',
       requirements: [
         "Bachelor's degree in Business, Economics, Engineering, Communication or related fields",
-        '1–3 years of experience in Business Development, B2B Sales, Account Management or consulting',
-        'Strong prospecting, negotiation and relationship-building skills with decision-makers',
-        'Consultative mindset focused on real business value and closing',
-        'Good command of English and fluent Italian',
-        'Interest in AI, fintech, software and digital transformation',
-        'Strong proficiency in Excel / Google Sheets and CRM tools',
-        'High ownership, accountability and results orientation'
+        '1–3 years of experience in B2B sales, business development, outbound prospecting, partnerships or consulting',
+        'Proven ability to run discovery calls, tailor value propositions and close deals with decision-makers',
+        'Strong negotiation, prospecting and relationship-building skills with a results-oriented mindset',
+        'Clear written and verbal communication skills and good command of English',
+        'Genuine interest in AI, fintech, software, B2B growth and commercial expansion',
+        'Good proficiency in CRM tools, spreadsheets and outbound/commercial workflows',
+        'High autonomy, resilience, team spirit and strong drive to beat targets'
       ],
       responsibilities: [
-        'Identifying, qualifying and opening new B2B opportunities across target SMEs and partners',
-        'Running discovery calls, product walkthroughs and commercial negotiations through closing',
+        'Identifying, mapping and qualifying new B2B prospects, commercial partners and participation opportunities',
+        'Running outreach, discovery calls, tailored pitches and negotiations through to contract confirmation and closing',
+        'Collaborating with commercial, product and marketing teams on positioning, messaging and lead handoff',
         'Tracking pipeline metrics, conversion rates and forecasts accurately in CRM and spreadsheets',
-        'Collaborating with product, marketing and leadership on positioning and market feedback',
-        'Building long-term relationships with strategic accounts and referral partners'
+        'Building lasting relationships with strategic clients, referral partners and commercial accounts'
+      ],
+      niceToHave: [
+        'Experience in B2B SaaS, fintech or selling to SMEs, accounting firms or decision-makers like founders and CFOs',
+        'Experience building or scaling outbound channels, referral networks or B2B partnerships',
+        'Familiarity with commercial prospecting, outreach sequences and sales enablement tools',
+        'Experience working in fast-growing startups, scale-ups or commercial consulting environments',
+        'Strong analytical habit in reading pipeline numbers and turning insights into commercial actions'
+      ],
+      whatWeOffer: [
+        '10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations',
+        'Opportunity to work on a high-impact fintech & AI product with real clients and partners',
+        'Dynamic, high-responsibility environment with fast growth and clear targets',
+        'Direct collaboration with management, sales and the product team',
+        'Hybrid / remote work'
+      ]
+    },
+    {
+      id: 'software-engineer-intern',
+      title: 'Software Engineer Intern',
+      badges: ['Hybrid / remote'],
+      compensation: 'Curricular or extracurricular internship',
+      companyDescription:
+        'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
+      whoWeAreLookingFor:
+        'We are looking for a curious, hands-on Software Engineer Intern able to work across product, data, engineering and AI workflows in a fast-moving environment. You will support end-to-end feature development, data pipelines and practical problem-solving with direct impact on real users.',
+      requirements: [
+        "Bachelor's or Master's degree (or final year) in Computer Science, Engineering, Data Science, Math or related fields",
+        'Solid fundamentals in programming, algorithms, data structures and analytical problem-solving',
+        'Practical familiarity with Python, TypeScript or modern software development tools (git, testing, APIs)',
+        'Understanding of databases, data workflows and practical use of AI tools to ship faster with quality',
+        'Strong ownership, attention to detail and willingness to learn quickly across product and engineering',
+        'Good command of English'
+      ],
+      responsibilities: [
+        'Supporting design, implementation and iteration of software features, integrations and AI workflows',
+        'Writing clean, maintainable code and helping with tests, debugging and technical documentation',
+        'Collaborating daily with product, data and engineering teammates to turn real user needs into working solutions',
+        'Building internal tools, data/automation pipelines and empirical analyses to improve reliability and speed'
+      ],
+      niceToHave: [
+        'Knowledge of SQL, Elixir or data/ETL workflows',
+        'Hands-on experience building AI features, evaluations or automations',
+        'Experience in fast-moving startups, product teams or technical side projects',
+        'Curiosity for fintech, accounting/treasury workflows and data-driven product decisions'
+      ],
+      whatWeOffer: [
+        'Opportunity to work on real AI and software products with real users and data',
+        'Dynamic, high-ownership environment with direct collaboration across product, data and engineering',
+        'Fast learning curve, practical mentorship and real impact from day one',
+        'Hybrid / remote work'
       ]
     },
     {
@@ -196,23 +90,45 @@ const ROLES_DATA = {
       title: 'Project Manager Intern',
       badges: ['Hybrid / remote'],
       compensation: 'Curricular or extracurricular internship',
+      companyDescription:
+        'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
       whoWeAreLookingFor:
-        'We are looking for a structured, detail-oriented Project Manager Intern able to support cross-functional delivery across product, engineering, operations and client onboarding in a fast-moving environment.',
+        'We are looking for someone with strong analytical and organizational skills, able to bridge business, clients and the technical team in building AI and software products. The role works closely with management, contributing to operational project management, requirements definition and delivery coordination.',
       requirements: [
-        "Bachelor's or Master's degree (or final year) in Engineering, Management, Economics or related fields",
-        'Strong organizational skills, attention to detail and structured problem-solving',
-        'Clear written and verbal communication skills',
+        "Bachelor's degree in Engineering, Economics or related fields",
+        '1–3 years of experience in Business Analysis, Project Management, Product Management or consulting',
+        'Excellent organizational and problem-solving skills',
+        'Excellent written and verbal communication skills',
         'Good command of English',
-        'Interest in AI products, software delivery and operational workflows',
-        'Good proficiency in Excel / Google Sheets and task/project tracking tools',
-        'Proactive attitude and ability to coordinate across multiple stakeholders'
+        'Interest in AI, software and digital transformation',
+        'Strong proficiency in Excel / Google Sheets',
+        'Ability to analyze processes and translate business needs into functional requirements',
+        'Autonomy in managing priorities and strong results orientation'
       ],
       responsibilities: [
-        'Supporting project planning, milestone tracking, dependencies and status reporting',
-        'Formalizing functional notes, meeting takeaways, action items and operational documentation',
-        'Coordinating day-to-day alignment between product, engineering, commercial and client teams',
-        'Helping monitor delivery timelines, risks and blockers and proposing practical fixes',
-        'Supporting data and workflow tracking in Google Sheets / Excel and project boards'
+        'Gathering and formalizing business requirements with clients and stakeholders',
+        'Writing functional and project documentation',
+        'Operational coordination between clients and the development team',
+        'Project planning, monitoring and progress tracking',
+        'Support in defining estimates, quotes and project roadmaps',
+        'Analysis of business processes and identification of automation and AI opportunities',
+        'Preparing presentations, reports and client materials',
+        'Data analysis using Excel, Google Sheets and, when needed, SQL',
+        'Managing relationships with strategic clients and supporting delivery activities'
+      ],
+      niceToHave: [
+        'Knowledge of SQL and/or Python',
+        'Experience with project management tools (Jira, Notion, Asana or similar)',
+        'Experience in startups, software houses or consulting firms',
+        'Familiarity with generative AI tools and automations',
+        'Interest in Data & AI applied to business'
+      ],
+      whatWeOffer: [
+        'Opportunity to work on real AI projects with real clients',
+        'Dynamic, high-responsibility environment',
+        'Direct collaboration with management and the technical team',
+        'Strong autonomy and professional growth opportunities',
+        'Hybrid / remote work'
       ]
     },
     {
@@ -220,9 +136,37 @@ const ROLES_DATA = {
       title: 'Business & Communication Intern',
       badges: ['Hybrid / remote'],
       compensation: 'Curricular or extracurricular internship',
-      whoWeAreLookingFor: BUSINESS_COMM_INTERN_OVERRIDES.en.whoWeAreLookingFor,
-      requirements: BUSINESS_COMM_INTERN_OVERRIDES.en.requirements,
-      responsibilities: BUSINESS_COMM_INTERN_OVERRIDES.en.responsibilities
+      companyDescription:
+        'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
+      whoWeAreLookingFor:
+        'We are looking for a curious, proactive and detail-oriented Business & Communication Intern able to connect business value, storytelling and clear communication across campaigns, content, decks and client materials. The role works closely with commercial, product and leadership teams to turn complex workflows and real business stories into clear messages.',
+      requirements: [
+        "Bachelor's or Master's degree (or final year) in Communication, Marketing, Economics, Humanities or related fields",
+        'Strong writing, editing and synthesis skills with high attention to clarity and tone',
+        'Curiosity about AI, fintech, B2B growth and modern digital communication',
+        'Good proficiency in Google Sheets / Excel, presentation tools and content workflows',
+        'Good command of English',
+        'Initiative, adaptability and willingness to test ideas and iterate quickly'
+      ],
+      responsibilities: [
+        'Drafting and refining commercial copy, value propositions, decks, reports and client materials',
+        'Supporting content planning, audience and trend research, and multi-channel communication',
+        'Collaborating with commercial, product and leadership teams to turn workflows and insights into clear stories',
+        'Tracking content and campaign engagement metrics and organizing editorial and commercial assets',
+        'Assisting with partner outreach materials, event preparation and internal communications'
+      ],
+      niceToHave: [
+        'Familiarity with SMEs, accounting firms or the business/fintech media landscape',
+        'Experience with generative AI tools, automations or project tracking tools',
+        'Interest in data analysis, growth or startups'
+      ],
+      whatWeOffer: [
+        'Opportunity to work on real AI and fintech projects with real impact',
+        'Dynamic, transparent, high-ownership environment',
+        'Direct collaboration with leadership, business and technical teams',
+        'Strong autonomy and concrete growth opportunities',
+        'Hybrid / remote work'
+      ]
     }
   ],
 
@@ -230,60 +174,162 @@ const ROLES_DATA = {
     {
       id: 'business-developer',
       title: 'Business Developer',
-      badges: ['Hybrid / remote'],
-      compensation: 'Uncapped performance bonus',
+      badges: ['Ibrido / remoto'],
+      compensation: 'Bonus sales uncapped',
+      companyDescription:
+        'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
       whoWeAreLookingFor:
-        'Business Developer con forte taglio commerciale per aprire opportunità B2B e chiudere accordi con PMI e partner—10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+        'Cerchiamo un Business Developer con forte orientamento commerciale, solide capacità di hunting e di costruzione di relazioni, capace di aprire nuove opportunità B2B, attivare partnership strategiche e trasformare lead qualificati in contratti chiusi, con forte ownership e un approccio pragmatico e orientato ai risultati.',
       requirements: [
-        'Laurea in Economia, Management, Ingegneria, Comunicazione o ambiti affini',
-        '1–3 anni di esperienza in Business Development, vendita B2B, Account Management o consulenza',
-        'Ottime capacità di prospecting, negoziazione e relazione con i decisori',
-        'Approccio consulenziale orientato al valore concreto e alla chiusura del deal',
-        'Buona padronanza dell’inglese e fluente italiano',
-        'Interesse per AI, fintech, software e trasformazione digitale',
-        'Ottima padronanza di Excel / Google Sheets e strumenti CRM',
-        'Forte ownership, accountability e orientamento ai risultati'
+        'Laurea in Economia, Business, Ingegneria, Comunicazione o ambiti affini',
+        '1–3 anni di esperienza in vendita B2B, business development, outbound prospecting, partnership o consulenza',
+        'Comprovata capacità di gestire call conoscitive, personalizzare le value proposition e chiudere accordi con i decisori',
+        'Ottime capacità di negoziazione, prospecting e costruzione di relazioni, con orientamento ai risultati',
+        'Chiarezza nella comunicazione scritta e verbale e buona conoscenza dell’inglese',
+        'Interesse autentico per AI, fintech, software, crescita B2B ed espansione commerciale',
+        'Buona padronanza di strumenti CRM, fogli di calcolo e flussi commerciali/outbound',
+        'Elevata autonomia, resilienza, spirito di squadra e forte spinta al raggiungimento degli obiettivi'
       ],
       responsibilities: [
-        'Individuazione, qualificazione e apertura di nuove opportunità B2B su PMI e partner',
-        'Gestione di call conoscitive, presentazioni e trattative commerciali fino alla chiusura',
-        'Monitoraggio puntuale di pipeline, tassi di conversione e previsioni su CRM e fogli di calcolo',
-        'Collaborazione con prodotto, marketing e management su posizionamento e feedback di mercato',
-        'Sviluppo di relazioni durature con clienti strategici e partner commerciali'
+        'Individuazione, mappatura e qualificazione di nuovi prospect B2B, partner commerciali e opportunità di partecipazione',
+        'Gestione di attività di outreach, call conoscitive, pitch personalizzati e negoziazioni fino alla conferma contrattuale e alla chiusura',
+        'Collaborazione con i team commerciale, prodotto e marketing su posizionamento, messaggi e passaggio dei lead',
+        'Monitoraggio accurato di metriche di pipeline, tassi di conversione e previsioni su CRM e fogli di calcolo',
+        'Costruzione di relazioni durature con clienti strategici, partner di referral e account commerciali'
+      ],
+      niceToHave: [
+        'Esperienza in SaaS B2B, fintech o nella vendita a PMI, studi commercialisti o decisori come founder e CFO',
+        'Esperienza nella costruzione o nello scaling di canali outbound, reti di referral o partnership B2B',
+        'Familiarità con prospecting commerciale, sequenze di outreach e strumenti di sales enablement',
+        'Esperienza in startup in forte crescita, scale-up o contesti di consulenza commerciale',
+        'Forte attitudine analitica nel leggere i numeri di pipeline e trasformare gli insight in azioni commerciali'
+      ],
+      whatWeOffer: [
+        'Commissione del 10% sul valore dei contratti di partecipazione attribuibili alla tua attività e realmente incassati, al netto di IVA, rimborsi e cancellazioni',
+        'Opportunità di lavorare su un prodotto fintech e AI ad alto impatto con clienti e partner reali',
+        'Ambiente dinamico e ad alta responsabilità, con crescita rapida e obiettivi chiari',
+        'Collaborazione diretta con management, sales e team di prodotto',
+        'Modalità ibrida / da remoto'
+      ]
+    },
+    {
+      id: 'software-engineer-intern',
+      title: 'Software Engineer Intern',
+      badges: ['Ibrido / remoto'],
+      compensation: 'Tirocinio curriculare o extracurriculare',
+      companyDescription:
+        'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
+      whoWeAreLookingFor:
+        'Cerchiamo un Software Engineer Intern curioso e concreto, capace di muoversi tra prodotto, dati, engineering e workflow AI in un contesto ad alta velocità. Supporterai lo sviluppo end-to-end di funzionalità, data pipeline e soluzioni pratiche con impatto reale sugli utenti.',
+      requirements: [
+        'Laurea triennale, magistrale o ultimo anno in Computer Science, Ingegneria, Data Science, Matematica o affini',
+        'Solide basi di programmazione, algoritmi, strutture dati e problem solving analitico',
+        'Familiarità pratica con Python, TypeScript o strumenti moderni di sviluppo software (git, test, API)',
+        'Comprensione di database, flussi dati e uso pratico dell’AI per aumentare velocità e qualità',
+        'Forte ownership, attenzione ai dettagli e voglia di imparare in fretta tra prodotto e sviluppo',
+        'Buona conoscenza dell’inglese'
+      ],
+      responsibilities: [
+        'Supporto a progettazione, sviluppo e iterazione di funzionalità software, integrazioni e workflow AI',
+        'Scrittura di codice pulito e manutenibile, supporto a test, debug e documentazione tecnica',
+        'Collaborazione quotidiana con product, data e engineering per trasformare esigenze reali in soluzioni operative',
+        'Realizzazione di strumenti interni, pipeline dati/automazioni e analisi empiriche per affidabilità e velocità'
+      ],
+      niceToHave: [
+        'Conoscenza di SQL, Elixir o flussi ETL/dati',
+        'Esperienza pratica su funzionalità AI, evals o automazioni',
+        'Esperienza in startup, team di prodotto o progetti tecnici concreti',
+        'Interesse per fintech, processi amministrativi/contabili e decisioni basate sui dati'
+      ],
+      whatWeOffer: [
+        'Opportunità di lavorare su prodotti AI e software reali con utenti e dati concreti',
+        'Ambiente dinamico e ad alta ownership con collaborazione diretta tra prodotto, dati e sviluppo',
+        'Crescita rapida, confronto pratico con il team e impatto reale fin dai primi giorni',
+        'Modalità ibrida / da remoto'
       ]
     },
     {
       id: 'project-manager-intern',
       title: 'Project Manager Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Ibrido / remoto'],
       compensation: 'Tirocinio curriculare o extracurriculare',
+      companyDescription:
+        'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
       whoWeAreLookingFor:
-        'Cerchiamo un Project Manager Intern ordinato, concreto e attento ai dettagli, capace di affiancare il coordinamento operativo tra prodotto, sviluppo, operations e onboarding in un contesto ad alta velocità.',
+        'Cerchiamo una persona con forte attitudine analitica e organizzativa, capace di fare da ponte tra business, clienti e team tecnico nella realizzazione di prodotti AI e software. La figura lavorerà a stretto contatto con il management, contribuendo alla gestione operativa dei progetti, alla definizione dei requisiti e al coordinamento delle attività di delivery.',
       requirements: [
-        'Laurea triennale, magistrale o ultimo anno in Ingegneria Gestionale, Economia, Ingegneria o affini',
-        'Spiccate doti organizzative, precisione e metodo di problem solving',
-        'Chiarezza nella comunicazione scritta e verbale',
-        'Buona padronanza dell’inglese',
-        'Interesse per prodotti AI, sviluppo software e processi operativi',
-        'Buona dimestichezza con Excel / Google Sheets e strumenti di project tracking',
-        'Proattività e capacità di coordinare attività tra più interlocutori'
+        'Laurea in Ingegneria, Economia o percorsi affini',
+        '1–3 anni di esperienza in ruoli di Business Analysis, Project Management, Product Management o consulenza',
+        'Ottime capacità organizzative e di problem solving',
+        'Eccellenti capacità comunicative, sia scritte che verbali',
+        'Buona conoscenza della lingua inglese',
+        'Interesse per AI, software e trasformazione digitale',
+        'Ottima conoscenza di Excel / Google Sheets',
+        'Capacità di analizzare processi e tradurre esigenze di business in requisiti funzionali',
+        'Autonomia nella gestione delle priorità e forte orientamento al risultato'
       ],
       responsibilities: [
-        'Supporto alla pianificazione di progetti, avanzamento milestone, dipendenze e stato lavori',
-        'Redazione di note operative, sintesi di riunioni, next step e documentazione di processo',
-        'Coordinamento quotidiano tra team di prodotto, sviluppo, commerciale e clienti',
-        'Monitoraggio di tempi, criticità e colli di bottiglia con proposte pratiche di sblocco',
-        'Aggiornamento di report, tracciamenti su Google Sheets / Excel e board di progetto'
+        'Raccolta e formalizzazione dei requisiti di business con clienti e stakeholder',
+        'Redazione di documentazione funzionale e progettuale',
+        'Coordinamento operativo tra clienti e team di sviluppo',
+        'Pianificazione, monitoraggio e avanzamento dei progetti',
+        'Supporto nella definizione di stime, preventivi e roadmap progettuali',
+        'Analisi di processi aziendali e individuazione di opportunità di automazione e AI',
+        'Preparazione di presentazioni, report e materiali per clienti',
+        'Analisi dati tramite Excel, Google Sheets e, quando necessario, SQL',
+        'Gestione della relazione con clienti strategici e supporto alle attività di delivery'
+      ],
+      niceToHave: [
+        'Conoscenza di SQL e/o Python',
+        'Esperienza con strumenti di project management (Jira, Notion, Asana o simili)',
+        'Esperienza in startup, software house o società di consulenza',
+        'Familiarità con strumenti di AI generativa e automazioni',
+        'Interesse per il mondo Data & AI applicato al business'
+      ],
+      whatWeOffer: [
+        'Opportunità di lavorare su progetti AI con clienti reali',
+        'Ambiente dinamico e ad alta responsabilità',
+        'Collaborazione diretta con il management e il team tecnico',
+        'Forte autonomia e possibilità di crescita professionale',
+        'Modalità ibrida / da remoto'
       ]
     },
     {
       id: 'business-communication-intern',
       title: 'Business & Communication Intern',
-      badges: ['Hybrid / remote'],
-      compensation: 'Curricular or extracurricular internship',
-      whoWeAreLookingFor: BUSINESS_COMM_INTERN_OVERRIDES.it.whoWeAreLookingFor,
-      requirements: BUSINESS_COMM_INTERN_OVERRIDES.it.requirements,
-      responsibilities: BUSINESS_COMM_INTERN_OVERRIDES.it.responsibilities
+      badges: ['Ibrido / remoto'],
+      compensation: 'Tirocinio curriculare o extracurriculare',
+      companyDescription:
+        'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
+      whoWeAreLookingFor:
+        'Cerchiamo un Business & Communication Intern curioso, proattivo e attento ai dettagli, capace di collegare valore di business, storytelling e comunicazione chiara tra campagne, contenuti, deck e materiali per i clienti. Il ruolo collabora con team commerciale, prodotto e management per trasformare processi e storie in messaggi efficaci.',
+      requirements: [
+        'Laurea triennale, magistrale o ultimo anno in Comunicazione, Marketing, Economia, Scienze Umane o ambiti affini',
+        'Ottima capacità di scrittura, sintesi e revisione con cura per chiarezza e tono di voce',
+        'Curiosità per AI, fintech, crescita B2B e comunicazione digitale contemporanea',
+        'Buona dimestichezza con Google Sheets / Excel, strumenti di presentazione e flussi editoriali',
+        'Buona padronanza dell’inglese',
+        'Spirito d’iniziativa, adattabilità e voglia di testare idee e migliorare velocemente'
+      ],
+      responsibilities: [
+        'Redazione e revisione di copy commerciali, value proposition, deck, report e materiali per i clienti',
+        'Supporto alla pianificazione editoriale, ricerca su trend e pubblico e comunicazione multicanale',
+        'Collaborazione con team commerciale, prodotto e management per trasformare flussi e insight in storie chiare',
+        'Monitoraggio dei riscontri su contenuti e campagne e riordino degli asset editoriali e commerciali',
+        'Supporto a materiali per partner, preparazione eventi e comunicazione interna'
+      ],
+      niceToHave: [
+        'Conoscenza del mondo PMI, studi commercialisti o panorama media business e fintech',
+        'Familiarità con tool di AI generativa, automazioni o strumenti di project tracking',
+        'Interesse per analisi dati, growth o contesto startup'
+      ],
+      whatWeOffer: [
+        'Opportunità di lavorare su progetti reali AI e fintech con impatto concreto',
+        'Ambiente dinamico, trasparente e ad alta responsabilizzazione',
+        'Collaborazione diretta con management, team business e team tecnico',
+        'Forte autonomia e opportunità reali di crescita professionale',
+        'Modalità ibrida / da remoto'
+      ]
     }
   ],
 
@@ -291,62 +337,197 @@ const ROLES_DATA = {
     {
       id: 'business-developer',
       title: 'Business Developer',
-      badges: ['Hybrid / remote'],
-      compensation: 'Uncapped performance bonus',
+      badges: ['Híbrido / remoto'],
+      compensation: 'Bónus sales uncapped',
+      companyDescription:
+        'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
       whoWeAreLookingFor:
-        'Business Developer com forte foco comercial para abrir pipeline B2B e fechar acordos com PME e parceiros—10% commission on the value of participation contracts attributable to your activity and actually collected, net of VAT, refunds, and cancellations.',
+        'Procuramos um Business Developer com forte orientação comercial, sólidas capacidades de hunting e de construção de relações, capaz de abrir novas oportunidades B2B, ativar parcerias estratégicas e transformar leads qualificadas em contratos fechados, com elevada ownership e uma abordagem pragmática e orientada a resultados.',
       requirements: [
         'Licenciatura em Gestão, Economia, Engenharia, Comunicação ou áreas afins',
-        '1–3 anos de experiência em Business Development, vendas B2B, Account Management ou consultoria',
-        'Fortes capacidades de prospeção, negociação e construção de relações com decisores',
-        'Abordagem consultiva orientada ao valor real e ao fecho de negócios',
-        'Bom domínio de inglês e fluente em italiano',
-        'Interesse por IA, fintech, software e transformação digital',
-        'Forte domínio de Excel / Google Sheets e ferramentas de CRM',
-        'Elevada ownership, accountability e foco em resultados'
+        '1–3 anos de experiência em vendas B2B, business development, prospeção outbound, parcerias ou consultoria',
+        'Capacidade comprovada de conduzir chamadas de descoberta, adaptar propostas de valor e fechar negócios com decisores',
+        'Fortes capacidades de negociação, prospeção e construção de relações, com foco em resultados',
+        'Clareza na comunicação escrita e oral e bom domínio de inglês',
+        'Interesse genuíno por IA, fintech, software, crescimento B2B e expansão comercial',
+        'Bom domínio de ferramentas de CRM, folhas de cálculo e fluxos comerciais/outbound',
+        'Elevada autonomia, resiliência, espírito de equipa e forte motivação para superar objetivos'
       ],
       responsibilities: [
-        'Identificação, qualificação e abertura de novas oportunidades B2B junto de PME e parceiros',
-        'Condução de chamadas de descoberta, apresentações e negociações comerciais até ao fecho',
-        'Acompanhamento rigoroso de métricas de pipeline, conversão e previsões em CRM e folhas de cálculo',
-        'Colaboração com produto, marketing e gestão no posicionamento e feedback do mercado',
-        'Desenvolvimento de relações contínuas com contas estratégicas e parceiros comerciais'
+        'Identificação, mapeamento e qualificação de novos prospects B2B, parceiros comerciais e oportunidades de participação',
+        'Condução de outreach, chamadas de descoberta, pitches personalizados e negociações até à confirmação contratual e ao fecho',
+        'Colaboração com as equipas comercial, de produto e de marketing no posicionamento, mensagens e passagem de leads',
+        'Acompanhamento rigoroso de métricas de pipeline, taxas de conversão e previsões em CRM e folhas de cálculo',
+        'Construção de relações duradouras com clientes estratégicos, parceiros de referral e contas comerciais'
+      ],
+      niceToHave: [
+        'Experiência em SaaS B2B, fintech ou na venda a PME, gabinetes de contabilidade ou decisores como fundadores e CFOs',
+        'Experiência na construção ou no scaling de canais outbound, redes de referral ou parcerias B2B',
+        'Familiaridade com prospeção comercial, sequências de outreach e ferramentas de sales enablement',
+        'Experiência em startups em forte crescimento, scale-ups ou contextos de consultoria comercial',
+        'Forte aptidão analítica para ler números de pipeline e transformar insights em ações comerciais'
+      ],
+      whatWeOffer: [
+        'Comissão de 10% sobre o valor dos contratos de participação atribuíveis à tua atividade e efetivamente recebidos, líquidos de IVA, reembolsos e cancelamentos',
+        'Oportunidade de trabalhar num produto de fintech e IA de elevado impacto com clientes e parceiros reais',
+        'Ambiente dinâmico e de elevada responsabilidade, com crescimento rápido e objetivos claros',
+        'Colaboração direta com a gestão, vendas e equipa de produto',
+        'Trabalho híbrido / remoto'
+      ]
+    },
+    {
+      id: 'software-engineer-intern',
+      title: 'Software Engineer Intern',
+      badges: ['Híbrido / remoto'],
+      compensation: 'Estágio curricular ou extracurricular',
+      companyDescription:
+        'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
+      whoWeAreLookingFor:
+        'Procuramos um Software Engineer Intern curioso e prático, capaz de trabalhar entre produto, dados, engenharia e fluxos de IA num ritmo dinâmico. Vais apoiar o desenvolvimento end-to-end de funcionalidades, pipelines de dados e soluções concretas com impacto real nos utilizadores.',
+      requirements: [
+        'Licenciatura, mestrado ou último ano em Computer Science, Engenharia, Data Science, Matemática ou áreas afins',
+        'Bases sólidas de programação, algoritmos, estruturas de dados e resolução analítica de problemas',
+        'Familiaridade prática com Python, TypeScript ou ferramentas modernas de desenvolvimento de software (git, testes, APIs)',
+        'Compreensão de bases de dados, fluxos de dados e uso prático de IA para ganhar velocidade e qualidade',
+        'Forte ownership, atenção ao detalhe e vontade de aprender depressa entre produto e engenharia',
+        'Bom domínio de inglês'
+      ],
+      responsibilities: [
+        'Apoio ao desenho, desenvolvimento e iteração de funcionalidades de software, integrações e fluxos de IA',
+        'Escrita de código limpo e de fácil manutenção, apoio a testes, depuração e documentação técnica',
+        'Colaboração diária com produto, dados e engenharia para transformar necessidades reais em soluções práticas',
+        'Criação de ferramentas internas, pipelines de dados/automação e análises empíricas para fiabilidade e velocidade'
+      ],
+      niceToHave: [
+        'Conhecimentos de SQL, Elixir ou fluxos ETL/dados',
+        'Experiência prática com funcionalidades de IA, evals ou automações',
+        'Experiência em startups, equipas de produto ou projetos técnicos práticos',
+        'Interesse por fintech, fluxos financeiros/contabilísticos e decisões orientadas a dados'
+      ],
+      whatWeOffer: [
+        'Oportunidade de trabalhar em produtos reais de IA e software com utilizadores e dados reais',
+        'Ambiente dinâmico e de elevada ownership com colaboração direta entre produto, dados e engenharia',
+        'Aprendizagem rápida, apoio prático da equipa e impacto real desde o início',
+        'Trabalho híbrido / remoto'
       ]
     },
     {
       id: 'project-manager-intern',
       title: 'Project Manager Intern',
-      badges: ['Hybrid / remote'],
+      badges: ['Híbrido / remoto'],
       compensation: 'Estágio curricular ou extracurricular',
+      companyDescription:
+        'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
       whoWeAreLookingFor:
-        'Procuramos um Project Manager Intern organizado, prático e atento ao detalhe, capaz de apoiar a coordenação operacional entre produto, engenharia, operações e onboarding num ritmo dinâmico.',
+        'Procuramos uma pessoa com forte aptidão analítica e organizativa, capaz de fazer a ponte entre negócio, clientes e equipa técnica na construção de produtos de IA e software. A função trabalhará de perto com a gestão, contribuindo para a gestão operacional dos projetos, a definição de requisitos e a coordenação das atividades de delivery.',
       requirements: [
-        'Licenciatura, mestrado ou último ano em Engenharia de Gestão, Economia, Engenharia ou áreas afins',
-        'Elevada capacidade de organização, rigor e resolução estruturada de problemas',
-        'Clareza na comunicação escrita e oral',
-        'Bom domínio de inglês',
-        'Interesse por produtos de IA, entrega de software e fluxos operacionais',
-        'Bom domínio de Excel / Google Sheets e ferramentas de acompanhamento de projetos',
-        'Proatividade e facilidade em coordenar equipas e prioridades'
+        'Licenciatura em Engenharia, Economia ou áreas afins',
+        '1–3 anos de experiência em funções de Business Analysis, Gestão de Projetos, Gestão de Produto ou consultoria',
+        'Excelentes capacidades organizativas e de resolução de problemas',
+        'Excelentes capacidades de comunicação, escrita e verbal',
+        'Bom domínio da língua inglesa',
+        'Interesse por IA, software e transformação digital',
+        'Excelente domínio de Excel / Google Sheets',
+        'Capacidade de analisar processos e traduzir necessidades de negócio em requisitos funcionais',
+        'Autonomia na gestão de prioridades e forte orientação a resultados'
       ],
       responsibilities: [
-        'Apoio ao planeamento de projetos, acompanhamento de marcos, dependências e estado das entregas',
-        'Formalização de notas operacionais, conclusões de reuniões, próximos passos e documentação',
-        'Coordenação diária entre equipas de produto, engenharia, comercial e clientes',
-        'Acompanhamento de prazos, riscos e bloqueios com propostas concretas de resolução',
-        'Atualização de reportes, registos em Google Sheets / Excel e quadros de projeto'
+        'Recolha e formalização de requisitos de negócio com clientes e stakeholders',
+        'Redação de documentação funcional e de projeto',
+        'Coordenação operacional entre clientes e equipa de desenvolvimento',
+        'Planeamento, acompanhamento e progresso dos projetos',
+        'Apoio na definição de estimativas, orçamentos e roadmaps de projeto',
+        'Análise de processos empresariais e identificação de oportunidades de automação e IA',
+        'Preparação de apresentações, relatórios e materiais para clientes',
+        'Análise de dados através de Excel, Google Sheets e, quando necessário, SQL',
+        'Gestão da relação com clientes estratégicos e apoio às atividades de delivery'
+      ],
+      niceToHave: [
+        'Conhecimentos de SQL e/ou Python',
+        'Experiência com ferramentas de gestão de projetos (Jira, Notion, Asana ou semelhantes)',
+        'Experiência em startups, software houses ou consultoras',
+        'Familiaridade com ferramentas de IA generativa e automações',
+        'Interesse pelo mundo Data & IA aplicado ao negócio'
+      ],
+      whatWeOffer: [
+        'Oportunidade de trabalhar em projetos de IA com clientes reais',
+        'Ambiente dinâmico e de elevada responsabilidade',
+        'Colaboração direta com a gestão e a equipa técnica',
+        'Forte autonomia e possibilidade de crescimento profissional',
+        'Trabalho híbrido / remoto'
       ]
     },
     {
       id: 'business-communication-intern',
       title: 'Business & Communication Intern',
-      badges: ['Hybrid / remote'],
-      compensation: 'Curricular or extracurricular internship',
-      whoWeAreLookingFor: BUSINESS_COMM_INTERN_OVERRIDES.pt.whoWeAreLookingFor,
-      requirements: BUSINESS_COMM_INTERN_OVERRIDES.pt.requirements,
-      responsibilities: BUSINESS_COMM_INTERN_OVERRIDES.pt.responsibilities
+      badges: ['Híbrido / remoto'],
+      compensation: 'Estágio curricular ou extracurricular',
+      companyDescription:
+        'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
+      whoWeAreLookingFor:
+        'Procuramos um Business & Communication Intern curioso, proativo e atento ao detalhe, capaz de ligar valor de negócio, storytelling e comunicação clara em campanhas, conteúdos, apresentações e materiais para clientes. A função colabora com as equipas comercial, de produto e gestão para transformar processos e histórias em mensagens claras.',
+      requirements: [
+        'Licenciatura, mestrado ou último ano em Comunicação, Marketing, Economia, Ciências Sociais ou áreas afins',
+        'Excelente capacidade de escrita, síntese e revisão com atenção à clareza e ao tom',
+        'Curiosidade por IA, fintech, crescimento B2B e comunicação digital moderna',
+        'Bom domínio de Google Sheets / Excel, ferramentas de apresentação e fluxos de conteúdo',
+        'Bom domínio de inglês',
+        'Iniciativa, adaptabilidade e vontade de testar ideias e iterar rapidamente'
+      ],
+      responsibilities: [
+        'Redação e revisão de textos comerciais, propostas de valor, apresentações, relatórios e materiais para clientes',
+        'Apoio ao planeamento editorial, pesquisa de público e tendências e comunicação multicanal',
+        'Colaboração com equipas comercial, de produto e gestão para transformar fluxos e insights em histórias claras',
+        'Acompanhamento de métricas de envolvimento em conteúdos e campanhas e organização de materiais',
+        'Apoio a materiais para parceiros, preparação de eventos e comunicação interna'
+      ],
+      niceToHave: [
+        'Familiaridade com PME, gabinetes de contabilidade ou panorama media de negócios e fintech',
+        'Experiência com ferramentas de IA generativa, automações ou gestão de projetos',
+        'Interesse por análise de dados, growth ou ambiente de startup'
+      ],
+      whatWeOffer: [
+        'Oportunidade de trabalhar em projetos reais de IA e fintech com impacto concreto',
+        'Ambiente dinâmico, transparente e de elevada autonomia',
+        'Colaboração direta com gestão e equipas de negócio e tecnologia',
+        'Forte autonomia e oportunidades reais de crescimento profissional',
+        'Trabalho híbrido / remoto'
+      ]
     }
   ]
+};
+
+const SPONTANEOUS_INFO = {
+  en: {
+    companyDescription:
+      'Nerva is an Italian fintech & AI platform helping SMEs and accounting firms automate invoicing, payments, treasury and accounting in a single workspace.',
+    whatWeOffer: [
+      'Opportunity to work on real AI projects with real clients',
+      'Dynamic, high-responsibility environment',
+      'Direct collaboration with management and the technical team',
+      'Strong autonomy and professional growth opportunities'
+    ]
+  },
+  it: {
+    companyDescription:
+      'Nerva è una piattaforma fintech e AI italiana che aiuta PMI e studi commercialisti ad automatizzare fatturazione, pagamenti, tesoreria e contabilità in un unico spazio di lavoro.',
+    whatWeOffer: [
+      'Opportunità di lavorare su progetti AI reali con clienti reali',
+      'Ambiente dinamico e ad alta responsabilità',
+      'Collaborazione diretta con management e team tecnico',
+      'Forte autonomia e opportunità di crescita professionale'
+    ]
+  },
+  pt: {
+    companyDescription:
+      'A Nerva é uma plataforma italiana de fintech e IA que ajuda PME e gabinetes de contabilidade a automatizar faturação, pagamentos, tesouraria e contabilidade num único espaço de trabalho.',
+    whatWeOffer: [
+      'Oportunidade de trabalhar em projetos reais de IA com clientes reais',
+      'Ambiente dinâmico e de elevada responsabilidade',
+      'Colaboração direta com a gestão e a equipa técnica',
+      'Forte autonomia e oportunidades de crescimento profissional'
+    ]
+  }
 };
 
 const COPY = {
@@ -359,8 +540,8 @@ const COPY = {
     heroTitleAccent: 'with us',
     sectionKicker: 'Open positions',
     learnMore: 'LEARN MORE →',
-    tabOverview: 'Role Details',
-    tabApplication: 'Apply Now',
+    tabOverview: 'Overview',
+    tabApplication: 'Application',
     companyDescriptionHeading: 'Company description',
     whoWeAreLookingForHeading: "Who we're looking for",
     requirementsHeading: 'Requirements',
@@ -382,7 +563,7 @@ const COPY = {
     whyNervaLabel: 'Why would you like to join Nerva?',
     typeHerePlaceholder: 'Type here...',
     emailPlaceholder: 'hello@example.com...',
-    submitBtn: 'Submit Application ✈',
+    submitBtn: 'Submit Application',
     spontaneousTitle: 'Spontaneous Application',
     spontaneousBadge: 'Hybrid / remote',
     spontaneousOverviewHeading: 'Why send a spontaneous application?',
@@ -390,14 +571,12 @@ const COPY = {
       'If you do not see an exact match among our current open roles but you care deeply about fintech, AI and high-ownership execution, we still want to hear from you.',
     spontaneousValuesHeading: 'What we value',
     spontaneousValues: [
-      { label: 'Ambition', text: 'We set high standards and push to build something meaningful.' },
-      { label: 'Pragmatism', text: 'We focus on practical execution, clear priorities and measurable outcomes.' },
-      { label: 'Efficiency', text: 'We keep processes light, direct and respectful of everyone’s time.' },
-      { label: 'Integrity', text: 'We communicate openly, own our decisions and act with honesty.' }
+      { label: 'Ambition', text: 'We never stop and always set challenging goals.' },
+      { label: 'Pragmatism', text: 'Our actions are concrete and functional, with no unnecessary detours.' },
+      { label: 'Efficiency', text: 'We strive to achieve the best results with only what’s necessary.' },
+      { label: 'Integrity', text: 'We make decisions staying true to who we are, with no hidden agendas.' }
     ],
-    spontaneousPrivacyNote:
-      'By submitting your application, you confirm that you have read Nerva’s candidate privacy notice.',
-    spontaneousApplyCta: 'Start spontaneous application',
+    spontaneousApplyCta: 'Apply for this Job',
     autofillTitle: '✦ Autofill from resume',
     autofillDesc: 'Upload your resume here to attach your CV file right away.',
     autofillBtn: 'Upload file',
@@ -423,14 +602,14 @@ const COPY = {
     heroTitleAccent: 'insieme a noi',
     sectionKicker: 'Posizioni aperte',
     learnMore: 'SCOPRI DI PIÙ →',
-    tabOverview: 'Dettagli del ruolo',
-    tabApplication: 'Candidati ora',
-    companyDescriptionHeading: 'Company description',
-    whoWeAreLookingForHeading: "Who we're looking for",
-    requirementsHeading: 'Requirements',
-    responsibilitiesHeading: 'Responsibilities',
+    tabOverview: 'Panoramica',
+    tabApplication: 'Candidatura',
+    companyDescriptionHeading: 'Descrizione aziendale',
+    whoWeAreLookingForHeading: 'Chi cerchiamo',
+    requirementsHeading: 'Requisiti',
+    responsibilitiesHeading: 'Responsabilità',
     niceToHaveHeading: 'Nice to have',
-    whatWeOfferHeading: 'What we offer',
+    whatWeOfferHeading: 'Cosa offriamo',
     applyForPosition: 'Candidati per questa posizione',
     submittedTitle: 'Candidatura inviata!',
     submittedBodyBefore: 'Grazie ',
@@ -446,22 +625,20 @@ const COPY = {
     whyNervaLabel: 'Perché vorresti entrare in Nerva?',
     typeHerePlaceholder: 'Scrivi qui...',
     emailPlaceholder: 'nome@esempio.it...',
-    submitBtn: 'Invia candidatura ✈',
+    submitBtn: 'Invia candidatura',
     spontaneousTitle: 'Candidatura spontanea',
-    spontaneousBadge: 'Hybrid / remote',
+    spontaneousBadge: 'Ibrido / remoto',
     spontaneousOverviewHeading: 'Perché inviare una candidatura spontanea?',
     spontaneousOverviewLead:
       'Se tra le posizioni attualmente aperte non c’è ancora il ruolo esatto per te, ma ti appassionano fintech, AI e concretezza operativa, raccontaci chi sei.',
     spontaneousValuesHeading: 'Cosa valorizziamo',
     spontaneousValues: [
-      { label: 'Ambizione', text: 'Puntiamo in alto per costruire un prodotto e un’azienda con impatto reale.' },
-      { label: 'Pragmatismo', text: 'Andiamo al sodo con priorità chiare, fatti e risultati misurabili.' },
-      { label: 'Efficienza', text: 'Riduciamo burocrazia e passaggi superflui per concentrarci sul valore.' },
-      { label: 'Integrità', text: 'Lavoriamo con trasparenza, responsabilità e confronto diretto.' }
+      { label: 'Ambizione', text: 'Non ci fermiamo mai e ci poniamo sempre obiettivi sfidanti.' },
+      { label: 'Pragmatismo', text: 'Le nostre azioni sono concrete e funzionali, senza passaggi inutili.' },
+      { label: 'Efficienza', text: 'Cerchiamo di ottenere i migliori risultati con solo ciò che è necessario.' },
+      { label: 'Integrità', text: 'Prendiamo decisioni restando fedeli a chi siamo, senza secondi fini.' }
     ],
-    spontaneousPrivacyNote:
-      'Inviando la candidatura dichiari di aver preso visione dell’informativa privacy per i candidati di Nerva.',
-    spontaneousApplyCta: 'Compila la candidatura spontanea',
+    spontaneousApplyCta: 'Candidati per questa posizione',
     autofillTitle: '✦ Compila allegando il CV',
     autofillDesc: 'Carica qui il tuo curriculum per allegarlo subito alla candidatura.',
     autofillBtn: 'Carica file',
@@ -487,14 +664,14 @@ const COPY = {
     heroTitleAccent: 'connosco',
     sectionKicker: 'Vagas abertas',
     learnMore: 'SABER MAIS →',
-    tabOverview: 'Detalhes da função',
-    tabApplication: 'Candidatar-me agora',
-    companyDescriptionHeading: 'Company description',
-    whoWeAreLookingForHeading: "Who we're looking for",
-    requirementsHeading: 'Requirements',
-    responsibilitiesHeading: 'Responsibilities',
+    tabOverview: 'Visão geral',
+    tabApplication: 'Candidatura',
+    companyDescriptionHeading: 'Descrição da empresa',
+    whoWeAreLookingForHeading: 'Quem procuramos',
+    requirementsHeading: 'Requisitos',
+    responsibilitiesHeading: 'Responsabilidades',
     niceToHaveHeading: 'Nice to have',
-    whatWeOfferHeading: 'What we offer',
+    whatWeOfferHeading: 'O que oferecemos',
     applyForPosition: 'Candidatar-me a esta vaga',
     submittedTitle: 'Candidatura enviada!',
     submittedBodyBefore: 'Obrigado ',
@@ -510,22 +687,20 @@ const COPY = {
     whyNervaLabel: 'Porque gostarias de entrar na Nerva?',
     typeHerePlaceholder: 'Escreve aqui...',
     emailPlaceholder: 'nome@exemplo.pt...',
-    submitBtn: 'Enviar candidatura ✈',
+    submitBtn: 'Enviar candidatura',
     spontaneousTitle: 'Candidatura espontânea',
-    spontaneousBadge: 'Hybrid / remote',
+    spontaneousBadge: 'Híbrido / remoto',
     spontaneousOverviewHeading: 'Por que enviar uma candidatura espontânea?',
     spontaneousOverviewLead:
       'Se ainda não vês uma vaga exata para o teu perfil entre as posições abertas, mas tens entusiasmo por fintech, IA e execução prática, fala connosco.',
     spontaneousValuesHeading: 'O que valorizamos',
     spontaneousValues: [
-      { label: 'Ambição', text: 'Definimos metas exigentes para construir algo com impacto real.' },
-      { label: 'Pragmatismo', text: 'Focamo-nos em execução concreta, prioridades claras e resultados.' },
-      { label: 'Eficiência', text: 'Mantemos processos leves, diretos e respeitadores do tempo de todos.' },
-      { label: 'Integridade', text: 'Trabalhamos com transparência, responsabilidade e franqueza.' }
+      { label: 'Ambição', text: 'Nunca paramos e definimos sempre objetivos exigentes.' },
+      { label: 'Pragmatismo', text: 'As nossas ações são concretas e funcionais, sem desvios desnecessários.' },
+      { label: 'Eficiência', text: 'Procuramos alcançar os melhores resultados apenas com o que é necessário.' },
+      { label: 'Integridade', text: 'Tomamos decisões mantendo-nos fiéis a quem somos, sem intenções ocultas.' }
     ],
-    spontaneousPrivacyNote:
-      'Ao submeter a candidatura, confirmas que tomaste conhecimento da política de privacidade para candidatos da Nerva.',
-    spontaneousApplyCta: 'Preencher candidatura espontânea',
+    spontaneousApplyCta: 'Candidatar-me a esta vaga',
     autofillTitle: '✦ Anexar currículo',
     autofillDesc: 'Carrega aqui o teu CV para o anexares de imediato à candidatura.',
     autofillBtn: 'Carregar ficheiro',
@@ -545,27 +720,7 @@ const COPY = {
 
 function getRolesForLang(lang) {
   const activeLang = COPY[lang] ? lang : 'en';
-  const companyInfo = BASE_COMPANY_INFO[activeLang];
-  return ROLES_DATA[activeLang].map((role) => {
-    if (role.id === 'business-communication-intern') {
-      const override = BUSINESS_COMM_INTERN_OVERRIDES[activeLang];
-      return {
-        ...role,
-        companyDescription: override.companyDescription,
-        whoWeAreLookingFor: override.whoWeAreLookingFor,
-        requirements: override.requirements,
-        responsibilities: override.responsibilities,
-        niceToHave: override.niceToHave,
-        whatWeOffer: override.whatWeOffer
-      };
-    }
-    return {
-      ...role,
-      companyDescription: companyInfo.companyDescription,
-      niceToHave: companyInfo.niceToHave,
-      whatWeOffer: companyInfo.whatWeOffer
-    };
-  });
+  return ROLES_DATA[activeLang];
 }
 
 function resolveMatchedRole(rawRole, rolesList) {
@@ -639,16 +794,33 @@ export function OpenPositionsPage() {
   );
 }
 
-export function SpontaneousApplicationPage({ searchParams = {} }) {
+export function SpontaneousApplicationPage() {
+  // The generic (spontaneous) view is the prerendered fallback so the static export
+  // still ships real HTML; the role deep link is resolved client-side afterwards.
+  return (
+    <Suspense fallback={<SpontaneousApplicationView matchedRole={null} />}>
+      <SpontaneousApplicationRoute />
+    </Suspense>
+  );
+}
+
+function SpontaneousApplicationRoute() {
+  const { lang } = useSite();
+  const openPositions = getRolesForLang(lang);
+  const clientSearchParams = useSearchParams();
+  const roleParam = (clientSearchParams?.get('role') || '').trim();
+  const modeParam = clientSearchParams?.get('mode') || '';
+
+  const isSpontaneousMode = modeParam === 'spontaneous' || !roleParam;
+  const matchedRole = isSpontaneousMode ? null : resolveMatchedRole(roleParam, openPositions);
+
+  return <SpontaneousApplicationView matchedRole={matchedRole} />;
+}
+
+function SpontaneousApplicationView({ matchedRole }) {
   const { lang } = useSite();
   const d = COPY[lang] || COPY.en;
-  const openPositions = getRolesForLang(lang);
-
-  const isSpontaneousMode =
-    searchParams.mode === 'spontaneous' || !(searchParams.role || '').trim();
-  const matchedRole = isSpontaneousMode
-    ? null
-    : resolveMatchedRole(searchParams.role, openPositions);
+  const spontaneous = SPONTANEOUS_INFO[lang] || SPONTANEOUS_INFO.en;
 
   const [tab, setTab] = useState('overview');
   const [submitted, setSubmitted] = useState(false);
@@ -766,7 +938,7 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
           ) : (
             <div className="jb-detail-body">
               <h3>{d.companyDescriptionHeading}</h3>
-              <p>{BASE_COMPANY_INFO[lang]?.companyDescription || BASE_COMPANY_INFO.en.companyDescription}</p>
+              <p>{spontaneous.companyDescription}</p>
 
               <h3>{d.spontaneousOverviewHeading}</h3>
               <p>{d.spontaneousOverviewLead}</p>
@@ -782,12 +954,10 @@ export function SpontaneousApplicationPage({ searchParams = {} }) {
 
               <h3>{d.whatWeOfferHeading}</h3>
               <ul>
-                {(BASE_COMPANY_INFO[lang]?.whatWeOffer || BASE_COMPANY_INFO.en.whatWeOffer).map((item) => (
+                {spontaneous.whatWeOffer.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-
-              <p>{d.spontaneousPrivacyNote}</p>
 
               <button
                 type="button"
