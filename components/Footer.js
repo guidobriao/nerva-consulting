@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { Logo } from './Header';
 import { ALL_PAGES, useSite } from './SiteProvider';
 
+const basePrefix = process.env.NODE_ENV === 'production' ? '/nerva-consulting' : '';
+
 const LEGAL_ITEMS = [
   { key: 'privacy', href: '/privacy-policy/', labels: { en: 'Privacy', it: 'Privacy', pt: 'Privacidade' } },
   { key: 'legal-notes', href: '#', labels: { en: 'Legal notes', it: 'Note legali', pt: 'Notas legais' } },
@@ -57,10 +59,10 @@ export default function Footer() {
 
           <div className="footer-v2-socials" aria-label="Social media">
             <a href="#" aria-label="LinkedIn">
-              <img src="/assets/icons/linkedin.svg" alt="LinkedIn" />
+              <img src={`${basePrefix}/assets/icons/linkedin-footer.svg`} alt="LinkedIn" />
             </a>
             <a href="#" aria-label="Twitter">
-              <img src="/assets/icons/twitter.svg" alt="Twitter" />
+              <img src={`${basePrefix}/assets/icons/twitter-footer.svg`} alt="Twitter" />
             </a>
           </div>
         </div>

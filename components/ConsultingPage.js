@@ -14,10 +14,26 @@ import {
 } from 'lucide-react';
 import { useSite } from '@/components/SiteProvider';
 
-function Slot({ file }) {
+const basePrefix = process.env.NODE_ENV === 'production' ? '/nerva-consulting' : '';
+
+function Slot({ file, alt = file, loading = 'lazy' }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) {
+    return (
+      <div className="img-slot">
+        <span>public/assets/images/{file}</span>
+      </div>
+    );
+  }
+
   return (
-    <div className="img-slot">
-      <span>public/assets/images/{file}</span>
+    <div className="img-slot cns-asset-slot">
+      <img
+        src={`${basePrefix}/assets/images/${file}`}
+        alt={alt}
+        loading={loading}
+        onError={() => setFailed(true)}
+      />
     </div>
   );
 }
@@ -77,7 +93,7 @@ const CONSULTING_COPY = {
         badge: 'AI Systems, Software & Search',
         title: 'Digital Infrastructure, AI & Bespoke Software',
         lead: 'We design, build, and manage the technical backbone your company runs on-combining conversion-engineered web platforms, search authority, enterprise software, and production AI systems.',
-        file: 'consulting-01-digital-ai.png',
+        file: 'consulting-01-digital-ai.webp',
         pillars: [
           {
             heading: 'AI Systems, Agents & Data Science',
@@ -119,7 +135,7 @@ const CONSULTING_COPY = {
         badge: 'Cash Flow, Margins & Treasury',
         title: 'Corporate Finance & Cash Flow Advisory',
         lead: 'Turn raw accounting and banking figures into forward-looking financial control. We help leadership teams protect liquidity, eliminate structural cost drag, and forecast cash with confidence.',
-        file: 'consulting-02-finance.png',
+        file: 'consulting-02-finance.webp',
         pillars: [
           {
             heading: 'Liquidity Management & Working Capital Control',
@@ -161,7 +177,7 @@ const CONSULTING_COPY = {
         badge: 'Market Expansion & Revenue Ops',
         title: 'Market Strategy, Commercial Operations & Sales Enablement',
         lead: 'From validating new markets and physical locations to running daily lead pipelines, we build and operate the commercial engine that turns market demand into signed contracts.',
-        file: 'consulting-03-commercial.png',
+        file: 'consulting-03-commercial.webp',
         pillars: [
           {
             heading: 'Market Intelligence, Expansion & Geomarketing',
@@ -355,7 +371,7 @@ const CONSULTING_COPY = {
         badge: 'AI Systems, Software & Search',
         title: 'Infrastruttura Digitale, AI & Software su Misura',
         lead: 'Progettiamo, sviluppiamo e gestiamo la spina dorsale tecnica della tua azienda-combinando piattaforme web progettate per convertire, autorevolezza sui motori di ricerca, software enterprise e sistemi AI in produzione.',
-        file: 'consulting-01-digital-ai.png',
+        file: 'consulting-01-digital-ai.webp',
         pillars: [
           {
             heading: 'Sistemi AI, Agenti & Data Science',
@@ -397,7 +413,7 @@ const CONSULTING_COPY = {
         badge: 'Cash Flow, Margins & Treasury',
         title: 'Consulenza Finanza Aziendale & Cash Flow',
         lead: 'Trasforma i dati contabili e bancari in controllo finanziario prospettico. Aiutiamo il management a proteggere la liquidità, eliminare le inefficienze di costo e prevedere la cassa con sicurezza.',
-        file: 'consulting-02-finance.png',
+        file: 'consulting-02-finance.webp',
         pillars: [
           {
             heading: 'Gestione Liquidità & Controllo Capitale Circolante',
@@ -439,7 +455,7 @@ const CONSULTING_COPY = {
         badge: 'Market Expansion & Revenue Ops',
         title: 'Strategia di Mercato, Operazioni Commerciali & Sales Enablement',
         lead: 'Dalla validazione di nuovi mercati e sedi fisiche alla gestione quotidiana della pipeline lead, costruiamo e operiamo il motore commerciale che trasforma la domanda in contratti firmati.',
-        file: 'consulting-03-commercial.png',
+        file: 'consulting-03-commercial.webp',
         pillars: [
           {
             heading: 'Market Intelligence, Espansione & Geomarketing',
@@ -633,7 +649,7 @@ const CONSULTING_COPY = {
         badge: 'Sistemas de IA, Software & Pesquisa',
         title: 'Infraestrutura Digital, IA & Software à Medida',
         lead: 'Concebe­mos, desenvolvemos e gerimos a base técnica da sua empresa-combinando plataformas web orientadas à conversão, autoridade de pesquisa, software empresarial e sistemas de IA em produção.',
-        file: 'consulting-01-digital-ai.png',
+        file: 'consulting-01-digital-ai.webp',
         pillars: [
           {
             heading: 'Sistemas de IA, Agentes & Data Science',
@@ -675,7 +691,7 @@ const CONSULTING_COPY = {
         badge: 'Cash Flow, Margins & Treasury',
         title: 'Consultoria de Finanças Empresariais & Cash Flow',
         lead: 'Transforme dados contabilísticos e bancários em controlo financeiro previsional. Ajudamos a liderança a proteger a liquidez, eliminar ineficiências de custos e prever o caixa com confiança.',
-        file: 'consulting-02-finance.png',
+        file: 'consulting-02-finance.webp',
         pillars: [
           {
             heading: 'Gestão de Liquidez & Controlo de Fundo de Maneio',
@@ -717,7 +733,7 @@ const CONSULTING_COPY = {
         badge: 'Market Expansion & Revenue Ops',
         title: 'Estratégia de Mercado, Operações Comerciais & Sales Enablement',
         lead: 'Da validação de novos mercados e localizações físicas à gestão diária de pipelines de leads, construímos e operamos o motor comercial que converte procura em contratos assinados.',
-        file: 'consulting-03-commercial.png',
+        file: 'consulting-03-commercial.webp',
         pillars: [
           {
             heading: 'Market Intelligence, Expansão & Geomarketing',
@@ -892,7 +908,11 @@ export default function ConsultingPage() {
             ))}
           </div>
         </div>
-        <Slot file="consulting-00-hero.png" />
+        <Slot
+          file="consulting-00-hero.webp"
+          alt="Operational growth analytics"
+          loading="eager"
+        />
       </section>
 
       <section className="cns-value">
@@ -969,7 +989,9 @@ export default function ConsultingPage() {
                   {current.ctaLabel}
                 </Link>
               </div>
-              <Slot file={current.file} />
+              <div className="img-slot">
+                <span>public/assets/images/{current.file}</span>
+              </div>
             </div>
 
             <div className="cns-pillars-grid">

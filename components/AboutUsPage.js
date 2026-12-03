@@ -6,7 +6,7 @@ import { useSite } from './SiteProvider';
 
 const basePrefix = process.env.NODE_ENV === "production" ? "/nerva-consulting" : "";
 
-function Slot({ file, className = '', alt = '' }) {
+function Slot({ file, className = '', alt = '', loading = 'lazy' }) {
   const [failed, setFailed] = React.useState(false);
   if (failed) {
     return (
@@ -20,6 +20,7 @@ function Slot({ file, className = '', alt = '' }) {
       src={`${basePrefix}/assets/images/${file}`}
       alt={alt || file}
       className={`abt-team-img ${className}`.trim()}
+      loading={loading}
       onError={() => setFailed(true)}
     />
   );
@@ -28,7 +29,7 @@ function Slot({ file, className = '', alt = '' }) {
 function IconSlot({ file, className = '' }) {
   return (
     <span className={`abt-icon-slot ${className}`.trim()} aria-hidden="true">
-      <span>public/assets/icons/{file}</span>
+      <img src={`${basePrefix}/assets/icons/${file}`} alt="" />
     </span>
   );
 }
@@ -47,7 +48,7 @@ const COPY = {
     missionTitleEnd: '?',
     missionParagraphs: [
       'Nerva nasce per aiutare le piccole e medie imprese e gli studi commercialisti a semplificare la gestione amministrativa e finanziaria con la tecnologia.',
-      'Il nome “Nerva” si ispira alla Nerva, figura della mitologia greco-romana capace di interpretare i segni e prevedere il futuro. Le Nerva aiutavano gli eroi a compiere missioni straordinarie.',
+      "Il nome Nerva richiama Minerva, dea della sapienza e della strategia nella mitologia greco-romana, e il sistema nervoso dell'impresa, dove i segnali operativi e finanziari vengono raccolti e trasformati in azione.",
       'Allo stesso modo, Nerva aiuta chi fa impresa ad avere una visione chiara e a prendere decisioni consapevoli.'
     ],
     valuesEyebrow: 'La nostra cultura',
@@ -77,35 +78,35 @@ const COPY = {
     ],
     linkedinAria: (name) => `Profilo LinkedIn di ${name}`,
     teamMembers: [
-      { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.png', linkedin: 'https://www.linkedin.com/', bio: 'Laurea triennale in Ingegneria Gestionale presso l’Università di Pisa e laurea magistrale in Ingegneria e Scienza dei Dati e Ingegneria Gestionale tra Politecnico di Milano, RWTH Aachen e Instituto Superior Técnico. Anni di esperienza come Data Scientist, avendo realizzato sistemi in produzione in ambiti quali workflow AI/LLM, riconciliazione finanziaria automatizzata e forecasting.' },
-      { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.png', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laurea triennale in Ingegneria Aerospaziale presso l’Università di Pisa e laurea magistrale in Ingegneria Gestionale al Politecnico di Torino, con esperienza pratica in sviluppo prodotto, operazioni aziendali e delivery ai clienti. Ha contribuito a far crescere una startup dalle fasi iniziali fino a una crescita strutturata e a un’acquisizione di successo, lavorando a stretto contatto con i clienti e allineando team commerciali, tecnici e operativi tra automazione dei processi, reportistica KPI ed esecuzione commerciale.' },
-      { name: 'Andrea Incerti', role: 'Corporate Finance & Business Advisory', file: 'about-team-andrea.jpeg', linkedin: 'https://www.linkedin.com/', bio: 'Andrea ha studiato Ingegneria Gestionale all’Università degli Studi di Modena e Reggio Emilia e si è focalizzato sulla finanza al Politecnico di Milano. Unisce analisi finanziaria e conoscenza del funzionamento delle imprese, aiutando le aziende a individuare ciò che determina la redditività, prevedere il fabbisogno di liquidità e valutare le opportunità di investimento. Il suo lavoro offre ai team di management una visione più chiara della performance finanziaria e una base solida per decidere dove investire e come crescere.' }
+      { name: 'Gabriele Guidotti', role: 'Data Scientist & AI Engineer', file: 'about-team-gabriele.webp', linkedin: 'https://www.linkedin.com/', bio: 'Laurea triennale in Ingegneria Gestionale presso l’Università di Pisa e laurea magistrale in Ingegneria e Scienza dei Dati e Ingegneria Gestionale tra Politecnico di Milano, RWTH Aachen e Instituto Superior Técnico. Anni di esperienza come Data Scientist, avendo realizzato sistemi in produzione in ambiti quali workflow AI/LLM, riconciliazione finanziaria automatizzata e forecasting.' },
+      { name: 'Davide Guariniello', role: 'Product Manager & Business Operations', file: 'about-team-davide.webp', linkedin: 'https://www.linkedin.com/in/dguariniello', bio: 'Laurea triennale in Ingegneria Aerospaziale presso l’Università di Pisa e laurea magistrale in Ingegneria Gestionale al Politecnico di Torino, con esperienza pratica in sviluppo prodotto, operazioni aziendali e delivery ai clienti. Ha contribuito a far crescere una startup dalle fasi iniziali fino a una crescita strutturata e a un’acquisizione di successo, lavorando a stretto contatto con i clienti e allineando team commerciali, tecnici e operativi tra automazione dei processi, reportistica KPI ed esecuzione commerciale.' },
+      { name: 'Andrea Incerti', role: 'Corporate Finance & Business Advisory', file: 'about-team-andrea.webp', linkedin: 'https://www.linkedin.com/', bio: 'Andrea ha studiato Ingegneria Gestionale all’Università degli Studi di Modena e Reggio Emilia e si è focalizzato sulla finanza al Politecnico di Milano. Unisce analisi finanziaria e conoscenza del funzionamento delle imprese, aiutando le aziende a individuare ciò che determina la redditività, prevedere il fabbisogno di liquidità e valutare le opportunità di investimento. Il suo lavoro offre ai team di management una visione più chiara della performance finanziaria e una base solida per decidere dove investire e come crescere.' }
     ],
     joinTitleLead: 'Vuoi entrare in ',
     joinTitleHighlight: 'Nerva',
     joinDesc: "Cerchiamo persone motivate e desiderose di fare la differenza per le PMI e per il futuro dell'Italia.",
     joinCta: 'Scopri le posizioni aperte'
   },
-  en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually, or can do better, thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help small and medium-sized businesses and accounting firms simplify administrative and financial management through technology.', 'The name “Nerva” draws inspiration from classical heritage-a symbol of foresight, clarity, and sound judgment.', 'In the same way, Nerva gives business owners clear visibility into their numbers so they can make confident, informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], linkedinAria: (name) => `${name} LinkedIn profile`,
+  en: { heroBadge: 'About us', heroTitleLead: 'We want to simplify administrative, financial, and accounting management for businesses and accountants ', heroTitleHighlight: 'with AI', heroDesc: 'We do this by measuring what businesses and accountants no longer have to do manually, or can do better, thanks to Nerva.', heroCta: 'Explore open positions', missionEyebrow: 'Our mission', missionTitleLead: 'Why ', missionTitleBrand: 'Nerva', missionTitleEnd: '?', missionParagraphs: [ 'Nerva was created to help SMEs and accounting firms simplify administrative and financial management through technology.', 'The name Nerva draws on Minerva, the Greco-Roman goddess of wisdom and strategy, and the nervous system of a business, where operational and financial signals are gathered and turned into action.', 'In the same way, Nerva helps business leaders gain clear visibility and make informed decisions.' ], valuesEyebrow: 'Our culture', valuesTitleLead: 'Our ', valuesTitleHighlight: 'values', values: [ { icon: 'about-value-1.svg', title: 'Ambition', desc: 'We never stand still: we consistently set bold, challenging goals.' }, { icon: 'about-value-2.svg', title: 'Pragmatism', desc: 'Our actions are concrete, measurable, results-driven, effective, and consistent.' }, { icon: 'about-value-3.svg', title: 'Efficiency', desc: 'We aim for the best outcomes using only what is truly needed.' }, { icon: 'about-value-4.svg', title: 'Integrity', desc: 'We make decisions staying true to who we are, without hidden agendas.' } ], linkedinAria: (name) => `${name} LinkedIn profile`,
     teamMembers: [
       {
         name: 'Gabriele Guidotti',
         role: 'Data Scientist & AI Engineer',
-        file: 'about-team-gabriele.png',
+        file: 'about-team-gabriele.webp',
         linkedin: 'https://www.linkedin.com/',
         bio: 'BSc in Industrial Engineering from the University of Pisa, MSc in Data Science & Engineering and Engineering Management across Politecnico di Milano, RWTH Aachen, and Instituto Superior Técnico. Years of experience as a Data Scientist, having built production systems across AI/LLM workflows, automated financial reconciliation and forecasting.'
       },
       {
         name: 'Davide Guariniello',
         role: 'Product Manager & Business Operations',
-        file: 'about-team-davide.png',
+        file: 'about-team-davide.webp',
         linkedin: 'https://www.linkedin.com/in/dguariniello',
         bio: 'BSc in Aerospace Engineering from the University of Pisa and MSc in Management Engineering at Politecnico di Torino, with hands-on experience in product development, business operations, and client delivery. Contributed to scaling a startup from early-stage operations to structured growth and a successful acquisition, working closely with customers and aligning commercial, technical, and operations teams across process automation, KPI reporting and commercial execution.'
       },
       {
         name: 'Andrea Incerti',
         role: 'Corporate Finance & Business Advisory',
-        file: 'about-team-andrea.jpeg',
+        file: 'about-team-andrea.webp',
         linkedin: 'https://www.linkedin.com/',
         bio: 'Andrea studied Management Engineering at the University of Modena and Reggio Emilia and focused on finance at Politecnico di Milano. He combines financial analysis with an understanding of how businesses operate, helping companies identify what drives profitability, forecast cash needs, and assess investment opportunities. His work gives management teams a clearer picture of financial performance and a basis for deciding where to invest and how to grow.'
       }
@@ -124,13 +125,13 @@ const COPY = {
       'Fazemo-lo medindo aquilo que empresas e contabilistas deixam de ter de fazer manualmente - ou passam a fazer melhor - graças à Nerva.',
     heroCta: 'Ver vagas abertas',
     missionEyebrow: 'A nossa missão',
-    missionTitleLead: 'Porquê a ',
+    missionTitleLead: 'Porque ',
     missionTitleBrand: 'Nerva',
     missionTitleEnd: '?',
     missionParagraphs: [
-      'A Nerva nasceu para ajudar pequenas e médias empresas e gabinetes de contabilidade a simplificar a gestão administrativa e financeira através da tecnologia.',
-      'O nome “Nerva” inspira-se na tradição clássica, evocando visão clara, rigor e capacidade de antecipação.',
-      'Da mesma forma, a Nerva ajuda quem gere um negócio a ter visibilidade sobre os números e a tomar decisões informadas.'
+      'A Nerva nasceu para ajudar as PME e os gabinetes de contabilidade a simplificar a gestão administrativa e financeira com a tecnologia.',
+      'O nome Nerva inspira-se em Minerva, deusa da sabedoria e da estratégia na mitologia greco-romana, e no sistema nervoso da empresa, onde os sinais operacionais e financeiros são recolhidos e transformados em ação.',
+      'Do mesmo modo, a Nerva ajuda quem faz empresa a ter uma visão clara e a tomar decisões conscientes.'
     ],
     valuesEyebrow: 'A nossa cultura',
     valuesTitleLead: 'Os nossos ',
@@ -162,21 +163,21 @@ const COPY = {
       {
         name: 'Gabriele Guidotti',
         role: 'Data Scientist & AI Engineer',
-        file: 'about-team-gabriele.png',
+        file: 'about-team-gabriele.webp',
         linkedin: 'https://www.linkedin.com/',
         bio: 'Licenciatura em Engenharia Industrial pela Universidade de Pisa e mestrado em Engenharia e Ciência de Dados e Engenharia Industrial entre o Politecnico di Milano, a RWTH Aachen e o Instituto Superior Técnico. Anos de experiência como Data Scientist, tendo construído sistemas em produção em áreas como fluxos de IA/LLM, reconciliação financeira automatizada e forecasting.'
       },
       {
         name: 'Davide Guariniello',
         role: 'Product Manager & Business Operations',
-        file: 'about-team-davide.png',
+        file: 'about-team-davide.webp',
         linkedin: 'https://www.linkedin.com/in/dguariniello',
         bio: 'Licenciatura em Engenharia Aeroespacial pela Universidade de Pisa e mestrado em Engenharia Industrial no Politecnico di Torino, com experiência prática em desenvolvimento de produto, operações empresariais e entrega a clientes. Contribuiu para o crescimento de uma startup desde as fases iniciais até um crescimento estruturado e uma aquisição bem-sucedida, trabalhando em estreita colaboração com clientes e alinhando equipas comerciais, técnicas e operacionais entre automação de processos, reporte de KPI e execução comercial.'
       },
       {
         name: 'Andrea Incerti',
         role: 'Corporate Finance & Business Advisory',
-        file: 'about-team-andrea.jpeg',
+        file: 'about-team-andrea.webp',
         linkedin: 'https://www.linkedin.com/',
         bio: 'Andrea estudou Engenharia Industrial na Universidade de Modena e Reggio Emilia e especializou-se em finanças no Politecnico di Milano. Combina análise financeira com uma compreensão de como as empresas operam, ajudando organizações a identificar os fatores que impulsionam a rentabilidade, prever necessidades de liquidez e avaliar oportunidades de investimento. O seu trabalho oferece às equipas de gestão uma visão mais clara do desempenho financeiro e uma base para decidir onde investir e como crescer.'
       }
@@ -224,7 +225,11 @@ export default function AboutUsPage() {
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
-        <Slot file="about-01-missione.png" />
+        <Slot
+          file="about-01-missione.webp"
+          alt={d.missionEyebrow}
+          className="abt-mission-image"
+        />
       </section>
 
       <section className="abt-values">

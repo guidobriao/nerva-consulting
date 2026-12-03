@@ -7,19 +7,14 @@ import { Suspense } from 'react';
 import { usePathname } from 'next/navigation';
 import { ALL_PAGES, LANGUAGES, useSite } from './SiteProvider';
 
-const basePrefix = process.env.NODE_ENV === "production" ? "/nerva-consulting" : "";
-
 const BASE_PATH = process.env.NODE_ENV === "production" ? "/nerva-consulting" : "";
 
-export function Logo({ light = false }) {
-  const logoSrc = light
-    ? `${BASE_PATH}/assets/logo/logo-light.jpeg`
-    : `${BASE_PATH}/assets/logo/logo-dark.jpeg`;
+export function Logo() {
   return (
     <img
       className="brand-logo"
-      src={logoSrc}
-      alt="Nerva SH.P.K."
+      src={`${BASE_PATH}/assets/logo/nerva-logo.png`}
+      alt="Nerva"
     />
   );
 }
